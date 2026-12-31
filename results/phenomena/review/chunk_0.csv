@@ -1,0 +1,430 @@
+pair_id,text1,text2,rule_group
+dico_phrasis_0000001,Conservatives,Conservative opposition,SUBSET
+dico_phrasis_0000003,Abe,Japanese PM Shinzo Abe,SUBSET
+dico_phrasis_0000005,missiles,ballistic missiles,SUBSET
+dico_phrasis_0000006,among 9 killed,among all dead,NUMBER_QUANT
+dico_phrasis_0000009,22 Dead,89 dead,NUMBER_QUANT
+dico_phrasis_0000011,'s win,Landslide Win,SUBSET
+dico_phrasis_0000012,in hospital,in any hospital bed,SUBSET
+dico_phrasis_0000013,Deputy Speaker of SA,as Sindh Assembly deputy speaker,PARTIAL_OVERLAP
+dico_phrasis_0000014,'s last child,'s youngest child Lady Soames,PARTIAL_OVERLAP
+dico_phrasis_0000015,into sea,in Gulf waters,NO_OVERLAP
+dico_phrasis_0000016,'s president,as any president,SUBSET
+dico_phrasis_0000017,in New Orleans shooting,at New Orleans Parade Shooting,SUBSET
+dico_phrasis_0000020,claim,MKO claim,SUBSET
+dico_phrasis_0000022,Ship,Australian ship,SUBSET
+dico_phrasis_0000025,Boston victims,for Boston victims,SAME_CONTENT
+dico_phrasis_0000027,over Edward Snowden,over Ed Snowden affair,PARTIAL_OVERLAP
+dico_phrasis_0000028,proposal,for plan,NO_OVERLAP
+dico_phrasis_0000029,after almost five years captivity,after full 5 years in captivity,NUMBER_QUANT
+dico_phrasis_0000033,10 foreign tourists,9 foreign tourists and one Pakistani,NUMBER_QUANT
+dico_phrasis_0000036,as Australian PM,as Australia 's new Prime Minister,NO_OVERLAP
+dico_phrasis_0000037,one-child policy,of one-child policy,SAME_CONTENT
+dico_phrasis_0000038,A woman,A mother,NO_OVERLAP
+dico_phrasis_0000039,after an eight-year-old girl,after her eight-year-old daughter,PARTIAL_OVERLAP
+dico_phrasis_0000042,0.2 pct.,up 0.2 percent,PARTIAL_OVERLAP
+dico_phrasis_0000043,chemical weapons,of chemical weapons,SAME_CONTENT
+dico_phrasis_0000044,Chemical Arms Team,UN Chemical Arms Experts,PARTIAL_OVERLAP
+dico_phrasis_0000045,'s opposition,'s opposition party,SUBSET
+dico_phrasis_0000047,death toll,Bangladesh collapse deaths,PARTIAL_OVERLAP
+dico_phrasis_0000048,Italy,Italy gov 't,SUBSET
+dico_phrasis_0000049,asylum,humanitarian asylum,SUBSET
+dico_phrasis_0000050,against military intervention,against US military interference,PARTIAL_OVERLAP
+dico_phrasis_0000051,general election,of February general election,SUBSET
+dico_phrasis_0000052,Thai opposition party,Thailand 's opposition Democrat Party,PARTIAL_OVERLAP
+dico_phrasis_0000053,in Iraq,in Iraq Conflict,SUBSET
+dico_phrasis_0000054,'s Benghazi,in Benghazi,SAME_CONTENT
+dico_phrasis_0000055,'s new prince,'s new baby prince,SUBSET
+dico_phrasis_0000057,Crusader castle,historic Crusader castle,SUBSET
+dico_phrasis_0000058,Four Morsi supporters,of all Morsi supporters,NUMBER_QUANT
+dico_phrasis_0000060,Five people,five men,NO_OVERLAP
+dico_phrasis_0000061,40 missing,for 40 missing,SAME_CONTENT
+dico_phrasis_0000062,in Canadian train wreck,in Canada train blaze,PARTIAL_OVERLAP
+dico_phrasis_0000063,Israel,Israeli authorities,NO_OVERLAP
+dico_phrasis_0000065,South Africa,South Africans,PARTIAL_OVERLAP
+dico_phrasis_0000066,Prince William,Prince William and Catherine,SUBSET
+dico_phrasis_0000068,Kills,Mauls To Death,NO_OVERLAP
+dico_phrasis_0000069,Air strike,US drone strike,PARTIAL_OVERLAP
+dico_phrasis_0000072,2 militants,militants,NUMBER_QUANT
+dico_phrasis_0000073,rates,interest rates,SUBSET
+dico_phrasis_0000074,Judge,U.S. judge,SUBSET
+dico_phrasis_0000075,Ride operator,N.C. State Fair ride operator,SUBSET
+dico_phrasis_0000076,12 Soldiers,16 soldiers,NUMBER_QUANT
+dico_phrasis_0000077,in Miami shooting,in Myrtle Beach shootings,PARTIAL_OVERLAP
+dico_phrasis_0000079,for Oil Refinery,for Iraq refinery,PARTIAL_OVERLAP
+dico_phrasis_0000080,Cairo protesters,In Cairo Camps Protesters,SUBSET
+dico_phrasis_0000082,Blaze,Arizona wildfire,NO_OVERLAP
+dico_phrasis_0000083,Canada,Canadian government,NO_OVERLAP
+dico_phrasis_0000085,sanctions,arms trafficking charges,NO_OVERLAP
+dico_phrasis_0000086,against Russia,against Russian sailors,PARTIAL_OVERLAP
+dico_phrasis_0000088,Syrian airstrike,New Syrian Airstrikes,SUBSET
+dico_phrasis_0000089,presidency bid,for presidential bid,PARTIAL_OVERLAP
+dico_phrasis_0000090,charges,piracy charges,SUBSET
+dico_phrasis_0000091,with police,with riot police,SUBSET
+dico_phrasis_0000095,A child,A young boy,NO_OVERLAP
+dico_phrasis_0000097,Two women,Two ladies,NO_OVERLAP
+dico_phrasis_0000098,on grass,through the grass,SUBSET
+dico_phrasis_0000100,A dog,a white dog,SUBSET
+dico_phrasis_0000102,A boy,A little boy,SUBSET
+dico_phrasis_0000103,jumps,jumping over,NO_OVERLAP
+dico_phrasis_0000104,with dyed hair,with pink streaked dye hair,PARTIAL_OVERLAP
+dico_phrasis_0000105,a camera,a large camera,SUBSET
+dico_phrasis_0000107,A dog,A brown and white dog,SUBSET
+dico_phrasis_0000108,a dog,A small dog,SUBSET
+dico_phrasis_0000109,in some grass,in all the grass,NUMBER_QUANT
+dico_phrasis_0000110,on tall stools,on tall bar stools,SUBSET
+dico_phrasis_0000112,in the snow,through the snow,SUBSET
+dico_phrasis_0000113,a baby,a small baby,SUBSET
+dico_phrasis_0000115,a bat,with his bat,SAME_CONTENT
+dico_phrasis_0000116,with a purple ball,with purple football,PARTIAL_OVERLAP
+dico_phrasis_0000117,The brown dog,The skinny brown dog,SUBSET
+dico_phrasis_0000119,of four children,of children,NUMBER_QUANT
+dico_phrasis_0000121,on the water,on glassy water,SUBSET
+dico_phrasis_0000122,into a pool,into an inground pool,SUBSET
+dico_phrasis_0000124,A person,A young woman,NO_OVERLAP
+dico_phrasis_0000126,on a mountain,on a hill,NO_OVERLAP
+dico_phrasis_0000127,in the snow,through snow,SUBSET
+dico_phrasis_0000128,on shore,along the sandy shoreline,NO_OVERLAP
+dico_phrasis_0000129,Dog,A black dog,SUBSET
+dico_phrasis_0000131,a bubble,bubbles,SAME_CONTENT
+dico_phrasis_0000132,The person,A kid,NO_OVERLAP
+dico_phrasis_0000134,A white and tan dog,A medium sized brown and white streaked dog,PARTIAL_OVERLAP
+dico_phrasis_0000135,of four,of people,NUMBER_QUANT
+dico_phrasis_0000136,a tree,by a tree,SAME_CONTENT
+dico_phrasis_0000137,jumping,jumps up,NO_OVERLAP
+dico_phrasis_0000140,The woman,A man and woman,SUBSET
+dico_phrasis_0000142,A boy,A young boy,SUBSET
+dico_phrasis_0000144,with bubbles,in foam bubbles,SUBSET
+dico_phrasis_0000146,A black dog,Two black dogs,NUMBER_QUANT
+dico_phrasis_0000147,on grass,through a large grassy area,NO_OVERLAP
+dico_phrasis_0000148,Three dogs,Several large dogs,NUMBER_QUANT
+dico_phrasis_0000149,A person,The girl,NO_OVERLAP
+dico_phrasis_0000150,A white dog,A large white dog,SUBSET
+dico_phrasis_0000151,through snow,through a snowy field,PARTIAL_OVERLAP
+dico_phrasis_0000152,A girl,A little girl,SUBSET
+dico_phrasis_0000153,through the grass,through a watery field,PARTIAL_OVERLAP
+dico_phrasis_0000154,The black and white dog,three black and white dogs,NUMBER_QUANT
+dico_phrasis_0000156,in the white snow,in a snowy field,NO_OVERLAP
+dico_phrasis_0000157,Two dogs,Two black dogs,SUBSET
+dico_phrasis_0000159,is carrying,while carrying,SAME_CONTENT
+dico_phrasis_0000160,under the bridge,under an expressway ledge,PARTIAL_OVERLAP
+dico_phrasis_0000161,one's leg,at the leg,SUBSET
+dico_phrasis_0000163,in the snow,on a snowy hill,NO_OVERLAP
+dico_phrasis_0000166,Two girls,Two blonde girls,SUBSET
+dico_phrasis_0000167,a man,A boy,NO_OVERLAP
+dico_phrasis_0000168,A black and white dog,"A black , brown and white dog",SUBSET
+dico_phrasis_0000169,The two dogs,The dogs,NUMBER_QUANT
+dico_phrasis_0000170,Three greyhounds,Five greyhounds,NUMBER_QUANT
+dico_phrasis_0000171,on a track,on a sand track,SUBSET
+dico_phrasis_0000172,on the grass,in a grassy plain,NO_OVERLAP
+dico_phrasis_0000173,a tree,on a tree branch,SUBSET
+dico_phrasis_0000175,People,of people,SAME_CONTENT
+dico_phrasis_0000176,Two people,Two girls,NO_OVERLAP
+dico_phrasis_0000177,one,A little girl,NUMBER_QUANT
+dico_phrasis_0000178,in the water,through water,SUBSET
+dico_phrasis_0000180,with a stick,with sticks,SAME_CONTENT
+dico_phrasis_0000181,on a dirt area,down a dirt path,PARTIAL_OVERLAP
+dico_phrasis_0000183,of grass,of long green grass,SUBSET
+dico_phrasis_0000184,sails to,is kayaking,NO_OVERLAP
+dico_phrasis_0000186,one Frisbee,a single black Frisbee,NUMBER_QUANT
+dico_phrasis_0000189,along a beach,along a colorful beach,SUBSET
+dico_phrasis_0000191,in the field,through the field,SUBSET
+dico_phrasis_0000193,A dog,A brown dog,SUBSET
+dico_phrasis_0000194,Two dogs,Two black dogs,SUBSET
+dico_phrasis_0000195,The large brown and white dog,St. Bernard dog,PARTIAL_OVERLAP
+dico_phrasis_0000196,on a couch,on a red couch,SUBSET
+dico_phrasis_0000200,stands,while standing,NO_OVERLAP
+dico_phrasis_0000201,A dog,Two dogs,NUMBER_QUANT
+dico_phrasis_0000202,A dog,A collie,NO_OVERLAP
+dico_phrasis_0000203,Two dogs,Two brownish dogs,SUBSET
+dico_phrasis_0000204,on the grass,through the snowed green field,NO_OVERLAP
+dico_phrasis_0000205,The black dog,The German shepherd dog,PARTIAL_OVERLAP
+dico_phrasis_0000206,with a dog,with a black and white dog,SUBSET
+dico_phrasis_0000207,The child,The toddler,NO_OVERLAP
+dico_phrasis_0000208,Baby,A female toddler,NO_OVERLAP
+dico_phrasis_0000209,green playpen,a green and white playpen,SUBSET
+dico_phrasis_0000210,with a colander,with a metal colander,SUBSET
+dico_phrasis_0000211,is sleeping,suddenly falls asleep,NO_OVERLAP
+dico_phrasis_0000212,Two dogs,Two grey dogs,SUBSET
+dico_phrasis_0000213,Two dogs,Two tan dogs,SUBSET
+dico_phrasis_0000214,A person,a long snowboarder,NO_OVERLAP
+dico_phrasis_0000215,A dog,A white dog,SUBSET
+dico_phrasis_0000216,A boy,A young boy,SUBSET
+dico_phrasis_0000217,A woman,Women,NO_OVERLAP
+dico_phrasis_0000218,on the grass,through the grass,SUBSET
+dico_phrasis_0000220,a ball,an orange ball,SUBSET
+dico_phrasis_0000222,a dog,A brown dog,SUBSET
+dico_phrasis_0000227,through the water,through the ocean,PARTIAL_OVERLAP
+dico_phrasis_0000228,women,Saudi Women,SUBSET
+dico_phrasis_0000229,Friday,midday Friday,SUBSET
+dico_phrasis_0000230,Boeing 787 Dreamliner,on 787 Dreamliner planes,PARTIAL_OVERLAP
+dico_phrasis_0000231,stock,Boeing stock,SUBSET
+dico_phrasis_0000233,with South,with South Korea,SUBSET
+dico_phrasis_0000234,horsemeat scandal,over horse meat scandal,PARTIAL_OVERLAP
+dico_phrasis_0000235,airstrike,new airstrike,SUBSET
+dico_phrasis_0000236,Around 100 dead or injured,Hundreds of dead and or injured,NUMBER_QUANT
+dico_phrasis_0000237,in Indonesia boat sinking,in Indonesia boat capsize,PARTIAL_OVERLAP
+dico_phrasis_0000238,mixed sex schools ban,in mixed-sex school ` ban ',SAME_CONTENT
+dico_phrasis_0000239,gays,on gays,SAME_CONTENT
+dico_phrasis_0000242,North Korean nuclear test,North Korea controversial third nuclear test,NUMBER_QUANT
+dico_phrasis_0000243,polymer notes,polymer Naira notes,SUBSET
+dico_phrasis_0000244,Obama,in Obama,SAME_CONTENT
+dico_phrasis_0000245,Red panda,Missing red panda,SUBSET
+dico_phrasis_0000247,protests,at protesters,NO_OVERLAP
+dico_phrasis_0000248,50th anniversary,On 50th anniversary,SAME_CONTENT
+dico_phrasis_0000251,hopes,High Hopes,SUBSET
+dico_phrasis_0000252,NM County,Some county officials,NUMBER_QUANT
+dico_phrasis_0000253,Indian police,Mumbai police,PARTIAL_OVERLAP
+dico_phrasis_0000254,Syria,about Syria,SUBSET
+dico_phrasis_0000256,final big immigration decisions,final big decisions in shaping immigration bill,SUBSET
+dico_phrasis_0000257,Committee,Senate Judiciary Committee,SUBSET
+dico_phrasis_0000258,UN presses,UN chief presses,SUBSET
+dico_phrasis_0000260,Pakistan jailbreak,Taliban prison break,NO_OVERLAP
+dico_phrasis_0000261,bomb,bomb attacks,SUBSET
+dico_phrasis_0000265,six global powers,every world power,NUMBER_QUANT
+dico_phrasis_0000266,Patriot missile battery,Patriot missile batteries,SAME_CONTENT
+dico_phrasis_0000267,One dead,6 dead,NUMBER_QUANT
+dico_phrasis_0000269,Credibility,world credibility,SUBSET
+dico_phrasis_0000270,Suicide bomber,Suicide Bombers,SAME_CONTENT
+dico_phrasis_0000272,Four Morsi supporters,as Morsi supporters,NUMBER_QUANT
+dico_phrasis_0000273,5 people,5 snowboarders,PARTIAL_OVERLAP
+dico_phrasis_0000274,Afghan legislator,Afghan president,PARTIAL_OVERLAP
+dico_phrasis_0000276,Birth Control,Contraceptive pill,NO_OVERLAP
+dico_phrasis_0000278,on flights,on direct flights,SUBSET
+dico_phrasis_0000280,family reunions,war-torn family unions,PARTIAL_OVERLAP
+dico_phrasis_0000282,drone,U.S. drone,SUBSET
+dico_phrasis_0000285,1500 settler homes,"1,800 more settler homes",NUMBER_QUANT
+dico_phrasis_0000286,Driver,Train driver,SUBSET
+dico_phrasis_0000287,airstrike,air strikes,NO_OVERLAP
+dico_phrasis_0000289,Up to 50 dead,Over 70 dead,NUMBER_QUANT
+dico_phrasis_0000291,25 bodies,25 more bodies,NUMBER_QUANT
+dico_phrasis_0000292,900 settlement homes,for every new settler homes,NUMBER_QUANT
+dico_phrasis_0000293,on the National Mall,at Washington 's National Mall,SUBSET
+dico_phrasis_0000296,Ex-Virginia governor Bob McDonnell,"Virginia 's ex-Gov . Bob McDonnell , wife",PARTIAL_OVERLAP
+dico_phrasis_0000297,Tornadoes,"Tornadoes , damaging storms",SUBSET
+dico_phrasis_0000298,US hacking claims,` groundless ' US hacking accusations,PARTIAL_OVERLAP
+dico_phrasis_0000300,Senate,US Senate,SUBSET
+dico_phrasis_0000301,as Fed head,as Fed 's next chair,PARTIAL_OVERLAP
+dico_phrasis_0000302,in Virginia,in Virginia cemetery,SUBSET
+dico_phrasis_0000304,in clashes,in Egypt clashes,SUBSET
+dico_phrasis_0000305,in Iraq camp,at Iraq 's Camp Ashraf,SUBSET
+dico_phrasis_0000307,Death toll,Storm death toll,SUBSET
+dico_phrasis_0000310,US,US House,SUBSET
+dico_phrasis_0000311,Syria 's chemical weapons,Syria chemical weapon stockpile,SUBSET
+dico_phrasis_0000314,murder charge,seven attempted murder charges,NUMBER_QUANT
+dico_phrasis_0000315,president,Former New Mexico Gov. Richardson,NO_OVERLAP
+dico_phrasis_0000316,11 Dead,kill 89,NUMBER_QUANT
+dico_phrasis_0000317,15,at least 15,SUBSET
+dico_phrasis_0000318,Five killed,among 5 dead,NUMBER_QUANT
+dico_phrasis_0000319,Israel planes,Israel airstrikes,PARTIAL_OVERLAP
+dico_phrasis_0000320,10 foreign tourists,11 foreign climbers,NUMBER_QUANT
+dico_phrasis_0000321,in Russia,in Russian city of Kazan,NO_OVERLAP
+dico_phrasis_0000322,president 's call for dialogue,to Morsi dialogue call,PARTIAL_OVERLAP
+dico_phrasis_0000323,Vatican,Sistine Chapel,NO_OVERLAP
+dico_phrasis_0000324,Pakistan,SW Pakistan,SUBSET
+dico_phrasis_0000325,Muslim Brotherhood,Muslim Brotherhood ` activities ',SUBSET
+dico_phrasis_0000327,for rape,for gang-rape,SUBSET
+dico_phrasis_0000332,protesters,at protesters,SAME_CONTENT
+dico_phrasis_0000333,Tokyo 2020 Olympic Games,in 2020 Tokyo Olympics,SUBSET
+dico_phrasis_0000334,Police,after police,SUBSET
+dico_phrasis_0000335,gunman,with gunman,SAME_CONTENT
+dico_phrasis_0000336,in attacks,in fresh attacks,SUBSET
+dico_phrasis_0000337,Pakistani,in northern Pakistan,NO_OVERLAP
+dico_phrasis_0000341,talks,Syria talks,SUBSET
+dico_phrasis_0000343,Missiles,short-range missiles,SUBSET
+dico_phrasis_0000344,in debt ceiling talks,to US debt ceiling deals,PARTIAL_OVERLAP
+dico_phrasis_0000346,US government,Obama,NO_OVERLAP
+dico_phrasis_0000347,Mubarak,of Mubarak,SAME_CONTENT
+dico_phrasis_0000348,in Prison,In Peru Prison,SUBSET
+dico_phrasis_0000349,for son,in favor of son,SUBSET
+dico_phrasis_0000351,Four U.S. Air Force helicopter crew members,Every US Air Force helicopter crew,NUMBER_QUANT
+dico_phrasis_0000353,in Texas wind farm,in Texas wind farm project,SUBSET
+dico_phrasis_0000354,11 Foreign Tourists,11 foreign climbers,PARTIAL_OVERLAP
+dico_phrasis_0000355,of easyJet,of British no-frills airline easyJet,NEGATION
+dico_phrasis_0000356,Tunisian opposition politician,Tunisia opposition leader,PARTIAL_OVERLAP
+dico_phrasis_0000357,Whistleblower Edward Snowden,NSA whistleblower Edward Snowden,SUBSET
+dico_phrasis_0000358,flies,on flight,NO_OVERLAP
+dico_phrasis_0000359,in Afghanistan,in Afghan attack,NO_OVERLAP
+dico_phrasis_0000360,Washington Post,For The Washington Post,SAME_CONTENT
+dico_phrasis_0000361,Purge,Purge of Kim uncle,SUBSET
+dico_phrasis_0000362,in Egypt,in face of Egypt govt threat,SUBSET
+dico_phrasis_0000363,of Banks,on Cyprus banks,SUBSET
+dico_phrasis_0000364,US drones,US drone strikes,SUBSET
+dico_phrasis_0000365,trader,rogue trader,SUBSET
+dico_phrasis_0000366,of shutdown,of government shutdown,SUBSET
+dico_phrasis_0000368,NATO 3 troops,NATO troops,NUMBER_QUANT
+dico_phrasis_0000369,as Boeing 777 jet crash,Asiana Air Boeing 777 crash,PARTIAL_OVERLAP
+dico_phrasis_0000371,in northwest Pakistan,in North Waziristan,NO_OVERLAP
+dico_phrasis_0000373,over settlement plan,over latest settlement plans,SUBSET
+dico_phrasis_0000376,Four dead,Five dead,NUMBER_QUANT
+dico_phrasis_0000377,in Indonesia train accident,as Indonesia train collides with fuel truck,PARTIAL_OVERLAP
+dico_phrasis_0000378,Miss America,Miss America crown,SUBSET
+dico_phrasis_0000379,Austrian,Austrian man,SUBSET
+dico_phrasis_0000380,Gas cylinder blast,Deadly Gas Cylinder Blast,SUBSET
+dico_phrasis_0000381,Brazil,across Brazil,SUBSET
+dico_phrasis_0000382,despite concession,despite concessions,SAME_CONTENT
+dico_phrasis_0000383,Guatemala,in Guatemala,SAME_CONTENT
+dico_phrasis_0000384,Kenyan police,Kenya By Anti-Terror Police,PARTIAL_OVERLAP
+dico_phrasis_0000385,at Greek shopping mall,at Athens shopping mall,PARTIAL_OVERLAP
+dico_phrasis_0000386,Women,Women drivers,SUBSET
+dico_phrasis_0000387,for rape,for gang rape,SUBSET
+dico_phrasis_0000388,Former Zambian president,Zambia 's ex-President Rupiah Banda,PARTIAL_OVERLAP
+dico_phrasis_0000389,of upbeat data,on Strong US Jobs Data,PARTIAL_OVERLAP
+dico_phrasis_0000390,47 people,at least 75,NUMBER_QUANT
+dico_phrasis_0000392,two,Man and woman,NUMBER_QUANT
+dico_phrasis_0000395,as new Pakistani Taliban leader,Pakistani Taliban chief Hakimullah Mehsud,PARTIAL_OVERLAP
+dico_phrasis_0000398,chemical weapons,on ` Concrete ' Chemical Weapons Plans,SUBSET
+dico_phrasis_0000399,Israeli soldier,Israeli soldiers,SAME_CONTENT
+dico_phrasis_0000400,al-Qaeda 's Mali allies,north Mali al-Qaida-linked rebels,PARTIAL_OVERLAP
+dico_phrasis_0000401,arrested to Buckingham Palace,After Buckingham Palace Arrest,PARTIAL_OVERLAP
+dico_phrasis_0000402,'s Brotherhood,Muslim Brotherhoods,SUBSET
+dico_phrasis_0000403,4 NATO Troops,Eight NATO Troops,NUMBER_QUANT
+dico_phrasis_0000404,'s Brotherhood,'s Muslim Brotherhood,SUBSET
+dico_phrasis_0000406,Spanish train crash driver,Spanish train driver Garzon,PARTIAL_OVERLAP
+dico_phrasis_0000407,killed,shot dead,NO_OVERLAP
+dico_phrasis_0000409,after drone strike,in US drone strike,PARTIAL_OVERLAP
+dico_phrasis_0000410,Pakistani Taliban,Pakistani Taleban chief,PARTIAL_OVERLAP
+dico_phrasis_0000411,mourns,"mourn , celebrate",SUBSET
+dico_phrasis_0000412,China,China court,SUBSET
+dico_phrasis_0000413,Two firefighters,Two New York firefighters,SUBSET
+dico_phrasis_0000414,2 Pussy Riot Members,Freed Pussy Riot pair,NUMBER_QUANT
+dico_phrasis_0000415,Stocks,Singapore stocks,SUBSET
+dico_phrasis_0000416,six dead,18 dead,NUMBER_QUANT
+dico_phrasis_0000417,French train,French train passengers,SUBSET
+dico_phrasis_0000418,Syria,to Syrian refugees,NO_OVERLAP
+dico_phrasis_0000419,at Boston Marathon,in Boston Marathon attack,SUBSET
+dico_phrasis_0000420,4 dead,8 dead,NUMBER_QUANT
+dico_phrasis_0000422,Five dead,8 dead,NUMBER_QUANT
+dico_phrasis_0000423,in Bomb Blasts in Iraq,In Baquba Blasts,PARTIAL_OVERLAP
+dico_phrasis_0000424,in US marathon bomb,in Boston marathon bombing,PARTIAL_OVERLAP
+dico_phrasis_0000426,A cat,A black and white cat,SUBSET
+dico_phrasis_0000427,in the water,on the blue sea,NO_OVERLAP
+dico_phrasis_0000428,A woman,A young girl,NO_OVERLAP
+dico_phrasis_0000429,in a field,in a lush green field,SUBSET
+dico_phrasis_0000430,with food,with food and beer,SUBSET
+dico_phrasis_0000431,a woman,A young woman,SUBSET
+dico_phrasis_0000434,Five birds,Several cardinals,NUMBER_QUANT
+dico_phrasis_0000435,A red moped,The red scooters,PARTIAL_OVERLAP
+dico_phrasis_0000436,in a station,at the city train station,SUBSET
+dico_phrasis_0000437,by a shop,outside a bookstore,NO_OVERLAP
+dico_phrasis_0000438,A couple,Young couple,SUBSET
+dico_phrasis_0000439,A smiling woman,Two smiling women,NUMBER_QUANT
+dico_phrasis_0000440,A cat,"A gray , black , and white cat",SUBSET
+dico_phrasis_0000441,Green and white bird,Bird with a green head and white chest,SUBSET
+dico_phrasis_0000442,a woman,Smiling woman,SUBSET
+dico_phrasis_0000443,of people,of elderly people,SUBSET
+dico_phrasis_0000446,a window,of a window,SAME_CONTENT
+dico_phrasis_0000448,on a sofa,on a blue sofa,SUBSET
+dico_phrasis_0000450,on the sofa,on a green couch,NO_OVERLAP
+dico_phrasis_0000451,The man,a young boy,NO_OVERLAP
+dico_phrasis_0000454,a boat,on a boat,SAME_CONTENT
+dico_phrasis_0000455,A bicycle,A pink bicycle,SUBSET
+dico_phrasis_0000456,A bus,A green bus,SUBSET
+dico_phrasis_0000458,with a dining table,with large sofas and a dining table,SUBSET
+dico_phrasis_0000459,Couple guys,Two young men,NUMBER_QUANT
+dico_phrasis_0000460,A close-up,Close up image,SUBSET
+dico_phrasis_0000461,on a branch,on an icy branch,SUBSET
+dico_phrasis_0000462,A brown duck and white duck,Brown and white ducks,SAME_CONTENT
+dico_phrasis_0000464,with blue shirt,in a blue shirt and tan pants,SUBSET
+dico_phrasis_0000467,with large screen television,with tan furniture and flat screen television,PARTIAL_OVERLAP
+dico_phrasis_0000468,A white bird,Large white bird,SUBSET
+dico_phrasis_0000471,A cat,A ginger cat,SUBSET
+dico_phrasis_0000472,The train,The blue train,SUBSET
+dico_phrasis_0000473,in a field,in grassy field,SUBSET
+dico_phrasis_0000475,Two women,Two smiling young women,SUBSET
+dico_phrasis_0000476,A passenger jet,A large passenger jet,SUBSET
+dico_phrasis_0000478,in a field,in a field of green grass,SUBSET
+dico_phrasis_0000479,outside,outside of a bus,SUBSET
+dico_phrasis_0000482,A car,A silver car,SUBSET
+dico_phrasis_0000483,the side,on the side,SAME_CONTENT
+dico_phrasis_0000484,someone,a man,NUMBER_QUANT
+dico_phrasis_0000485,with a motorcycle,with a classic motorcycle,SUBSET
+dico_phrasis_0000486,a car,in a classic car,SUBSET
+dico_phrasis_0000488,The bird,A red and brown bird,SUBSET
+dico_phrasis_0000489,Four children,Children,NUMBER_QUANT
+dico_phrasis_0000490,in a restaurant,in an Italian restaurant,SUBSET
+dico_phrasis_0000491,A sheep,Woolly sheep,SUBSET
+dico_phrasis_0000492,riding,in riding,SAME_CONTENT
+dico_phrasis_0000494,the tracks,on the railroad tracks,SUBSET
+dico_phrasis_0000496,at a table,at a restaurant table,SUBSET
+dico_phrasis_0000498,are,are sitting,SUBSET
+dico_phrasis_0000500,Two cats,Two baby kittens,NO_OVERLAP
+dico_phrasis_0000501,Elegant dining room,An elegant pink dining room,SUBSET
+dico_phrasis_0000503,A bicycle,A green bike,NO_OVERLAP
+dico_phrasis_0000505,a red canoe,in a red canoe,SAME_CONTENT
+dico_phrasis_0000506,A woman and child,A women and a young girl,NO_OVERLAP
+dico_phrasis_0000507,on a blanket,on a purple blanket,SUBSET
+dico_phrasis_0000508,An office,Small office space,SUBSET
+dico_phrasis_0000509,Young woman,Any young girl,PARTIAL_OVERLAP
+dico_phrasis_0000510,The young rider,A young female rider,SUBSET
+dico_phrasis_0000511,A bird,A black swan,NO_OVERLAP
+dico_phrasis_0000512,A bird,A yellow bird,SUBSET
+dico_phrasis_0000513,in front of a plane,in front of a small plane,SUBSET
+dico_phrasis_0000515,in grassy field,in middle of grassy field,SUBSET
+dico_phrasis_0000517,Boy,A small boy,SUBSET
+dico_phrasis_0000519,on shelves,on the shelves and on the counter,SUBSET
+dico_phrasis_0000522,in front of a train,in front of a silver train,SUBSET
+dico_phrasis_0000525,on the water,on the ocean,NO_OVERLAP
+dico_phrasis_0000529,in a field,in a green field,SUBSET
+dico_phrasis_0000530,A woman,Four women and two men,NUMBER_QUANT
+dico_phrasis_0000531,a white horse,on a white horse,SAME_CONTENT
+dico_phrasis_0000532,the tracks,on train tracks,SUBSET
+dico_phrasis_0000533,sheep,next to a sheep,SUBSET
+dico_phrasis_0000534,Domestic cat,Tan domestic cat,SUBSET
+dico_phrasis_0000535,a bus,Red double decker bus,NUMBER_QUANT
+dico_phrasis_0000536,driving,driving down,SUBSET
+dico_phrasis_0000538,Close up,A close up view,SUBSET
+dico_phrasis_0000539,The cows,The brown and white cows,SUBSET
+dico_phrasis_0000543,A woman,A smiling woman,SUBSET
+dico_phrasis_0000544,that has drinks,with beer and food,NO_OVERLAP
+dico_phrasis_0000545,Two Eagles,Two bald eagles,SUBSET
+dico_phrasis_0000546,The black bird,Any blackbird,NO_OVERLAP
+dico_phrasis_0000548,a white and gray horse,of a gray and white horse,SAME_CONTENT
+dico_phrasis_0000550,in a field,of grassy green field,SUBSET
+dico_phrasis_0000551,on boat,Large green boat,SUBSET
+dico_phrasis_0000553,The bald eagle,Two bald eagles,NUMBER_QUANT
+dico_phrasis_0000554,A man,an African man,SUBSET
+dico_phrasis_0000555,Two horses,A group of horses,NUMBER_QUANT
+dico_phrasis_0000557,is,is placed,SUBSET
+dico_phrasis_0000558,A table,A wooden table,SUBSET
+dico_phrasis_0000564,A motorcycle,A BMW motorcycle,SUBSET
+dico_phrasis_0000565,Two women,Two smiling women,SUBSET
+dico_phrasis_0000566,of an ostrich,of an ostrich face,SUBSET
+dico_phrasis_0000567,on the water,on the blue water,SUBSET
+dico_phrasis_0000569,Two birds,Two small birds,SUBSET
+dico_phrasis_0000570,the tracks,on tracks,SAME_CONTENT
+dico_phrasis_0000571,Two red buses,Red buses,NUMBER_QUANT
+dico_phrasis_0000572,A dog,A black and white dog,SUBSET
+dico_phrasis_0000573,from a passenger vehicle,from a car,NO_OVERLAP
+dico_phrasis_0000574,A black and white cow,Two black and white cows,NUMBER_QUANT
+dico_phrasis_0000575,A room,A home office,NO_OVERLAP
+dico_phrasis_0000576,a bicycle,some dirt bikes,NUMBER_QUANT
+dico_phrasis_0000577,the window,of a window,SAME_CONTENT
+dico_phrasis_0000578,containing food,with snacks,NO_OVERLAP
+dico_phrasis_0000579,a white horse,with a white horse,SAME_CONTENT
+dico_phrasis_0000581,A man and woman,Four women and two men,NUMBER_QUANT
+dico_phrasis_0000582,Three young women,Three dark haired young women,SUBSET
+dico_phrasis_0000583,A black and white cow,A black and white horned cow,SUBSET
+dico_phrasis_0000584,with a bracelet a bikini top and jeans,"jeans , a dark bikini top , and a bracelet",SUBSET
+dico_phrasis_0000585,a small TV,very close to a small television,PARTIAL_OVERLAP
+dico_phrasis_0000586,Three bicyclists,All bicyclists,NUMBER_QUANT
+dico_phrasis_0000587,a brown horse,on a brown horse,SAME_CONTENT
+dico_phrasis_0000588,with the stuff animals,with many stuffed animals,NUMBER_QUANT
+dico_phrasis_0000589,Someone,A man,NUMBER_QUANT
+dico_phrasis_0000591,A gray cat,"A gray , black , and white cat",SUBSET
+dico_phrasis_0000592,a stick,a wooden stick,SUBSET
+dico_phrasis_0000593,wearing,while wearing,SAME_CONTENT
+dico_phrasis_0000594,A pug dog,A bulldog,NO_OVERLAP
+dico_phrasis_0000595,on a leather chair,in a black leather chair,SUBSET
+dico_phrasis_0000596,Black and white cow,A black and white horned cow,SUBSET
+dico_phrasis_0000597,in a grassy area,in a grassy wooded area,SUBSET
+dico_phrasis_0000598,A young man,Young redheaded man,SUBSET
+dico_phrasis_0000600,street,on a city street,SUBSET
+dico_phrasis_0000601,the back,of the back,SAME_CONTENT
+dico_phrasis_0000603,in a sink,in bathroom sink,SUBSET
+dico_phrasis_0000605,in a station,inside an indoor station,SUBSET
+dico_phrasis_0000606,a street,on a city street,SUBSET
+dico_phrasis_0000607,"A red , double-decker bus",of a red double decker bus,SAME_CONTENT
+dico_phrasis_0000608,being petted,being held and petted,SUBSET
+dico_phrasis_0000609,A double decker bus,A red double decker bus,SUBSET
+dico_phrasis_0000610,drives,driving down,NO_OVERLAP

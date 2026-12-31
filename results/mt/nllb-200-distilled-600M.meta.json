@@ -1,0 +1,13 @@
+{
+  "model": "facebook/nllb-200-distilled-600M",
+  "beams": 4,
+  "max_new_tokens": 48,
+  "n": 7045,
+  "versions": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.57.3",
+    "tokenizers": "0.22.2",
+    "sentencepiece": "0.2.0"
+  },
+  "seconds": 4742
+}

@@ -1,0 +1,142 @@
+{
+  "args": {
+    "run": "deberta-v3-large-nli-tf457-mt",
+    "model": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+    "track": 4,
+    "folds": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "epochs": 4,
+    "batch_size": 16,
+    "eval_batch_size": 128,
+    "lr": 1e-05,
+    "wd": 0.01,
+    "warmup": 0.1,
+    "dropout": 0.1,
+    "max_length": 64,
+    "seed": 42,
+    "device": "auto",
+    "mt": "/tmp/dico/mt.csv"
+  },
+  "folds": [
+    {
+      "fold": "0",
+      "losses": [
+        0.6069,
+        0.1654,
+        0.069,
+        0.0359
+      ],
+      "epoch_acc": [
+        0.7903,
+        0.7959,
+        0.795,
+        0.7932
+      ],
+      "acc": 0.7932,
+      "pred_dist": {
+        "EQUIVALENCE": 1182,
+        "BACKWARD_ENTAILMENT": 1251,
+        "FORWARD_ENTAILMENT": 1274,
+        "NEGATIVE_OTHER": 751
+      },
+      "minutes": 74.3
+    },
+    {
+      "fold": "1",
+      "losses": [
+        0.6014,
+        0.1537,
+        0.0619,
+        0.0325
+      ],
+      "epoch_acc": [
+        0.7483,
+        0.7614,
+        0.7564,
+        0.7593
+      ],
+      "acc": 0.7593,
+      "pred_dist": {
+        "FORWARD_ENTAILMENT": 1231,
+        "BACKWARD_ENTAILMENT": 1210,
+        "EQUIVALENCE": 1195,
+        "NEGATIVE_OTHER": 810
+      },
+      "minutes": 73.9
+    },
+    {
+      "fold": "2",
+      "losses": [
+        0.6121,
+        0.164,
+        0.0649,
+        0.0291
+      ],
+      "epoch_acc": [
+        0.7863,
+        0.7681,
+        0.7733,
+        0.771
+      ],
+      "acc": 0.771,
+      "pred_dist": {
+        "FORWARD_ENTAILMENT": 1251,
+        "BACKWARD_ENTAILMENT": 1288,
+        "NEGATIVE_OTHER": 760,
+        "EQUIVALENCE": 1147
+      },
+      "minutes": 73.9
+    },
+    {
+      "fold": "3",
+      "losses": [
+        0.615,
+        0.1624,
+        0.0604,
+        0.0294
+      ],
+      "epoch_acc": [
+        0.8076,
+        0.8056,
+        0.8056,
+        0.8085
+      ],
+      "acc": 0.8085,
+      "pred_dist": {
+        "FORWARD_ENTAILMENT": 1269,
+        "BACKWARD_ENTAILMENT": 1262,
+        "NEGATIVE_OTHER": 782,
+        "EQUIVALENCE": 1121
+      },
+      "minutes": 73.9
+    },
+    {
+      "fold": "4",
+      "losses": [
+        0.5963,
+        0.1584,
+        0.068,
+        0.0384
+      ],
+      "epoch_acc": [
+        0.7742,
+        0.7568,
+        0.7556,
+        0.7584
+      ],
+      "acc": 0.7584,
+      "pred_dist": {
+        "FORWARD_ENTAILMENT": 1168,
+        "BACKWARD_ENTAILMENT": 1228,
+        "EQUIVALENCE": 1078,
+        "NEGATIVE_OTHER": 954
+      },
+      "minutes": 73.9
+    }
+  ]
+}

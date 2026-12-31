@@ -1,0 +1,49 @@
+track,system,run,decode,weighted_f1,weighted_f1_log,soft_cons,soft_cons_log,hard_cons,hard_cons_log,status
+1,rule,rule-subset,argmax,0.4774,0.4774,1.0000,1.0000,0.5991,0.5991,khớp
+1,zs_nli_sym,zs-deberta-v3-large-nli,sym,0.6506,0.6506,0.8127,0.8127,0.6414,0.6414,khớp
+1,llm_zs,llm-qwen3-8b-zs,argmax,0.4554,0.4554,0.3412,0.3412,0.3143,0.3143,khớp
+1,llm_zs_sym,llm-qwen3-8b-zs,sym,0.5010,0.5010,0.9474,0.9474,0.5683,0.5683,khớp
+1,llm_yn,llm-qwen3-8b-yn,argmax,0.6975,0.6975,0.8255,0.8255,0.6831,0.6831,khớp
+1,llm_yn_sym,llm-qwen3-8b-yn,sym,0.6975,0.6975,0.8255,0.8255,0.6831,0.6831,khớp
+1,xlmr,xlmr-large,argmax,0.7777,0.7777,0.8499,0.8499,0.7832,0.7832,khớp
+1,xlmr_sym,xlmr-large,sym,0.7844,0.7844,0.9275,0.9275,0.8319,0.8319,khớp
+1,deberta,deberta-v3-large-nli-tf457,argmax,0.8359,0.8359,0.8916,0.8916,0.8473,0.8473,khớp
+1,deberta_sym,deberta-v3-large-nli-tf457,sym,0.8391,0.8391,0.9359,0.9359,0.8781,0.8781,khớp
+1,ensemble_sym,post-dx-avg,sym,0.8514,0.8514,0.9480,0.9480,0.8910,0.8910,khớp
+1,llm_fs8,llm-qwen3-8b-fs8,argmax,0.3905,0.3905,0.2521,0.2521,0.2187,0.2187,khớp
+1,llm_fs8_sym,llm-qwen3-8b-fs8,sym,0.4710,0.4710,0.9519,0.9519,0.5702,0.5702,khớp
+1,debraw,deberta-v3-large-raw-tf457,argmax,0.8298,0.8298,0.8993,0.8993,0.8512,0.8512,khớp
+1,debraw_sym,deberta-v3-large-raw-tf457,sym,0.8349,0.8349,0.9391,0.9391,0.8801,0.8801,khớp
+2,rule,rule-subset,argmax,0.4874,0.4874,1.0000,1.0000,0.6049,0.6049,khớp
+2,zs_nli_sym,zs-deberta-v3-large-nli,sym,0.6222,0.6222,0.7665,0.7665,0.5965,0.5965,khớp
+2,llm_zs,llm-qwen3-8b-zs,argmax,0.4249,,0.3823,,0.3047,,không có dòng trong results.csv
+2,llm_zs_sym,llm-qwen3-8b-zs,sym,0.4657,0.4657,0.9326,0.9326,0.5324,0.5324,khớp
+2,llm_yn,llm-qwen3-8b-yn,argmax,0.6719,,0.8544,,0.6665,,không có dòng trong results.csv
+2,llm_yn_sym,llm-qwen3-8b-yn,sym,0.6719,0.6719,0.8544,0.8544,0.6665,0.6665,khớp
+2,xlmr,xlmr-large-tf457,argmax,0.6784,0.6784,0.7806,0.7806,0.6697,0.6697,khớp
+2,xlmr_sym,xlmr-large-tf457,sym,0.7072,0.7072,0.9551,0.9551,0.7883,0.7883,khớp
+2,deberta,deberta-v3-large-nli-tf457-mt,argmax,0.7815,0.7815,0.8563,0.8563,0.7851,0.7851,khớp
+2,deberta_sym,deberta-v3-large-nli-tf457-mt,sym,0.7818,0.7818,0.9173,0.9173,0.8255,0.8255,khớp
+2,ensemble_sym,post-dx-avg,sym,0.8061,0.8061,0.9371,0.9371,0.8550,0.8550,khớp
+3,rule,rule-subset,argmax,0.3926,0.3926,1.0000,1.0000,0.5016,0.5016,khớp
+3,zs_nli_sym,zs-deberta-v3-large-nli,sym,0.5762,0.5762,0.7049,0.7049,0.5343,0.5343,khớp
+3,llm_zs,llm-qwen3-8b-zs,argmax,0.3209,,0.3008,,0.1950,,không có dòng trong results.csv
+3,llm_zs_sym,llm-qwen3-8b-zs,sym,0.3657,0.3657,0.8230,0.8230,0.4310,0.4310,khớp
+3,llm_yn,llm-qwen3-8b-yn,argmax,0.5187,,0.6722,,0.4766,,không có dòng trong results.csv
+3,llm_yn_sym,llm-qwen3-8b-yn,sym,0.5187,0.5187,0.6722,0.6722,0.4766,0.4766,khớp
+3,xlmr,xlmr-large-tf457,argmax,0.6065,0.6065,0.6543,0.6543,0.5574,0.5574,khớp
+3,xlmr_sym,xlmr-large-tf457,sym,0.6112,0.6112,0.8037,0.8037,0.6292,0.6292,khớp
+3,deberta,deberta-v3-large-nli-tf457-mt,argmax,0.7541,0.7541,0.8428,0.8428,0.7563,0.7563,khớp
+3,deberta_sym,deberta-v3-large-nli-tf457-mt,sym,0.7589,0.7589,0.9096,0.9096,0.8005,0.8005,khớp
+3,ensemble_sym,post-dx-avg,sym,0.7795,0.7795,0.9320,0.9320,0.8326,0.8326,khớp
+4,rule,rule-subset,argmax,0.1433,0.1433,0.0186,0.0186,0.0154,0.0154,khớp
+4,zs_nli_sym,zs-deberta-v3-large-nli,sym,0.5999,0.5999,0.7460,0.7460,0.5710,0.5710,khớp
+4,llm_zs,llm-qwen3-8b-zs,argmax,0.2983,,0.1701,,0.0982,,không có dòng trong results.csv
+4,llm_zs_sym,llm-qwen3-8b-zs,sym,0.3218,0.3218,0.5999,0.5999,0.2723,0.2723,khớp
+4,llm_yn,llm-qwen3-8b-yn,argmax,0.2979,,0.3981,,0.2192,,không có dòng trong results.csv
+4,llm_yn_sym,llm-qwen3-8b-yn,sym,0.2979,0.2979,0.3981,0.3981,0.2192,0.2192,khớp
+4,xlmr,xlmr-large-tf457,argmax,0.6203,,0.6762,,0.5882,,không có dòng trong results.csv
+4,xlmr_sym,xlmr-large-tf457,sym,0.6206,0.6206,0.8279,0.8279,0.6536,0.6536,khớp
+4,deberta,deberta-v3-large-nli-tf457-mt,argmax,0.7813,,0.8583,,0.7854,,không có dòng trong results.csv
+4,deberta_sym,deberta-v3-large-nli-tf457-mt,sym,0.7821,0.7821,0.8973,0.8973,0.8098,0.8098,khớp
+4,ensemble_sym,post-dx-avg,sym,0.7882,0.7882,0.9130,0.9130,0.8257,0.8257,khớp

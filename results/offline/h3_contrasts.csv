@@ -1,0 +1,25 @@
+encoder,llm,narrow,wide,gap_narrow,gap_wide,wide_minus_narrow,ci_lo,ci_hi,verdict
+deberta_sym,llm_yn,SYNONYM,SUBSET,0.1879,0.0714,-0.1165,-0.1757,-0.0583,ngược H3
+deberta_sym,llm_yn,SYNONYM,NEG_gold,0.1879,-0.0873,-0.2753,-0.3366,-0.2116,ngược H3
+deberta_sym,llm_yn,SYNONYM,NEG_group_NO_OVERLAP_OTHER,0.1879,0.0418,-0.1461,-0.2488,-0.0463,ngược H3
+deberta_sym,llm_yn,HYPERNYM,SUBSET,0.0497,0.0714,0.0217,-0.0448,0.0868,không phân biệt được
+deberta_sym,llm_yn,HYPERNYM,NEG_gold,0.0497,-0.0873,-0.1371,-0.2060,-0.0715,ngược H3
+deberta_sym,llm_yn,HYPERNYM,NEG_group_NO_OVERLAP_OTHER,0.0497,0.0418,-0.0079,-0.1128,0.0894,không phân biệt được
+deberta_sym,llm_zs_sym,SYNONYM,SUBSET,0.5466,0.1786,-0.3681,-0.4341,-0.3010,ngược H3
+deberta_sym,llm_zs_sym,SYNONYM,NEG_gold,0.5466,0.2534,-0.2932,-0.3623,-0.2253,ngược H3
+deberta_sym,llm_zs_sym,SYNONYM,NEG_group_NO_OVERLAP_OTHER,0.5466,0.0753,-0.4713,-0.5740,-0.3692,ngược H3
+deberta_sym,llm_zs_sym,HYPERNYM,SUBSET,0.1354,0.1786,0.0432,-0.0359,0.1238,không phân biệt được
+deberta_sym,llm_zs_sym,HYPERNYM,NEG_gold,0.1354,0.2534,0.1181,0.0368,0.2018,đúng H3
+deberta_sym,llm_zs_sym,HYPERNYM,NEG_group_NO_OVERLAP_OTHER,0.1354,0.0753,-0.0600,-0.1721,0.0538,không phân biệt được
+xlmr_sym,llm_yn,SYNONYM,SUBSET,0.1478,0.0571,-0.0906,-0.1552,-0.0254,ngược H3
+xlmr_sym,llm_yn,SYNONYM,NEG_gold,0.1478,-0.1832,-0.3310,-0.4040,-0.2601,ngược H3
+xlmr_sym,llm_yn,SYNONYM,NEG_group_NO_OVERLAP_OTHER,0.1478,0.0209,-0.1269,-0.2497,-0.0064,ngược H3
+xlmr_sym,llm_yn,HYPERNYM,SUBSET,-0.0746,0.0571,0.1317,0.0465,0.2154,đúng H3
+xlmr_sym,llm_yn,HYPERNYM,NEG_gold,-0.0746,-0.1832,-0.1086,-0.1998,-0.0226,ngược H3
+xlmr_sym,llm_yn,HYPERNYM,NEG_group_NO_OVERLAP_OTHER,-0.0746,0.0209,0.0955,-0.0383,0.2285,không phân biệt được
+xlmr_sym,llm_zs_sym,SYNONYM,SUBSET,0.5065,0.1643,-0.3422,-0.4108,-0.2688,ngược H3
+xlmr_sym,llm_zs_sym,SYNONYM,NEG_gold,0.5065,0.1575,-0.3489,-0.4238,-0.2700,ngược H3
+xlmr_sym,llm_zs_sym,SYNONYM,NEG_group_NO_OVERLAP_OTHER,0.5065,0.0544,-0.4521,-0.5556,-0.3453,ngược H3
+xlmr_sym,llm_zs_sym,HYPERNYM,SUBSET,0.0110,0.1643,0.1532,0.0538,0.2546,đúng H3
+xlmr_sym,llm_zs_sym,HYPERNYM,NEG_gold,0.0110,0.1575,0.1465,0.0441,0.2469,đúng H3
+xlmr_sym,llm_zs_sym,HYPERNYM,NEG_group_NO_OVERLAP_OTHER,0.0110,0.0544,0.0433,-0.0861,0.1739,không phân biệt được

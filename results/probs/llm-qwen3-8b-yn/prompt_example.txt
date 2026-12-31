@@ -1,0 +1,16 @@
+<|im_start|>system
+You are an expert annotator of semantic relations between short phrases.<|im_end|>
+<|im_start|>user
+You will see two short phrases, A and B, taken from image captions or news headlines.
+Phrase A implies phrase B if, whenever A is true, B must also be true:
+everything A describes is also described by B.
+
+Phrase A: "<text1>"
+Phrase B: "<text2>"
+
+Does phrase A imply phrase B? Answer Yes or No only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

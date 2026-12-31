@@ -1,0 +1,25 @@
+<|im_start|>system
+You are an expert annotator of semantic relations between short phrases.<|im_end|>
+<|im_start|>user
+You will see two short phrases, A and B, taken from image captions or news headlines.
+Choose the relation that holds between them.
+
+1. Equivalent: A and B mean the same thing. Each one implies the other.
+2. A implies B, but B does not imply A: everything A describes is also described by B,
+   and A is more specific or adds information.
+   Example: A = "Everyone is hungry", B = "Someone is hungry".
+3. B implies A, but A does not imply B: everything B describes is also described by A,
+   and B is more specific or adds information.
+   Example: A = "Someone is hungry", B = "Everyone is hungry".
+4. Other: neither phrase implies the other. This includes phrases that are similar
+   but not equivalent, related, contrasting, or unrelated.
+
+Phrase A: "<text1>"
+Phrase B: "<text2>"
+
+Answer with the number of the relation only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

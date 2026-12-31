@@ -1,0 +1,1108 @@
+instance_id,pair_id,group,text1,text2,gold,cell,XLM-R,XLM-R+ĐXH,DeBERTa,DeBERTa+ĐXH,Ensemble+ĐXH
+dico_phrasis_0000001__en-en__original,dico_phrasis_0000001,SUBSET,Conservatives,Conservative opposition,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0000003__en-en__flipped,dico_phrasis_0000003,SUBSET,Japanese PM Shinzo Abe,Abe,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0000003__en-en__original,dico_phrasis_0000003,SUBSET,Abe,Japanese PM Shinzo Abe,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0000013__en-en__original,dico_phrasis_0000013,PARTIAL_OVERLAP/SYNONYM,Deputy Speaker of SA,as Sindh Assembly deputy speaker,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0000014__en-en__flipped,dico_phrasis_0000014,PARTIAL_OVERLAP/SYNONYM,'s youngest child Lady Soames,'s last child,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0000014__en-en__original,dico_phrasis_0000014,PARTIAL_OVERLAP/SYNONYM,'s last child,'s youngest child Lady Soames,BWD,chỉ XLM-R+ĐXH đúng,NEG,BWD,NEG,NEG,NEG
+dico_phrasis_0000017__en-en__original,dico_phrasis_0000017,SUBSET,in New Orleans shooting,at New Orleans Parade Shooting,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0000018__en-en__flipped,dico_phrasis_0000018,NUMBER_QUANT,of all Rage rallies,march of anger,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000018__en-en__original,dico_phrasis_0000018,NUMBER_QUANT,march of anger,of all Rage rallies,BWD,cả hai sai,EQ,EQ,BWD,EQ,EQ
+dico_phrasis_0000021__en-en__flipped,dico_phrasis_0000021,NUMBER_QUANT,Six killed,One dead,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0000021__en-en__original,dico_phrasis_0000021,NUMBER_QUANT,One dead,Six killed,BWD,chỉ XLM-R+ĐXH đúng,FWD,BWD,NEG,NEG,BWD
+dico_phrasis_0000023__en-en__flipped,dico_phrasis_0000023,SUBSET,Pope Francis,pope,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000023__en-en__original,dico_phrasis_0000023,SUBSET,pope,Pope Francis,BWD,cả hai sai,BWD,EQ,EQ,EQ,EQ
+dico_phrasis_0000024__en-en__original,dico_phrasis_0000024,SAME_CONTENT,destroy,in destroying,BWD,cả hai đúng,EQ,BWD,BWD,BWD,BWD
+dico_phrasis_0000027__en-en__flipped,dico_phrasis_0000027,PARTIAL_OVERLAP/SYNONYM,over Ed Snowden affair,over Edward Snowden,FWD,cả hai đúng,FWD,FWD,EQ,FWD,FWD
+dico_phrasis_0000028__en-en__flipped,dico_phrasis_0000028,NO_OVERLAP/SYNONYM,for plan,proposal,FWD,chỉ XLM-R+ĐXH đúng,EQ,FWD,EQ,EQ,EQ
+dico_phrasis_0000028__en-en__original,dico_phrasis_0000028,NO_OVERLAP/SYNONYM,proposal,for plan,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000029__en-en__flipped,dico_phrasis_0000029,NUMBER_QUANT,after full 5 years in captivity,after almost five years captivity,FWD,cả hai sai,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0000029__en-en__original,dico_phrasis_0000029,NUMBER_QUANT,after almost five years captivity,after full 5 years in captivity,BWD,cả hai sai,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0000033__en-en__flipped,dico_phrasis_0000033,NUMBER_QUANT,9 foreign tourists and one Pakistani,10 foreign tourists,FWD,cả hai đúng,FWD,FWD,BWD,FWD,FWD
+dico_phrasis_0000034__en-en__flipped,dico_phrasis_0000034,PARTIAL_OVERLAP/SYNONYM,"Venezuela Government , Opposition Head",Venezuelan opposition leader,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000034__en-en__original,dico_phrasis_0000034,PARTIAL_OVERLAP/SYNONYM,Venezuelan opposition leader,"Venezuela Government , Opposition Head",BWD,chỉ DeBERTa+ĐXH đúng,BWD,NEG,BWD,BWD,BWD
+dico_phrasis_0000039__en-en__flipped,dico_phrasis_0000039,PARTIAL_OVERLAP/HYPERNYM,after her eight-year-old daughter,after an eight-year-old girl,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000039__en-en__original,dico_phrasis_0000039,PARTIAL_OVERLAP/HYPERNYM,after an eight-year-old girl,after her eight-year-old daughter,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000042__en-en__flipped,dico_phrasis_0000042,PARTIAL_OVERLAP/SYNONYM,up 0.2 percent,0.2 pct.,FWD,cả hai đúng,NEG,FWD,FWD,FWD,FWD
+dico_phrasis_0000059__en-en__flipped,dico_phrasis_0000059,SUBSET,for costa concordia shipwreck disaster,over Costa Concordia disaster,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000059__en-en__original,dico_phrasis_0000059,SUBSET,over Costa Concordia disaster,for costa concordia shipwreck disaster,BWD,chỉ XLM-R+ĐXH đúng,NEG,BWD,EQ,EQ,EQ
+dico_phrasis_0000062__en-en__flipped,dico_phrasis_0000062,PARTIAL_OVERLAP/OTHER,in Canada train blaze,in Canadian train wreck,FWD,cả hai sai,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000062__en-en__original,dico_phrasis_0000062,PARTIAL_OVERLAP/OTHER,in Canadian train wreck,in Canada train blaze,BWD,cả hai sai,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000065__en-en__flipped,dico_phrasis_0000065,PARTIAL_OVERLAP/OTHER,South Africans,South Africa,FWD,cả hai đúng,FWD,FWD,NEG,FWD,FWD
+dico_phrasis_0000068__en-en__flipped,dico_phrasis_0000068,NO_OVERLAP/HYPERNYM,Mauls To Death,Kills,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000068__en-en__original,dico_phrasis_0000068,NO_OVERLAP/HYPERNYM,Kills,Mauls To Death,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000073__en-en__original,dico_phrasis_0000073,SUBSET,rates,interest rates,BWD,cả hai đúng,BWD,BWD,EQ,BWD,BWD
+dico_phrasis_0000077__en-en__flipped,dico_phrasis_0000077,PARTIAL_OVERLAP/OTHER,in Myrtle Beach shootings,in Miami shooting,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000077__en-en__original,dico_phrasis_0000077,PARTIAL_OVERLAP/OTHER,in Miami shooting,in Myrtle Beach shootings,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000079__en-en__flipped,dico_phrasis_0000079,PARTIAL_OVERLAP/HYPERNYM,for Iraq refinery,for Oil Refinery,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0000079__en-en__original,dico_phrasis_0000079,PARTIAL_OVERLAP/HYPERNYM,for Oil Refinery,for Iraq refinery,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,BWD,NEG,BWD
+dico_phrasis_0000082__en-en__flipped,dico_phrasis_0000082,NO_OVERLAP/HYPERNYM,Arizona wildfire,Blaze,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000082__en-en__original,dico_phrasis_0000082,NO_OVERLAP/HYPERNYM,Blaze,Arizona wildfire,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000085__en-en__flipped,dico_phrasis_0000085,NO_OVERLAP/OTHER,arms trafficking charges,sanctions,FWD,chỉ DeBERTa+ĐXH đúng,FWD,NEG,FWD,FWD,FWD
+dico_phrasis_0000085__en-en__original,dico_phrasis_0000085,NO_OVERLAP/OTHER,sanctions,arms trafficking charges,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000087__en-en__flipped,dico_phrasis_0000087,SUBSET,as national security adviser,as his security adviser,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000087__en-en__original,dico_phrasis_0000087,SUBSET,as his security adviser,as national security adviser,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000097__en-en__flipped,dico_phrasis_0000097,NO_OVERLAP/SYNONYM,Two ladies,Two women,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000097__en-en__original,dico_phrasis_0000097,NO_OVERLAP/SYNONYM,Two women,Two ladies,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000103__en-en__flipped,dico_phrasis_0000103,SAME_CONTENT,jumping over,jumps,FWD,cả hai đúng,FWD,FWD,NEG,FWD,FWD
+dico_phrasis_0000116__en-en__flipped,dico_phrasis_0000116,PARTIAL_OVERLAP/HYPERNYM,with purple football,with a purple ball,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000116__en-en__original,dico_phrasis_0000116,PARTIAL_OVERLAP/HYPERNYM,with a purple ball,with purple football,BWD,chỉ DeBERTa+ĐXH đúng,NEG,EQ,BWD,BWD,BWD
+dico_phrasis_0000119__en-en__flipped,dico_phrasis_0000119,NUMBER_QUANT,of children,of four children,FWD,chỉ DeBERTa+ĐXH đúng,BWD,BWD,FWD,FWD,FWD
+dico_phrasis_0000119__en-en__original,dico_phrasis_0000119,NUMBER_QUANT,of four children,of children,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0000125__en-en__flipped,dico_phrasis_0000125,PARTIAL_OVERLAP/OTHER,in an overgrown green grassy field,through green grass,FWD,chỉ XLM-R+ĐXH đúng,EQ,FWD,NEG,NEG,NEG
+dico_phrasis_0000125__en-en__original,dico_phrasis_0000125,PARTIAL_OVERLAP/OTHER,through green grass,in an overgrown green grassy field,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0000126__en-en__flipped,dico_phrasis_0000126,NO_OVERLAP/OTHER,on a hill,on a mountain,FWD,cả hai sai,EQ,NEG,NEG,NEG,NEG
+dico_phrasis_0000126__en-en__original,dico_phrasis_0000126,NO_OVERLAP/OTHER,on a mountain,on a hill,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000127__en-en__original,dico_phrasis_0000127,SAME_CONTENT,in the snow,through snow,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0000132__en-en__flipped,dico_phrasis_0000132,NO_OVERLAP/HYPERNYM,A kid,The person,FWD,cả hai đúng,EQ,FWD,FWD,FWD,FWD
+dico_phrasis_0000134__en-en__flipped,dico_phrasis_0000134,PARTIAL_OVERLAP/OTHER,A medium sized brown and white streaked dog,A white and tan dog,FWD,chỉ DeBERTa+ĐXH đúng,NEG,EQ,FWD,FWD,FWD
+dico_phrasis_0000134__en-en__original,dico_phrasis_0000134,PARTIAL_OVERLAP/OTHER,A white and tan dog,A medium sized brown and white streaked dog,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000141__en-en__flipped,dico_phrasis_0000141,SUBSET,in front of a pool,at a pool,FWD,chỉ DeBERTa+ĐXH đúng,EQ,NEG,FWD,FWD,FWD
+dico_phrasis_0000141__en-en__original,dico_phrasis_0000141,SUBSET,at a pool,in front of a pool,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000153__en-en__flipped,dico_phrasis_0000153,NO_OVERLAP/OTHER,through a watery field,through the grass,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0000153__en-en__original,dico_phrasis_0000153,NO_OVERLAP/OTHER,through the grass,through a watery field,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0000156__en-en__flipped,dico_phrasis_0000156,NO_OVERLAP/HYPERNYM,in a snowy field,in the white snow,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000156__en-en__original,dico_phrasis_0000156,NO_OVERLAP/HYPERNYM,in the white snow,in a snowy field,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000159__en-en__flipped,dico_phrasis_0000159,SAME_CONTENT,while carrying,is carrying,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000159__en-en__original,dico_phrasis_0000159,SAME_CONTENT,is carrying,while carrying,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000160__en-en__flipped,dico_phrasis_0000160,NO_OVERLAP/OTHER,under an expressway ledge,under the bridge,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0000160__en-en__original,dico_phrasis_0000160,NO_OVERLAP/OTHER,under the bridge,under an expressway ledge,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0000161__en-en__flipped,dico_phrasis_0000161,SAME_CONTENT,at the leg,one's leg,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000161__en-en__original,dico_phrasis_0000161,SAME_CONTENT,one's leg,at the leg,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000163__en-en__original,dico_phrasis_0000163,NO_OVERLAP/HYPERNYM,in the snow,on a snowy hill,BWD,cả hai đúng,EQ,BWD,BWD,BWD,BWD
+dico_phrasis_0000167__en-en__flipped,dico_phrasis_0000167,NO_OVERLAP/OTHER,A boy,a man,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000167__en-en__original,dico_phrasis_0000167,NO_OVERLAP/OTHER,a man,A boy,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000169__en-en__flipped,dico_phrasis_0000169,NUMBER_QUANT,The dogs,The two dogs,FWD,chỉ DeBERTa+ĐXH đúng,BWD,BWD,FWD,FWD,FWD
+dico_phrasis_0000169__en-en__original,dico_phrasis_0000169,NUMBER_QUANT,The two dogs,The dogs,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0000172__en-en__flipped,dico_phrasis_0000172,NO_OVERLAP/HYPERNYM,in a grassy plain,on the grass,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000172__en-en__original,dico_phrasis_0000172,NO_OVERLAP/HYPERNYM,on the grass,in a grassy plain,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000177__en-en__original,dico_phrasis_0000177,NUMBER_QUANT,one,A little girl,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0000180__en-en__original,dico_phrasis_0000180,SAME_CONTENT,with a stick,with sticks,BWD,cả hai đúng,FWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000181__en-en__flipped,dico_phrasis_0000181,PARTIAL_OVERLAP/OTHER,down a dirt path,on a dirt area,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0000181__en-en__original,dico_phrasis_0000181,PARTIAL_OVERLAP/OTHER,on a dirt area,down a dirt path,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,BWD,EQ
+dico_phrasis_0000184__en-en__flipped,dico_phrasis_0000184,NO_OVERLAP/OTHER,is kayaking,sails to,FWD,cả hai sai,EQ,NEG,NEG,NEG,NEG
+dico_phrasis_0000184__en-en__original,dico_phrasis_0000184,NO_OVERLAP/OTHER,sails to,is kayaking,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000190__en-en__flipped,dico_phrasis_0000190,PARTIAL_OVERLAP/SYNONYM,The brownish and white dogs,The tan and white dog,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000190__en-en__original,dico_phrasis_0000190,PARTIAL_OVERLAP/SYNONYM,The tan and white dog,The brownish and white dogs,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000195__en-en__flipped,dico_phrasis_0000195,PARTIAL_OVERLAP/HYPERNYM,St. Bernard dog,The large brown and white dog,FWD,chỉ DeBERTa+ĐXH đúng,NEG,BWD,NEG,FWD,BWD
+dico_phrasis_0000195__en-en__original,dico_phrasis_0000195,PARTIAL_OVERLAP/HYPERNYM,The large brown and white dog,St. Bernard dog,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,FWD
+dico_phrasis_0000198__en-en__flipped,dico_phrasis_0000198,PARTIAL_OVERLAP/HYPERNYM,a chocolate bar,a candy bar,FWD,cả hai sai,EQ,NEG,EQ,EQ,EQ
+dico_phrasis_0000198__en-en__original,dico_phrasis_0000198,PARTIAL_OVERLAP/HYPERNYM,a candy bar,a chocolate bar,BWD,cả hai sai,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000200__en-en__flipped,dico_phrasis_0000200,SAME_CONTENT,while standing,stands,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000200__en-en__original,dico_phrasis_0000200,SAME_CONTENT,stands,while standing,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000205__en-en__flipped,dico_phrasis_0000205,PARTIAL_OVERLAP/OTHER,The German shepherd dog,The black dog,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000205__en-en__original,dico_phrasis_0000205,PARTIAL_OVERLAP/OTHER,The black dog,The German shepherd dog,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000207__en-en__flipped,dico_phrasis_0000207,NO_OVERLAP/HYPERNYM,The toddler,The child,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000207__en-en__original,dico_phrasis_0000207,NO_OVERLAP/HYPERNYM,The child,The toddler,BWD,chỉ DeBERTa+ĐXH đúng,BWD,EQ,BWD,BWD,BWD
+dico_phrasis_0000211__en-en__flipped,dico_phrasis_0000211,NO_OVERLAP/OTHER,suddenly falls asleep,is sleeping,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0000211__en-en__original,dico_phrasis_0000211,NO_OVERLAP/OTHER,is sleeping,suddenly falls asleep,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0000219__en-en__flipped,dico_phrasis_0000219,NO_OVERLAP/OTHER,around the flat snowy street,across the snow,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,FWD,NEG,FWD
+dico_phrasis_0000219__en-en__original,dico_phrasis_0000219,NO_OVERLAP/OTHER,across the snow,around the flat snowy street,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0000221__en-en__flipped,dico_phrasis_0000221,NO_OVERLAP/OTHER,in a grassy green field,in a yard,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0000221__en-en__original,dico_phrasis_0000221,NO_OVERLAP/OTHER,in a yard,in a grassy green field,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0000223__en-en__flipped,dico_phrasis_0000223,SUBSET,of a brown bull,while a bull,FWD,cả hai sai,NEG,NEG,FWD,NEG,NEG
+dico_phrasis_0000223__en-en__original,dico_phrasis_0000223,SUBSET,while a bull,of a brown bull,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000226__en-en__flipped,dico_phrasis_0000226,NO_OVERLAP/OTHER,through a green yard,through the grass,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000226__en-en__original,dico_phrasis_0000226,NO_OVERLAP/OTHER,through the grass,through a green yard,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000237__en-en__flipped,dico_phrasis_0000237,PARTIAL_OVERLAP/SYNONYM,in Indonesia boat capsize,in Indonesia boat sinking,FWD,cả hai sai,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000237__en-en__original,dico_phrasis_0000237,PARTIAL_OVERLAP/SYNONYM,in Indonesia boat sinking,in Indonesia boat capsize,BWD,cả hai sai,EQ,NEG,EQ,EQ,EQ
+dico_phrasis_0000238__en-en__flipped,dico_phrasis_0000238,SAME_CONTENT,in mixed-sex school ` ban ',mixed sex schools ban,FWD,cả hai đúng,FWD,FWD,NEG,FWD,FWD
+dico_phrasis_0000249__en-en__flipped,dico_phrasis_0000249,NUMBER_QUANT,its first memorial,remembered,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000249__en-en__original,dico_phrasis_0000249,NUMBER_QUANT,remembered,its first memorial,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000252__en-en__flipped,dico_phrasis_0000252,NUMBER_QUANT,Some county officials,NM County,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000252__en-en__original,dico_phrasis_0000252,NUMBER_QUANT,NM County,Some county officials,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000253__en-en__flipped,dico_phrasis_0000253,PARTIAL_OVERLAP/HYPERNYM,Mumbai police,Indian police,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0000253__en-en__original,dico_phrasis_0000253,PARTIAL_OVERLAP/HYPERNYM,Indian police,Mumbai police,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0000260__en-en__flipped,dico_phrasis_0000260,NO_OVERLAP/OTHER,Taliban prison break,Pakistan jailbreak,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0000260__en-en__original,dico_phrasis_0000260,NO_OVERLAP/OTHER,Pakistan jailbreak,Taliban prison break,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0000265__en-en__flipped,dico_phrasis_0000265,NUMBER_QUANT,every world power,six global powers,FWD,chỉ DeBERTa+ĐXH đúng,FWD,BWD,FWD,FWD,FWD
+dico_phrasis_0000265__en-en__original,dico_phrasis_0000265,NUMBER_QUANT,six global powers,every world power,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0000274__en-en__flipped,dico_phrasis_0000274,PARTIAL_OVERLAP/OTHER,Afghan president,Afghan legislator,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000274__en-en__original,dico_phrasis_0000274,PARTIAL_OVERLAP/OTHER,Afghan legislator,Afghan president,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000276__en-en__flipped,dico_phrasis_0000276,NO_OVERLAP/HYPERNYM,Contraceptive pill,Birth Control,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000276__en-en__original,dico_phrasis_0000276,NO_OVERLAP/HYPERNYM,Birth Control,Contraceptive pill,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000277__en-en__flipped,dico_phrasis_0000277,NO_OVERLAP/HYPERNYM,stroke,health problem,FWD,chỉ DeBERTa+ĐXH đúng,EQ,NEG,FWD,FWD,FWD
+dico_phrasis_0000277__en-en__original,dico_phrasis_0000277,NO_OVERLAP/HYPERNYM,health problem,stroke,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000280__en-en__flipped,dico_phrasis_0000280,PARTIAL_OVERLAP/OTHER,war-torn family unions,family reunions,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000280__en-en__original,dico_phrasis_0000280,PARTIAL_OVERLAP/OTHER,family reunions,war-torn family unions,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000289__en-en__flipped,dico_phrasis_0000289,NUMBER_QUANT,Over 70 dead,Up to 50 dead,FWD,chỉ XLM-R+ĐXH đúng,BWD,FWD,NEG,NEG,FWD
+dico_phrasis_0000289__en-en__original,dico_phrasis_0000289,NUMBER_QUANT,Up to 50 dead,Over 70 dead,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0000292__en-en__flipped,dico_phrasis_0000292,NUMBER_QUANT,for every new settler homes,900 settlement homes,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0000292__en-en__original,dico_phrasis_0000292,NUMBER_QUANT,900 settlement homes,for every new settler homes,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0000293__en-en__flipped,dico_phrasis_0000293,SUBSET,at Washington 's National Mall,on the National Mall,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000293__en-en__original,dico_phrasis_0000293,SUBSET,on the National Mall,at Washington 's National Mall,BWD,chỉ DeBERTa+ĐXH đúng,NEG,EQ,BWD,BWD,BWD
+dico_phrasis_0000296__en-en__flipped,dico_phrasis_0000296,PARTIAL_OVERLAP/SYNONYM,"Virginia 's ex-Gov . Bob McDonnell , wife",Ex-Virginia governor Bob McDonnell,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,EQ,FWD,EQ
+dico_phrasis_0000296__en-en__original,dico_phrasis_0000296,PARTIAL_OVERLAP/SYNONYM,Ex-Virginia governor Bob McDonnell,"Virginia 's ex-Gov . Bob McDonnell , wife",BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0000301__en-en__flipped,dico_phrasis_0000301,PARTIAL_OVERLAP/SYNONYM,as Fed 's next chair,as Fed head,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000301__en-en__original,dico_phrasis_0000301,PARTIAL_OVERLAP/SYNONYM,as Fed head,as Fed 's next chair,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000311__en-en__flipped,dico_phrasis_0000311,SUBSET,Syria chemical weapon stockpile,Syria 's chemical weapons,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000311__en-en__original,dico_phrasis_0000311,SUBSET,Syria 's chemical weapons,Syria chemical weapon stockpile,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000315__en-en__flipped,dico_phrasis_0000315,NO_OVERLAP/OTHER,Former New Mexico Gov. Richardson,president,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0000315__en-en__original,dico_phrasis_0000315,NO_OVERLAP/OTHER,president,Former New Mexico Gov. Richardson,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0000316__en-en__original,dico_phrasis_0000316,NUMBER_QUANT,11 Dead,kill 89,BWD,cả hai đúng,BWD,BWD,NEG,BWD,BWD
+dico_phrasis_0000318__en-en__flipped,dico_phrasis_0000318,NO_OVERLAP/SYNONYM,among 5 dead,Five killed,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,EQ,EQ,FWD
+dico_phrasis_0000318__en-en__original,dico_phrasis_0000318,NO_OVERLAP/SYNONYM,Five killed,among 5 dead,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,EQ,BWD
+dico_phrasis_0000319__en-en__flipped,dico_phrasis_0000319,PARTIAL_OVERLAP/OTHER,Israel airstrikes,Israel planes,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000319__en-en__original,dico_phrasis_0000319,PARTIAL_OVERLAP/OTHER,Israel planes,Israel airstrikes,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000322__en-en__original,dico_phrasis_0000322,PARTIAL_OVERLAP/HYPERNYM,president 's call for dialogue,to Morsi dialogue call,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0000323__en-en__flipped,dico_phrasis_0000323,NO_OVERLAP/HYPERNYM,Sistine Chapel,Vatican,FWD,cả hai sai,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000323__en-en__original,dico_phrasis_0000323,NO_OVERLAP/HYPERNYM,Vatican,Sistine Chapel,BWD,cả hai sai,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000333__en-en__flipped,dico_phrasis_0000333,PARTIAL_OVERLAP/SYNONYM,in 2020 Tokyo Olympics,Tokyo 2020 Olympic Games,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000333__en-en__original,dico_phrasis_0000333,PARTIAL_OVERLAP/SYNONYM,Tokyo 2020 Olympic Games,in 2020 Tokyo Olympics,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000344__en-en__flipped,dico_phrasis_0000344,PARTIAL_OVERLAP/OTHER,to US debt ceiling deals,in debt ceiling talks,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,NEG
+dico_phrasis_0000344__en-en__original,dico_phrasis_0000344,PARTIAL_OVERLAP/OTHER,in debt ceiling talks,to US debt ceiling deals,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,NEG,BWD,NEG
+dico_phrasis_0000346__en-en__flipped,dico_phrasis_0000346,NO_OVERLAP/OTHER,Obama,US government,FWD,cả hai sai,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0000346__en-en__original,dico_phrasis_0000346,NO_OVERLAP/OTHER,US government,Obama,BWD,cả hai sai,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0000349__en-en__flipped,dico_phrasis_0000349,SUBSET,in favor of son,for son,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000349__en-en__original,dico_phrasis_0000349,SUBSET,for son,in favor of son,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000350__en-en__flipped,dico_phrasis_0000350,NUMBER_QUANT,of all people,8-10 people,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0000350__en-en__original,dico_phrasis_0000350,NUMBER_QUANT,8-10 people,of all people,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,BWD,NEG,BWD
+dico_phrasis_0000356__en-en__flipped,dico_phrasis_0000356,PARTIAL_OVERLAP/OTHER,Tunisia opposition leader,Tunisian opposition politician,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000356__en-en__original,dico_phrasis_0000356,PARTIAL_OVERLAP/OTHER,Tunisian opposition politician,Tunisia opposition leader,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000358__en-en__flipped,dico_phrasis_0000358,NO_OVERLAP/SYNONYM,on flight,flies,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000358__en-en__original,dico_phrasis_0000358,NO_OVERLAP/SYNONYM,flies,on flight,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000363__en-en__flipped,dico_phrasis_0000363,SUBSET,on Cyprus banks,of Banks,FWD,cả hai đúng,FWD,FWD,NEG,FWD,FWD
+dico_phrasis_0000368__en-en__flipped,dico_phrasis_0000368,NUMBER_QUANT,NATO troops,NATO 3 troops,FWD,chỉ DeBERTa+ĐXH đúng,BWD,BWD,FWD,FWD,FWD
+dico_phrasis_0000368__en-en__original,dico_phrasis_0000368,NUMBER_QUANT,NATO 3 troops,NATO troops,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0000369__en-en__flipped,dico_phrasis_0000369,PARTIAL_OVERLAP/HYPERNYM,Asiana Air Boeing 777 crash,as Boeing 777 jet crash,FWD,chỉ DeBERTa+ĐXH đúng,NEG,BWD,FWD,FWD,FWD
+dico_phrasis_0000369__en-en__original,dico_phrasis_0000369,PARTIAL_OVERLAP/HYPERNYM,as Boeing 777 jet crash,Asiana Air Boeing 777 crash,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0000370__en-en__flipped,dico_phrasis_0000370,SUBSET,on Syria military action,over Syria action,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000370__en-en__original,dico_phrasis_0000370,SUBSET,over Syria action,on Syria military action,BWD,chỉ DeBERTa+ĐXH đúng,BWD,NEG,BWD,BWD,BWD
+dico_phrasis_0000371__en-en__flipped,dico_phrasis_0000371,NO_OVERLAP/HYPERNYM,in North Waziristan,in northwest Pakistan,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000371__en-en__original,dico_phrasis_0000371,NO_OVERLAP/HYPERNYM,in northwest Pakistan,in North Waziristan,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000375__en-en__flipped,dico_phrasis_0000375,NO_OVERLAP/HYPERNYM,to deliver statement,to speak,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000375__en-en__original,dico_phrasis_0000375,NO_OVERLAP/HYPERNYM,to speak,to deliver statement,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000376__en-en__flipped,dico_phrasis_0000376,NUMBER_QUANT,Five dead,Four dead,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000376__en-en__original,dico_phrasis_0000376,NUMBER_QUANT,Four dead,Five dead,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000377__en-en__original,dico_phrasis_0000377,PARTIAL_OVERLAP/HYPERNYM,in Indonesia train accident,as Indonesia train collides with fuel truck,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0000385__en-en__flipped,dico_phrasis_0000385,PARTIAL_OVERLAP/HYPERNYM,at Athens shopping mall,at Greek shopping mall,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000385__en-en__original,dico_phrasis_0000385,PARTIAL_OVERLAP/HYPERNYM,at Greek shopping mall,at Athens shopping mall,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000389__en-en__flipped,dico_phrasis_0000389,PARTIAL_OVERLAP/HYPERNYM,on Strong US Jobs Data,of upbeat data,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000389__en-en__original,dico_phrasis_0000389,PARTIAL_OVERLAP/HYPERNYM,of upbeat data,on Strong US Jobs Data,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000390__en-en__flipped,dico_phrasis_0000390,NUMBER_QUANT,at least 75,47 people,FWD,cả hai đúng,FWD,FWD,NEG,FWD,FWD
+dico_phrasis_0000395__en-en__flipped,dico_phrasis_0000395,PARTIAL_OVERLAP/HYPERNYM,Pakistani Taliban chief Hakimullah Mehsud,as new Pakistani Taliban leader,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000395__en-en__original,dico_phrasis_0000395,PARTIAL_OVERLAP/HYPERNYM,as new Pakistani Taliban leader,Pakistani Taliban chief Hakimullah Mehsud,BWD,cả hai sai,NEG,NEG,BWD,NEG,NEG
+dico_phrasis_0000401__en-en__flipped,dico_phrasis_0000401,PARTIAL_OVERLAP/SYNONYM,After Buckingham Palace Arrest,arrested to Buckingham Palace,FWD,cả hai sai,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000401__en-en__original,dico_phrasis_0000401,PARTIAL_OVERLAP/SYNONYM,arrested to Buckingham Palace,After Buckingham Palace Arrest,BWD,cả hai sai,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000405__en-en__original,dico_phrasis_0000405,SAME_CONTENT,at Morsi rally,at Morsi rallies,BWD,cả hai đúng,EQ,BWD,BWD,BWD,BWD
+dico_phrasis_0000406__en-en__flipped,dico_phrasis_0000406,PARTIAL_OVERLAP/OTHER,Spanish train driver Garzon,Spanish train crash driver,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000406__en-en__original,dico_phrasis_0000406,PARTIAL_OVERLAP/OTHER,Spanish train crash driver,Spanish train driver Garzon,BWD,cả hai sai,NEG,NEG,BWD,NEG,NEG
+dico_phrasis_0000409__en-en__original,dico_phrasis_0000409,SUBSET,after drone strike,in US drone strike,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0000411__en-en__flipped,dico_phrasis_0000411,SUBSET,"mourn , celebrate",mourns,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000411__en-en__original,dico_phrasis_0000411,SUBSET,mourns,"mourn , celebrate",BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000419__en-en__flipped,dico_phrasis_0000419,SUBSET,in Boston Marathon attack,at Boston Marathon,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000419__en-en__original,dico_phrasis_0000419,SUBSET,at Boston Marathon,in Boston Marathon attack,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000421__en-en__flipped,dico_phrasis_0000421,SUBSET,Mubarak 's release request,Mubarak release,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000421__en-en__original,dico_phrasis_0000421,SUBSET,Mubarak release,Mubarak 's release request,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000422__en-en__original,dico_phrasis_0000422,NUMBER_QUANT,Five dead,8 dead,BWD,cả hai đúng,FWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000423__en-en__flipped,dico_phrasis_0000423,PARTIAL_OVERLAP/HYPERNYM,In Baquba Blasts,in Bomb Blasts in Iraq,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000423__en-en__original,dico_phrasis_0000423,PARTIAL_OVERLAP/HYPERNYM,in Bomb Blasts in Iraq,In Baquba Blasts,BWD,cả hai sai,NEG,NEG,BWD,NEG,NEG
+dico_phrasis_0000424__en-en__flipped,dico_phrasis_0000424,PARTIAL_OVERLAP/HYPERNYM,in Boston marathon bombing,in US marathon bomb,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000424__en-en__original,dico_phrasis_0000424,PARTIAL_OVERLAP/HYPERNYM,in US marathon bomb,in Boston marathon bombing,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000432__en-en__flipped,dico_phrasis_0000432,PARTIAL_OVERLAP/OTHER,with a black top and a necklace,with a big necklace,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,BWD,NEG,NEG
+dico_phrasis_0000432__en-en__original,dico_phrasis_0000432,PARTIAL_OVERLAP/OTHER,with a big necklace,with a black top and a necklace,BWD,chỉ XLM-R+ĐXH đúng,NEG,BWD,NEG,NEG,NEG
+dico_phrasis_0000437__en-en__flipped,dico_phrasis_0000437,NO_OVERLAP/HYPERNYM,outside a bookstore,by a shop,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000437__en-en__original,dico_phrasis_0000437,NO_OVERLAP/HYPERNYM,by a shop,outside a bookstore,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000447__en-en__original,dico_phrasis_0000447,NUMBER_QUANT,Two people,four people,BWD,cả hai đúng,FWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000449__en-en__flipped,dico_phrasis_0000449,PARTIAL_OVERLAP/HYPERNYM,A black car,A black vehicle,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000449__en-en__original,dico_phrasis_0000449,PARTIAL_OVERLAP/HYPERNYM,A black vehicle,A black car,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000450__en-en__original,dico_phrasis_0000450,NO_OVERLAP/HYPERNYM,on the sofa,on a green couch,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0000451__en-en__flipped,dico_phrasis_0000451,NO_OVERLAP/OTHER,a young boy,The man,FWD,cả hai đúng,NEG,FWD,FWD,FWD,FWD
+dico_phrasis_0000452__en-en__flipped,dico_phrasis_0000452,PARTIAL_OVERLAP/OTHER,A small orange and white dog,A brownish and white dog,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000452__en-en__original,dico_phrasis_0000452,PARTIAL_OVERLAP/OTHER,A brownish and white dog,A small orange and white dog,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000459__en-en__flipped,dico_phrasis_0000459,NUMBER_QUANT,Two young men,Couple guys,FWD,chỉ DeBERTa+ĐXH đúng,FWD,EQ,FWD,FWD,FWD
+dico_phrasis_0000459__en-en__original,dico_phrasis_0000459,NUMBER_QUANT,Couple guys,Two young men,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000460__en-en__flipped,dico_phrasis_0000460,SUBSET,Close up image,A close-up,FWD,cả hai sai,FWD,EQ,EQ,EQ,EQ
+dico_phrasis_0000460__en-en__original,dico_phrasis_0000460,SUBSET,A close-up,Close up image,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000462__en-en__flipped,dico_phrasis_0000462,SAME_CONTENT,Brown and white ducks,A brown duck and white duck,FWD,cả hai đúng,EQ,FWD,FWD,FWD,FWD
+dico_phrasis_0000464__en-en__original,dico_phrasis_0000464,SUBSET,with blue shirt,in a blue shirt and tan pants,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0000467__en-en__flipped,dico_phrasis_0000467,PARTIAL_OVERLAP/OTHER,with tan furniture and flat screen television,with large screen television,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0000467__en-en__original,dico_phrasis_0000467,PARTIAL_OVERLAP/OTHER,with large screen television,with tan furniture and flat screen television,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0000483__en-en__flipped,dico_phrasis_0000483,SAME_CONTENT,on the side,the side,FWD,cả hai đúng,FWD,FWD,EQ,FWD,FWD
+dico_phrasis_0000489__en-en__flipped,dico_phrasis_0000489,NUMBER_QUANT,Children,Four children,FWD,chỉ DeBERTa+ĐXH đúng,FWD,BWD,FWD,FWD,FWD
+dico_phrasis_0000489__en-en__original,dico_phrasis_0000489,NUMBER_QUANT,Four children,Children,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0000497__en-en__flipped,dico_phrasis_0000497,NUMBER_QUANT,of some runway,from the airport,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000497__en-en__original,dico_phrasis_0000497,NUMBER_QUANT,from the airport,of some runway,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000499__en-en__flipped,dico_phrasis_0000499,NO_OVERLAP/HYPERNYM,"inside a cow-schemed , fur-covered dome",inside and black and white furry enclosure,FWD,cả hai sai,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0000499__en-en__original,dico_phrasis_0000499,NO_OVERLAP/HYPERNYM,inside and black and white furry enclosure,"inside a cow-schemed , fur-covered dome",BWD,cả hai sai,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0000525__en-en__flipped,dico_phrasis_0000525,NO_OVERLAP/HYPERNYM,on the ocean,on the water,FWD,chỉ DeBERTa+ĐXH đúng,EQ,NEG,FWD,FWD,FWD
+dico_phrasis_0000525__en-en__original,dico_phrasis_0000525,NO_OVERLAP/HYPERNYM,on the water,on the ocean,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000538__en-en__flipped,dico_phrasis_0000538,SUBSET,A close up view,Close up,FWD,cả hai đúng,FWD,FWD,EQ,FWD,FWD
+dico_phrasis_0000544__en-en__flipped,dico_phrasis_0000544,NO_OVERLAP/OTHER,with beer and food,that has drinks,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000544__en-en__original,dico_phrasis_0000544,NO_OVERLAP/OTHER,that has drinks,with beer and food,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000551__en-en__flipped,dico_phrasis_0000551,SUBSET,Large green boat,on boat,FWD,chỉ XLM-R+ĐXH đúng,NEG,FWD,NEG,NEG,NEG
+dico_phrasis_0000551__en-en__original,dico_phrasis_0000551,SUBSET,on boat,Large green boat,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0000555__en-en__flipped,dico_phrasis_0000555,NUMBER_QUANT,A group of horses,Two horses,FWD,chỉ DeBERTa+ĐXH đúng,FWD,EQ,FWD,FWD,FWD
+dico_phrasis_0000555__en-en__original,dico_phrasis_0000555,NUMBER_QUANT,Two horses,A group of horses,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000573__en-en__flipped,dico_phrasis_0000573,NO_OVERLAP/HYPERNYM,from a car,from a passenger vehicle,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000573__en-en__original,dico_phrasis_0000573,NO_OVERLAP/HYPERNYM,from a passenger vehicle,from a car,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0000576__en-en__flipped,dico_phrasis_0000576,NUMBER_QUANT,some dirt bikes,a bicycle,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0000576__en-en__original,dico_phrasis_0000576,NUMBER_QUANT,a bicycle,some dirt bikes,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0000578__en-en__flipped,dico_phrasis_0000578,NO_OVERLAP/HYPERNYM,with snacks,containing food,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000578__en-en__original,dico_phrasis_0000578,NO_OVERLAP/HYPERNYM,containing food,with snacks,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000594__en-en__flipped,dico_phrasis_0000594,NO_OVERLAP/OTHER,A bulldog,A pug dog,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000594__en-en__original,dico_phrasis_0000594,NO_OVERLAP/OTHER,A pug dog,A bulldog,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000605__en-en__flipped,dico_phrasis_0000605,SUBSET,inside an indoor station,in a station,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000605__en-en__original,dico_phrasis_0000605,SUBSET,in a station,inside an indoor station,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000608__en-en__flipped,dico_phrasis_0000608,SUBSET,being held and petted,being petted,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000608__en-en__original,dico_phrasis_0000608,SUBSET,being petted,being held and petted,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000616__en-en__flipped,dico_phrasis_0000616,PARTIAL_OVERLAP/SYNONYM,The wall-mounted flat-screen TV,of a television screen,FWD,cả hai sai,EQ,EQ,FWD,NEG,EQ
+dico_phrasis_0000616__en-en__original,dico_phrasis_0000616,PARTIAL_OVERLAP/SYNONYM,of a television screen,The wall-mounted flat-screen TV,BWD,cả hai sai,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000618__en-en__original,dico_phrasis_0000618,PARTIAL_OVERLAP/HYPERNYM,Two people,Two women,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0000619__en-en__flipped,dico_phrasis_0000619,NUMBER_QUANT,A group of people,Six people,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000619__en-en__original,dico_phrasis_0000619,NUMBER_QUANT,Six people,A group of people,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000630__en-en__flipped,dico_phrasis_0000630,PARTIAL_OVERLAP/OTHER,on the edge of a road with a lake and a mountain in the background,beside a road and a lake,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000630__en-en__original,dico_phrasis_0000630,PARTIAL_OVERLAP/OTHER,beside a road and a lake,on the edge of a road with a lake and a mountain in the background,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0000637__en-en__original,dico_phrasis_0000637,NO_OVERLAP/SYNONYM,for the Philippine nation,to Philippines,EQ,cả hai đúng,EQ,EQ,NEG,EQ,EQ
+dico_phrasis_0000640__en-en__flipped,dico_phrasis_0000640,NUMBER_QUANT,three goals scored by Ronaldo,Ronaldo 's hat trick,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0000640__en-en__original,dico_phrasis_0000640,NUMBER_QUANT,Ronaldo 's hat trick,three goals scored by Ronaldo,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,EQ,FWD,EQ
+dico_phrasis_0000641__en-en__flipped,dico_phrasis_0000641,PARTIAL_OVERLAP/HYPERNYM,In Bhutto Death,over Bhutto murder,EQ,cả hai sai,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0000641__en-en__original,dico_phrasis_0000641,PARTIAL_OVERLAP/HYPERNYM,over Bhutto murder,In Bhutto Death,EQ,cả hai sai,FWD,FWD,EQ,NEG,FWD
+dico_phrasis_0000643__en-en__flipped,dico_phrasis_0000643,SUBSET,Shehla Raza,Shehla Raza herself,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000643__en-en__original,dico_phrasis_0000643,SUBSET,Shehla Raza herself,Shehla Raza,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000660__en-en__flipped,dico_phrasis_0000660,PARTIAL_OVERLAP/OTHER,Former Pakistan military ruler Pervez Musharraf,Former Pakistan President Pervez Musharraf,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000660__en-en__original,dico_phrasis_0000660,PARTIAL_OVERLAP/OTHER,Former Pakistan President Pervez Musharraf,Former Pakistan military ruler Pervez Musharraf,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000670__en-en__flipped,dico_phrasis_0000670,PARTIAL_OVERLAP/SYNONYM,American football player Aaron Hernandez,Pro football player Aaron Hernandez,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000670__en-en__original,dico_phrasis_0000670,PARTIAL_OVERLAP/SYNONYM,Pro football player Aaron Hernandez,American football player Aaron Hernandez,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000672__en-en__flipped,dico_phrasis_0000672,SAME_CONTENT,for lifting,after lifting,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000672__en-en__original,dico_phrasis_0000672,SAME_CONTENT,after lifting,for lifting,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000677__en-en__flipped,dico_phrasis_0000677,NO_OVERLAP/HYPERNYM,as Egyptian forces,as Egypt police,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000677__en-en__original,dico_phrasis_0000677,NO_OVERLAP/HYPERNYM,as Egypt police,as Egyptian forces,EQ,cả hai sai,EQ,NEG,NEG,NEG,NEG
+dico_phrasis_0000682__en-en__flipped,dico_phrasis_0000682,SAME_CONTENT,3 U.S. Diplomats,three U.S. diplomats,EQ,chỉ DeBERTa+ĐXH đúng,FWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000682__en-en__original,dico_phrasis_0000682,SAME_CONTENT,three U.S. diplomats,3 U.S. Diplomats,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000686__en-en__flipped,dico_phrasis_0000686,SUBSET,after fire breaks out in Moscow Metro,in Moscow metro fire,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000686__en-en__original,dico_phrasis_0000686,SUBSET,in Moscow metro fire,after fire breaks out in Moscow Metro,EQ,chỉ DeBERTa+ĐXH đúng,EQ,BWD,EQ,EQ,EQ
+dico_phrasis_0000687__en-en__flipped,dico_phrasis_0000687,PARTIAL_OVERLAP/SYNONYM,for mass rally,for mass march,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000687__en-en__original,dico_phrasis_0000687,PARTIAL_OVERLAP/SYNONYM,for mass march,for mass rally,EQ,cả hai sai,NEG,NEG,EQ,NEG,NEG
+dico_phrasis_0000696__en-en__flipped,dico_phrasis_0000696,PARTIAL_OVERLAP/OTHER,citing Qaeda threats,Over Al Qaeda Threat,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,NEG
+dico_phrasis_0000696__en-en__original,dico_phrasis_0000696,PARTIAL_OVERLAP/OTHER,Over Al Qaeda Threat,citing Qaeda threats,EQ,chỉ XLM-R+ĐXH đúng,NEG,EQ,NEG,BWD,NEG
+dico_phrasis_0000697__en-en__flipped,dico_phrasis_0000697,SAME_CONTENT,Paul Walker Fast and Furious star,' Fast &amp ; Furious ' star Paul Walker,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000697__en-en__original,dico_phrasis_0000697,SAME_CONTENT,' Fast &amp ; Furious ' star Paul Walker,Paul Walker Fast and Furious star,EQ,chỉ DeBERTa+ĐXH đúng,EQ,FWD,EQ,EQ,EQ
+dico_phrasis_0000703__en-en__original,dico_phrasis_0000703,NO_OVERLAP/SYNONYM,returns,hands back,EQ,cả hai đúng,BWD,EQ,BWD,EQ,EQ
+dico_phrasis_0000711__en-en__flipped,dico_phrasis_0000711,NO_OVERLAP/SYNONYM,of bribing,to pay off,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,NEG,EQ
+dico_phrasis_0000711__en-en__original,dico_phrasis_0000711,NO_OVERLAP/SYNONYM,to pay off,of bribing,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000720__en-en__flipped,dico_phrasis_0000720,PARTIAL_OVERLAP/SYNONYM,After Indian Girl 6,about 6-year-old Indian girl,EQ,cả hai sai,BWD,NEG,NEG,NEG,NEG
+dico_phrasis_0000720__en-en__original,dico_phrasis_0000720,PARTIAL_OVERLAP/SYNONYM,about 6-year-old Indian girl,After Indian Girl 6,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000721__en-en__flipped,dico_phrasis_0000721,SUBSET,Rabbi Ovadia Yosef,Ovadia Yosef,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0000721__en-en__original,dico_phrasis_0000721,SUBSET,Ovadia Yosef,Rabbi Ovadia Yosef,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000724__en-en__flipped,dico_phrasis_0000724,SAME_CONTENT,a man and a woman,A woman and a man,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,EQ,BWD
+dico_phrasis_0000724__en-en__original,dico_phrasis_0000724,SAME_CONTENT,A woman and a man,a man and a woman,EQ,chỉ DeBERTa+ĐXH đúng,BWD,FWD,EQ,EQ,FWD
+dico_phrasis_0000729__en-en__flipped,dico_phrasis_0000729,NO_OVERLAP/SYNONYM,A woman,An adult female,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000729__en-en__original,dico_phrasis_0000729,NO_OVERLAP/SYNONYM,An adult female,A woman,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0000731__en-en__flipped,dico_phrasis_0000731,SUBSET,inside a swimming pool,in the pool,EQ,chỉ DeBERTa+ĐXH đúng,EQ,FWD,EQ,EQ,EQ
+dico_phrasis_0000731__en-en__original,dico_phrasis_0000731,SUBSET,in the pool,inside a swimming pool,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000733__en-en__flipped,dico_phrasis_0000733,NO_OVERLAP/OTHER,through grass,across the grassy area,EQ,cả hai đúng,BWD,EQ,EQ,EQ,EQ
+dico_phrasis_0000741__en-en__flipped,dico_phrasis_0000741,SUBSET,The three children,a group of three children,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000741__en-en__original,dico_phrasis_0000741,SUBSET,a group of three children,The three children,EQ,chỉ DeBERTa+ĐXH đúng,EQ,FWD,EQ,EQ,EQ
+dico_phrasis_0000745__en-en__flipped,dico_phrasis_0000745,NO_OVERLAP/SYNONYM,is running quickly,sprints,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0000745__en-en__original,dico_phrasis_0000745,NO_OVERLAP/SYNONYM,sprints,is running quickly,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,EQ,FWD,EQ
+dico_phrasis_0000755__en-en__flipped,dico_phrasis_0000755,PARTIAL_OVERLAP/OTHER,colored boxes,multi-colored blocks,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000755__en-en__original,dico_phrasis_0000755,PARTIAL_OVERLAP/OTHER,multi-colored blocks,colored boxes,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000756__en-en__flipped,dico_phrasis_0000756,SUBSET,stand juggling,are juggling,EQ,cả hai sai,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000756__en-en__original,dico_phrasis_0000756,SUBSET,are juggling,stand juggling,EQ,cả hai sai,EQ,NEG,BWD,BWD,BWD
+dico_phrasis_0000763__en-en__flipped,dico_phrasis_0000763,PARTIAL_OVERLAP/SYNONYM,A tan dog,A brown dog,EQ,cả hai sai,NEG,NEG,EQ,NEG,NEG
+dico_phrasis_0000763__en-en__original,dico_phrasis_0000763,PARTIAL_OVERLAP/SYNONYM,A brown dog,A tan dog,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000767__en-en__flipped,dico_phrasis_0000767,NO_OVERLAP/SYNONYM,is bounding,leaping in long bounds,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000767__en-en__original,dico_phrasis_0000767,NO_OVERLAP/SYNONYM,leaping in long bounds,is bounding,EQ,cả hai sai,EQ,FWD,FWD,FWD,FWD
+dico_phrasis_0000772__en-en__flipped,dico_phrasis_0000772,SUBSET,kayaks,is riding a kayak,EQ,cả hai sai,BWD,NEG,NEG,NEG,NEG
+dico_phrasis_0000772__en-en__original,dico_phrasis_0000772,SUBSET,is riding a kayak,kayaks,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000775__en-en__flipped,dico_phrasis_0000775,NO_OVERLAP/SYNONYM,drawing in scents,is sniffing,EQ,cả hai đúng,NEG,EQ,EQ,EQ,EQ
+dico_phrasis_0000779__en-en__flipped,dico_phrasis_0000779,SAME_CONTENT,A brown and white dog,The white and brown dog,EQ,chỉ DeBERTa+ĐXH đúng,FWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000779__en-en__original,dico_phrasis_0000779,SAME_CONTENT,The white and brown dog,A brown and white dog,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000785__en-en__flipped,dico_phrasis_0000785,PARTIAL_OVERLAP/SYNONYM,in front of a snow covered mountain,in front of a snowy mountain,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000785__en-en__original,dico_phrasis_0000785,PARTIAL_OVERLAP/SYNONYM,in front of a snowy mountain,in front of a snow covered mountain,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000788__en-en__flipped,dico_phrasis_0000788,NO_OVERLAP/SYNONYM,upside-down,inverted,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000788__en-en__original,dico_phrasis_0000788,NO_OVERLAP/SYNONYM,inverted,upside-down,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000798__en-en__flipped,dico_phrasis_0000798,SUBSET,in the snow,in the white snow,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000798__en-en__original,dico_phrasis_0000798,SUBSET,in the white snow,in the snow,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0000799__en-en__flipped,dico_phrasis_0000799,NO_OVERLAP/SYNONYM,at the beach,by the seaside,EQ,cả hai đúng,NEG,EQ,EQ,EQ,EQ
+dico_phrasis_0000804__en-en__flipped,dico_phrasis_0000804,SUBSET,upon an open field,on a field,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000804__en-en__original,dico_phrasis_0000804,SUBSET,on a field,upon an open field,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000807__en-en__flipped,dico_phrasis_0000807,NO_OVERLAP/SYNONYM,moves up,climbs,EQ,chỉ DeBERTa+ĐXH đúng,EQ,NEG,EQ,EQ,EQ
+dico_phrasis_0000807__en-en__original,dico_phrasis_0000807,NO_OVERLAP/SYNONYM,climbs,moves up,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000808__en-en__flipped,dico_phrasis_0000808,SUBSET,A beagle,the dog of the beagle breed,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000808__en-en__original,dico_phrasis_0000808,SUBSET,the dog of the beagle breed,A beagle,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000811__en-en__flipped,dico_phrasis_0000811,NO_OVERLAP/HYPERNYM,on a beach,at a shoreline,EQ,cả hai sai,NEG,NEG,EQ,NEG,NEG
+dico_phrasis_0000811__en-en__original,dico_phrasis_0000811,NO_OVERLAP/HYPERNYM,at a shoreline,on a beach,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000812__en-en__flipped,dico_phrasis_0000812,SAME_CONTENT,across the grass,over grass,EQ,cả hai đúng,FWD,EQ,EQ,EQ,EQ
+dico_phrasis_0000814__en-en__flipped,dico_phrasis_0000814,PARTIAL_OVERLAP/SYNONYM,in a batman costume,in a batman suit,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000814__en-en__original,dico_phrasis_0000814,PARTIAL_OVERLAP/SYNONYM,in a batman suit,in a batman costume,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000817__en-en__flipped,dico_phrasis_0000817,NO_OVERLAP/OTHER,on rocks next to water,on a rocky seashore,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0000817__en-en__original,dico_phrasis_0000817,NO_OVERLAP/OTHER,on a rocky seashore,on rocks next to water,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,EQ,FWD,EQ
+dico_phrasis_0000825__en-en__flipped,dico_phrasis_0000825,SUBSET,through the snow,across snow-covered ground,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000825__en-en__original,dico_phrasis_0000825,SUBSET,across snow-covered ground,through the snow,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000829__en-en__flipped,dico_phrasis_0000829,NO_OVERLAP/SYNONYM,in the backgroud,behind them,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000829__en-en__original,dico_phrasis_0000829,NO_OVERLAP/SYNONYM,behind them,in the backgroud,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000832__en-en__original,dico_phrasis_0000832,NO_OVERLAP/SYNONYM,held between its jaws,in mouth,EQ,cả hai đúng,NEG,EQ,EQ,EQ,EQ
+dico_phrasis_0000833__en-en__flipped,dico_phrasis_0000833,SUBSET,holding a baseball,with a baseball,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000833__en-en__original,dico_phrasis_0000833,SUBSET,with a baseball,holding a baseball,EQ,chỉ DeBERTa+ĐXH đúng,EQ,NEG,EQ,EQ,EQ
+dico_phrasis_0000838__en-en__flipped,dico_phrasis_0000838,PARTIAL_OVERLAP/SYNONYM,through the shallow water,across water of little depth,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000838__en-en__original,dico_phrasis_0000838,PARTIAL_OVERLAP/SYNONYM,across water of little depth,through the shallow water,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000841__en-en__flipped,dico_phrasis_0000841,NUMBER_QUANT,toward a second man,to another man,EQ,chỉ XLM-R+ĐXH đúng,NEG,EQ,BWD,BWD,BWD
+dico_phrasis_0000841__en-en__original,dico_phrasis_0000841,NUMBER_QUANT,to another man,toward a second man,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0000846__en-en__original,dico_phrasis_0000846,SAME_CONTENT,about to catch,before catching,EQ,cả hai đúng,EQ,EQ,NEG,EQ,EQ
+dico_phrasis_0000849__en-en__flipped,dico_phrasis_0000849,SUBSET,through the deep snow,through deep snow pack,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000849__en-en__original,dico_phrasis_0000849,SUBSET,through deep snow pack,through the deep snow,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0000858__en-en__flipped,dico_phrasis_0000858,NO_OVERLAP/SYNONYM,over the hurdle,above a barrier,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000858__en-en__original,dico_phrasis_0000858,NO_OVERLAP/SYNONYM,above a barrier,over the hurdle,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000860__en-en__flipped,dico_phrasis_0000860,PARTIAL_OVERLAP/SYNONYM,John Demjanjuk convicted Nazi death camp guard,Former Nazi death camp guard Demjanjuk,EQ,cả hai sai,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0000860__en-en__original,dico_phrasis_0000860,PARTIAL_OVERLAP/SYNONYM,Former Nazi death camp guard Demjanjuk,John Demjanjuk convicted Nazi death camp guard,EQ,cả hai sai,BWD,BWD,EQ,NEG,BWD
+dico_phrasis_0000865__en-en__flipped,dico_phrasis_0000865,NO_OVERLAP/OTHER,tumbles,takes a beating,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0000865__en-en__original,dico_phrasis_0000865,NO_OVERLAP/OTHER,takes a beating,tumbles,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0000875__en-en__flipped,dico_phrasis_0000875,NO_OVERLAP/SYNONYM,fall sick,ill,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000875__en-en__original,dico_phrasis_0000875,NO_OVERLAP/SYNONYM,ill,fall sick,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000877__en-en__flipped,dico_phrasis_0000877,NO_OVERLAP/SYNONYM,left burning,ablaze,EQ,cả hai sai,EQ,FWD,FWD,FWD,FWD
+dico_phrasis_0000877__en-en__original,dico_phrasis_0000877,NO_OVERLAP/SYNONYM,ablaze,left burning,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000878__en-en__flipped,dico_phrasis_0000878,SAME_CONTENT,Deal on `` fiscal cliff '',fiscal cliff deal,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000878__en-en__original,dico_phrasis_0000878,SAME_CONTENT,fiscal cliff deal,Deal on `` fiscal cliff '',EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000889__en-en__flipped,dico_phrasis_0000889,NO_OVERLAP/OTHER,on lifting ban,on admitting,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0000889__en-en__original,dico_phrasis_0000889,NO_OVERLAP/OTHER,on admitting,on lifting ban,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0000894__en-en__flipped,dico_phrasis_0000894,PARTIAL_OVERLAP/SYNONYM,Blizzard wallops,Blizzard hammers,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000894__en-en__original,dico_phrasis_0000894,PARTIAL_OVERLAP/SYNONYM,Blizzard hammers,Blizzard wallops,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000895__en-en__flipped,dico_phrasis_0000895,PARTIAL_OVERLAP/SYNONYM,of Texas fertiliser plant blast,in Texas fertilizer plant blast,EQ,cả hai sai,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0000895__en-en__original,dico_phrasis_0000895,PARTIAL_OVERLAP/SYNONYM,in Texas fertilizer plant blast,of Texas fertiliser plant blast,EQ,cả hai sai,BWD,FWD,NEG,NEG,NEG
+dico_phrasis_0000903__en-en__original,dico_phrasis_0000903,PARTIAL_OVERLAP/SYNONYM,Record $ 38 bn,record US$ 38b,EQ,cả hai đúng,EQ,EQ,BWD,EQ,EQ
+dico_phrasis_0000906__en-en__flipped,dico_phrasis_0000906,PARTIAL_OVERLAP/SYNONYM,On New Constitution,within the country's newly adopted constitution,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0000906__en-en__original,dico_phrasis_0000906,PARTIAL_OVERLAP/SYNONYM,within the country's newly adopted constitution,On New Constitution,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0000910__en-en__flipped,dico_phrasis_0000910,SAME_CONTENT,to delay,may delay,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000910__en-en__original,dico_phrasis_0000910,SAME_CONTENT,may delay,to delay,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000920__en-en__flipped,dico_phrasis_0000920,SAME_CONTENT,three-week highs,3-wk high,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0000920__en-en__original,dico_phrasis_0000920,SAME_CONTENT,3-wk high,three-week highs,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000924__en-en__flipped,dico_phrasis_0000924,NO_OVERLAP/SYNONYM,China yuan,the Chinese renminbi,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000924__en-en__original,dico_phrasis_0000924,NO_OVERLAP/SYNONYM,the Chinese renminbi,China yuan,EQ,chỉ DeBERTa+ĐXH đúng,FWD,NEG,EQ,EQ,EQ
+dico_phrasis_0000936__en-en__original,dico_phrasis_0000936,PARTIAL_OVERLAP/SYNONYM,fresh election for president,fresh presidential election,EQ,cả hai đúng,EQ,EQ,FWD,EQ,EQ
+dico_phrasis_0000937__en-en__flipped,dico_phrasis_0000937,NUMBER_QUANT,All five accused,five accused,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0000937__en-en__original,dico_phrasis_0000937,NUMBER_QUANT,five accused,All five accused,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000938__en-en__original,dico_phrasis_0000938,NO_OVERLAP/SYNONYM,faces questions,questioned,EQ,cả hai đúng,EQ,EQ,FWD,EQ,EQ
+dico_phrasis_0000939__en-en__flipped,dico_phrasis_0000939,SUBSET,by judge,issued by a judge,EQ,cả hai đúng,EQ,EQ,BWD,EQ,EQ
+dico_phrasis_0000941__en-en__flipped,dico_phrasis_0000941,SAME_CONTENT,after helicopter pub crash,after helicopter crashes into pub,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000941__en-en__original,dico_phrasis_0000941,SAME_CONTENT,after helicopter crashes into pub,after helicopter pub crash,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000942__en-en__flipped,dico_phrasis_0000942,NO_OVERLAP/SYNONYM,East Coast,the United States' eastern seaboard,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0000942__en-en__original,dico_phrasis_0000942,NO_OVERLAP/SYNONYM,the United States' eastern seaboard,East Coast,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0000945__en-en__flipped,dico_phrasis_0000945,SAME_CONTENT,Five Palestinians,5 Palestinians,EQ,chỉ DeBERTa+ĐXH đúng,EQ,FWD,EQ,EQ,EQ
+dico_phrasis_0000945__en-en__original,dico_phrasis_0000945,SAME_CONTENT,5 Palestinians,Five Palestinians,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000948__en-en__original,dico_phrasis_0000948,PARTIAL_OVERLAP/SYNONYM,over police violence,over police crackdown,EQ,cả hai đúng,EQ,EQ,BWD,EQ,EQ
+dico_phrasis_0000949__en-en__flipped,dico_phrasis_0000949,PARTIAL_OVERLAP/SYNONYM,South Africa 's Nelson Mandela,South African icon Nelson Mandela,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0000949__en-en__original,dico_phrasis_0000949,PARTIAL_OVERLAP/SYNONYM,South African icon Nelson Mandela,South Africa 's Nelson Mandela,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0000950__en-en__flipped,dico_phrasis_0000950,NO_OVERLAP/OTHER,to set out,to announce,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000950__en-en__original,dico_phrasis_0000950,NO_OVERLAP/OTHER,to announce,to set out,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000952__en-en__flipped,dico_phrasis_0000952,PARTIAL_OVERLAP/SYNONYM,as rupee crisis,as rupee collapse,EQ,cả hai đúng,EQ,EQ,NEG,EQ,EQ
+dico_phrasis_0000953__en-en__flipped,dico_phrasis_0000953,PARTIAL_OVERLAP/SYNONYM,same-sex marriage,gay marriage,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000953__en-en__original,dico_phrasis_0000953,PARTIAL_OVERLAP/SYNONYM,gay marriage,same-sex marriage,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000954__en-en__flipped,dico_phrasis_0000954,PARTIAL_OVERLAP/SYNONYM,Martial Arts Schools,martial arts clubs,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,BWD,EQ
+dico_phrasis_0000954__en-en__original,dico_phrasis_0000954,PARTIAL_OVERLAP/SYNONYM,martial arts clubs,Martial Arts Schools,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0000955__en-en__original,dico_phrasis_0000955,SUBSET,at Boston Marathon,at the Boston Marathon event,EQ,cả hai đúng,BWD,EQ,EQ,EQ,EQ
+dico_phrasis_0000956__en-en__flipped,dico_phrasis_0000956,SAME_CONTENT,Kenya SC,Kenya Supreme Court,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000956__en-en__original,dico_phrasis_0000956,SAME_CONTENT,Kenya Supreme Court,Kenya SC,EQ,chỉ DeBERTa+ĐXH đúng,EQ,FWD,EQ,EQ,EQ
+dico_phrasis_0000966__en-en__flipped,dico_phrasis_0000966,PARTIAL_OVERLAP/SYNONYM,north . Europe,northern Europe,EQ,cả hai đúng,BWD,EQ,EQ,EQ,EQ
+dico_phrasis_0000967__en-en__flipped,dico_phrasis_0000967,PARTIAL_OVERLAP/SYNONYM,Syrian army,Syrian troops,EQ,chỉ DeBERTa+ĐXH đúng,EQ,BWD,EQ,EQ,EQ
+dico_phrasis_0000967__en-en__original,dico_phrasis_0000967,PARTIAL_OVERLAP/SYNONYM,Syrian troops,Syrian army,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000969__en-en__flipped,dico_phrasis_0000969,SAME_CONTENT,pay tribute,pays tribute,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0000969__en-en__original,dico_phrasis_0000969,SAME_CONTENT,pays tribute,pay tribute,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0000970__en-en__flipped,dico_phrasis_0000970,SUBSET,to Mandela,to Nelson Mandela,EQ,cả hai đúng,BWD,EQ,EQ,EQ,EQ
+dico_phrasis_0000973__en-en__flipped,dico_phrasis_0000973,PARTIAL_OVERLAP/SYNONYM,in Indonesian volcanic eruption,by Indonesia volcano eruption,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000973__en-en__original,dico_phrasis_0000973,PARTIAL_OVERLAP/SYNONYM,by Indonesia volcano eruption,in Indonesian volcanic eruption,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0000974__en-en__flipped,dico_phrasis_0000974,NO_OVERLAP/OTHER,close,end up,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000974__en-en__original,dico_phrasis_0000974,NO_OVERLAP/OTHER,end up,close,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0000978__en-en__flipped,dico_phrasis_0000978,SUBSET,US drone strike,Suspected U.S. drone strike,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000978__en-en__original,dico_phrasis_0000978,SUBSET,Suspected U.S. drone strike,US drone strike,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0000979__en-en__flipped,dico_phrasis_0000979,SAME_CONTENT,after pro-Morsi protest,to pro-Morsi protests,EQ,cả hai sai,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0000979__en-en__original,dico_phrasis_0000979,SAME_CONTENT,to pro-Morsi protests,after pro-Morsi protest,EQ,cả hai sai,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0000980__en-en__flipped,dico_phrasis_0000980,PARTIAL_OVERLAP/HYPERNYM,Bangladesh building collapse,Bangladesh building disaster,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0000980__en-en__original,dico_phrasis_0000980,PARTIAL_OVERLAP/HYPERNYM,Bangladesh building disaster,Bangladesh building collapse,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0000982__en-en__flipped,dico_phrasis_0000982,PARTIAL_OVERLAP/SYNONYM,in Belgian bus crash,in Belgian coach crash,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000982__en-en__original,dico_phrasis_0000982,PARTIAL_OVERLAP/SYNONYM,in Belgian coach crash,in Belgian bus crash,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0000990__en-en__flipped,dico_phrasis_0000990,PARTIAL_OVERLAP/SYNONYM,in China police station attack,in Chinese police station attack,EQ,cả hai đúng,BWD,EQ,EQ,EQ,EQ
+dico_phrasis_0000990__en-en__original,dico_phrasis_0000990,PARTIAL_OVERLAP/SYNONYM,in Chinese police station attack,in China police station attack,EQ,cả hai đúng,BWD,EQ,EQ,EQ,EQ
+dico_phrasis_0000993__en-en__flipped,dico_phrasis_0000993,PARTIAL_OVERLAP/SYNONYM,Pussy Riot participant Maria Alyokhina,Pussy Riot member Alyokhina,EQ,cả hai đúng,EQ,EQ,FWD,EQ,EQ
+dico_phrasis_0000994__en-en__flipped,dico_phrasis_0000994,SAME_CONTENT,May Housing,Housing in May,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,EQ,BWD,EQ
+dico_phrasis_0000994__en-en__original,dico_phrasis_0000994,SAME_CONTENT,Housing in May,May Housing,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0000995__en-en__flipped,dico_phrasis_0000995,NO_OVERLAP/SYNONYM,to Take Over,assumes,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0000995__en-en__original,dico_phrasis_0000995,NO_OVERLAP/SYNONYM,assumes,to Take Over,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,EQ,BWD,EQ
+dico_phrasis_0001001__en-en__flipped,dico_phrasis_0001001,PARTIAL_OVERLAP/HYPERNYM,"Gunshots , explosions","Shots , Explosions",EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001001__en-en__original,dico_phrasis_0001001,PARTIAL_OVERLAP/HYPERNYM,"Shots , Explosions","Gunshots , explosions",EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001004__en-en__flipped,dico_phrasis_0001004,NO_OVERLAP/OTHER,on protesters,amid protests,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001004__en-en__original,dico_phrasis_0001004,NO_OVERLAP/OTHER,amid protests,on protesters,EQ,chỉ XLM-R+ĐXH đúng,NEG,EQ,NEG,NEG,NEG
+dico_phrasis_0001008__en-en__flipped,dico_phrasis_0001008,NO_OVERLAP/SYNONYM,among dead,killed,EQ,cả hai sai,FWD,FWD,BWD,FWD,FWD
+dico_phrasis_0001008__en-en__original,dico_phrasis_0001008,NO_OVERLAP/SYNONYM,killed,among dead,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001015__en-en__flipped,dico_phrasis_0001015,NO_OVERLAP/SYNONYM,Plans To Get Married,to Marry,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0001015__en-en__original,dico_phrasis_0001015,NO_OVERLAP/SYNONYM,to Marry,Plans To Get Married,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0001020__en-en__flipped,dico_phrasis_0001020,SUBSET,set,sets off,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001020__en-en__original,dico_phrasis_0001020,SUBSET,sets off,set,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001021__en-en__flipped,dico_phrasis_0001021,PARTIAL_OVERLAP/SYNONYM,"Red grapes , blueberries",a combination of blueberries and crimson grapes,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001021__en-en__original,dico_phrasis_0001021,PARTIAL_OVERLAP/SYNONYM,a combination of blueberries and crimson grapes,"Red grapes , blueberries",EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001024__en-en__flipped,dico_phrasis_0001024,NO_OVERLAP/SYNONYM,from gunshot,from shot,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001024__en-en__original,dico_phrasis_0001024,NO_OVERLAP/SYNONYM,from shot,from gunshot,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001026__en-en__flipped,dico_phrasis_0001026,SUBSET,200 million USD,$ 200 million,EQ,chỉ DeBERTa+ĐXH đúng,EQ,FWD,EQ,EQ,EQ
+dico_phrasis_0001026__en-en__original,dico_phrasis_0001026,SUBSET,$ 200 million,200 million USD,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001041__en-en__flipped,dico_phrasis_0001041,NO_OVERLAP/SYNONYM,to talks,to negotiations,EQ,cả hai đúng,NEG,EQ,EQ,EQ,EQ
+dico_phrasis_0001044__en-en__flipped,dico_phrasis_0001044,SAME_CONTENT,for Prayers,with prayer,EQ,cả hai sai,FWD,NEG,FWD,FWD,NEG
+dico_phrasis_0001044__en-en__original,dico_phrasis_0001044,SAME_CONTENT,with prayer,for Prayers,EQ,cả hai sai,NEG,NEG,NEG,BWD,NEG
+dico_phrasis_0001045__en-en__flipped,dico_phrasis_0001045,SUBSET,Pope Francis,Francis,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0001045__en-en__original,dico_phrasis_0001045,SUBSET,Francis,Pope Francis,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0001052__en-en__flipped,dico_phrasis_0001052,PARTIAL_OVERLAP/SYNONYM,Powerful new earthquake,Strong new quake,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001052__en-en__original,dico_phrasis_0001052,PARTIAL_OVERLAP/SYNONYM,Strong new quake,Powerful new earthquake,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001054__en-en__flipped,dico_phrasis_0001054,PARTIAL_OVERLAP/HYPERNYM,"Designer , Socialite Lilly Pulitzer",Fashion designer Lilly Pulitzer,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001054__en-en__original,dico_phrasis_0001054,PARTIAL_OVERLAP/HYPERNYM,Fashion designer Lilly Pulitzer,"Designer , Socialite Lilly Pulitzer",EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001057__en-en__flipped,dico_phrasis_0001057,PARTIAL_OVERLAP/OTHER,tornado hit Oklahoma,to tornado-ravaged Oklahoma,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0001057__en-en__original,dico_phrasis_0001057,PARTIAL_OVERLAP/OTHER,to tornado-ravaged Oklahoma,tornado hit Oklahoma,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0001059__en-en__flipped,dico_phrasis_0001059,PARTIAL_OVERLAP/SYNONYM,Justice Adly Mansour,Top judge Mansour,EQ,cả hai sai,FWD,FWD,BWD,BWD,FWD
+dico_phrasis_0001059__en-en__original,dico_phrasis_0001059,PARTIAL_OVERLAP/SYNONYM,Top judge Mansour,Justice Adly Mansour,EQ,cả hai sai,BWD,BWD,EQ,FWD,BWD
+dico_phrasis_0001060__en-en__flipped,dico_phrasis_0001060,SAME_CONTENT,3 dead,Three dead,EQ,chỉ DeBERTa+ĐXH đúng,FWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001060__en-en__original,dico_phrasis_0001060,SAME_CONTENT,Three dead,3 dead,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001069__en-en__flipped,dico_phrasis_0001069,SUBSET,for granting asylum,for asylum,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0001069__en-en__original,dico_phrasis_0001069,SUBSET,for asylum,for granting asylum,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0001075__en-en__flipped,dico_phrasis_0001075,SAME_CONTENT,India building collapse,Building collapses in India,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001075__en-en__original,dico_phrasis_0001075,SAME_CONTENT,Building collapses in India,India building collapse,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001076__en-en__flipped,dico_phrasis_0001076,NO_OVERLAP/SYNONYM,visit,to go and see,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001076__en-en__original,dico_phrasis_0001076,NO_OVERLAP/SYNONYM,to go and see,visit,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001080__en-en__original,dico_phrasis_0001080,SUBSET,weapons that use toxic chemicals,'s chemical weapons,EQ,cả hai đúng,EQ,EQ,FWD,EQ,EQ
+dico_phrasis_0001090__en-en__flipped,dico_phrasis_0001090,NO_OVERLAP/SYNONYM,A sheep,an ovine animal,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0001090__en-en__original,dico_phrasis_0001090,NO_OVERLAP/SYNONYM,an ovine animal,A sheep,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0001096__en-en__flipped,dico_phrasis_0001096,NO_OVERLAP/SYNONYM,A group,a collection,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0001096__en-en__original,dico_phrasis_0001096,NO_OVERLAP/SYNONYM,a collection,A group,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,NEG,EQ
+dico_phrasis_0001099__en-en__flipped,dico_phrasis_0001099,PARTIAL_OVERLAP/SYNONYM,where `` u2 '' is written,with a U2 sign,EQ,cả hai đúng,EQ,EQ,NEG,EQ,EQ
+dico_phrasis_0001103__en-en__flipped,dico_phrasis_0001103,PARTIAL_OVERLAP/SYNONYM,A ginger and white cat,A orange and white cat,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001103__en-en__original,dico_phrasis_0001103,PARTIAL_OVERLAP/SYNONYM,A orange and white cat,A ginger and white cat,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001107__en-en__flipped,dico_phrasis_0001107,NO_OVERLAP/SYNONYM,with infant,with a baby,EQ,cả hai đúng,BWD,EQ,EQ,EQ,EQ
+dico_phrasis_0001120__en-en__flipped,dico_phrasis_0001120,NUMBER_QUANT,"A red , double-decker bus",a two-level bus painted red,EQ,cả hai đúng,EQ,EQ,FWD,EQ,EQ
+dico_phrasis_0001132__en-en__flipped,dico_phrasis_0001132,NO_OVERLAP/SYNONYM,in flight,flying,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001132__en-en__original,dico_phrasis_0001132,NO_OVERLAP/SYNONYM,flying,in flight,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001136__en-en__flipped,dico_phrasis_0001136,NO_OVERLAP/OTHER,on the street,along a city path,EQ,cả hai sai,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0001136__en-en__original,dico_phrasis_0001136,NO_OVERLAP/OTHER,along a city path,on the street,EQ,cả hai sai,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0001138__en-en__original,dico_phrasis_0001138,NO_OVERLAP/SYNONYM,the avian animals,Birds,EQ,cả hai đúng,FWD,EQ,EQ,EQ,EQ
+dico_phrasis_0001145__en-en__flipped,dico_phrasis_0001145,SUBSET,on the water,across the water's surface,EQ,cả hai đúng,EQ,EQ,BWD,EQ,EQ
+dico_phrasis_0001151__en-en__flipped,dico_phrasis_0001151,SUBSET,wearing a blue halter,with a blue halter,EQ,cả hai đúng,EQ,EQ,BWD,EQ,EQ
+dico_phrasis_0001154__en-en__original,dico_phrasis_0001154,NO_OVERLAP/HYPERNYM,a light-brown young dog,Tan puppy,EQ,cả hai đúng,NEG,EQ,BWD,EQ,EQ
+dico_phrasis_0001156__en-en__flipped,dico_phrasis_0001156,NO_OVERLAP/SYNONYM,on green grass,on a lawn,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001156__en-en__original,dico_phrasis_0001156,NO_OVERLAP/SYNONYM,on a lawn,on green grass,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001158__en-en__flipped,dico_phrasis_0001158,NO_OVERLAP/HYPERNYM,in a field,in a plain,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,NEG,EQ,NEG
+dico_phrasis_0001158__en-en__original,dico_phrasis_0001158,NO_OVERLAP/HYPERNYM,in a plain,in a field,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,NEG
+dico_phrasis_0001161__en-en__flipped,dico_phrasis_0001161,PARTIAL_OVERLAP/SYNONYM,on the window sill,on the window ledge,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001161__en-en__original,dico_phrasis_0001161,PARTIAL_OVERLAP/SYNONYM,on the window ledge,on the window sill,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001165__en-en__original,dico_phrasis_0001165,SUBSET,upon a runway path,on a runway,EQ,cả hai đúng,FWD,EQ,FWD,EQ,EQ
+dico_phrasis_0001170__en-en__flipped,dico_phrasis_0001170,PARTIAL_OVERLAP/HYPERNYM,of an old wooden fence,of a dilapidated wooden fence,EQ,cả hai sai,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001170__en-en__original,dico_phrasis_0001170,PARTIAL_OVERLAP/HYPERNYM,of a dilapidated wooden fence,of an old wooden fence,EQ,cả hai sai,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001172__en-en__flipped,dico_phrasis_0001172,NO_OVERLAP/SYNONYM,travels,is going,EQ,chỉ DeBERTa+ĐXH đúng,EQ,BWD,EQ,EQ,EQ
+dico_phrasis_0001172__en-en__original,dico_phrasis_0001172,NO_OVERLAP/SYNONYM,is going,travels,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001175__en-en__flipped,dico_phrasis_0001175,NO_OVERLAP/SYNONYM,Pile,a heap,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001175__en-en__original,dico_phrasis_0001175,NO_OVERLAP/SYNONYM,a heap,Pile,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001177__en-en__original,dico_phrasis_0001177,NO_OVERLAP/SYNONYM,an avian animal,Bird,EQ,cả hai đúng,FWD,EQ,EQ,EQ,EQ
+dico_phrasis_0001185__en-en__flipped,dico_phrasis_0001185,NO_OVERLAP/SYNONYM,on a sofa,on couch,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001185__en-en__original,dico_phrasis_0001185,NO_OVERLAP/SYNONYM,on couch,on a sofa,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001186__en-en__original,dico_phrasis_0001186,NO_OVERLAP/SYNONYM,The man,the adult male,EQ,cả hai đúng,BWD,EQ,EQ,EQ,EQ
+dico_phrasis_0001187__en-en__flipped,dico_phrasis_0001187,SAME_CONTENT,A women,A woman,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001187__en-en__original,dico_phrasis_0001187,SAME_CONTENT,A woman,A women,EQ,cả hai sai,FWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001189__en-en__flipped,dico_phrasis_0001189,SUBSET,afloat on the water,on the water,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,EQ,FWD,EQ
+dico_phrasis_0001189__en-en__original,dico_phrasis_0001189,SUBSET,on the water,afloat on the water,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0001192__en-en__original,dico_phrasis_0001192,NO_OVERLAP/SYNONYM,on a sidewalk,upon the pedestrian pavement,EQ,cả hai đúng,NEG,EQ,EQ,EQ,EQ
+dico_phrasis_0001205__en-en__original,dico_phrasis_0001205,NO_OVERLAP/SYNONYM,an adult female,Woman,EQ,cả hai đúng,FWD,EQ,EQ,EQ,EQ
+dico_phrasis_0001207__en-en__flipped,dico_phrasis_0001207,SUBSET,Four people,A group of four people,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001207__en-en__original,dico_phrasis_0001207,SUBSET,A group of four people,Four people,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001211__en-en__flipped,dico_phrasis_0001211,NO_OVERLAP/OTHER,on the green grass,on grassy field,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001211__en-en__original,dico_phrasis_0001211,NO_OVERLAP/OTHER,on grassy field,on the green grass,EQ,cả hai sai,EQ,FWD,EQ,FWD,FWD
+dico_phrasis_0001212__en-en__flipped,dico_phrasis_0001212,PARTIAL_OVERLAP/OTHER,Messy computer desk,Very crowded office desk,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001212__en-en__original,dico_phrasis_0001212,PARTIAL_OVERLAP/OTHER,Very crowded office desk,Messy computer desk,EQ,cả hai sai,NEG,NEG,FWD,NEG,NEG
+dico_phrasis_0001214__en-en__original,dico_phrasis_0001214,NO_OVERLAP/SYNONYM,holding on,clings,EQ,cả hai đúng,NEG,EQ,EQ,EQ,EQ
+dico_phrasis_0001219__en-en__flipped,dico_phrasis_0001219,SUBSET,inside a storage shed,in the shed,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0001219__en-en__original,dico_phrasis_0001219,SUBSET,in the shed,inside a storage shed,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0001224__en-en__flipped,dico_phrasis_0001224,SAME_CONTENT,onto the back,on the back,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,FWD
+dico_phrasis_0001224__en-en__original,dico_phrasis_0001224,SAME_CONTENT,on the back,onto the back,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,EQ,BWD
+dico_phrasis_0001228__en-en__flipped,dico_phrasis_0001228,SUBSET,along the railway tracks,down the tracks,EQ,chỉ XLM-R+ĐXH đúng,NEG,EQ,NEG,NEG,NEG
+dico_phrasis_0001228__en-en__original,dico_phrasis_0001228,SUBSET,down the tracks,along the railway tracks,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001230__en-en__flipped,dico_phrasis_0001230,PARTIAL_OVERLAP/SYNONYM,A tan dog,The brown dog,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,NEG
+dico_phrasis_0001230__en-en__original,dico_phrasis_0001230,PARTIAL_OVERLAP/SYNONYM,The brown dog,A tan dog,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,NEG
+dico_phrasis_0001233__en-en__flipped,dico_phrasis_0001233,SAME_CONTENT,drives down,driving down,EQ,chỉ DeBERTa+ĐXH đúng,BWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001233__en-en__original,dico_phrasis_0001233,SAME_CONTENT,driving down,drives down,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001234__en-en__flipped,dico_phrasis_0001234,NO_OVERLAP/HYPERNYM,driving quickly,racing,EQ,cả hai đúng,NEG,EQ,EQ,EQ,EQ
+dico_phrasis_0001235__en-en__flipped,dico_phrasis_0001235,NUMBER_QUANT,Every red sports car,All red-painted sports automobile,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001235__en-en__original,dico_phrasis_0001235,NUMBER_QUANT,All red-painted sports automobile,Every red sports car,EQ,chỉ DeBERTa+ĐXH đúng,EQ,FWD,EQ,EQ,EQ
+dico_phrasis_0001238__en-en__flipped,dico_phrasis_0001238,PARTIAL_OVERLAP/OTHER,on a metal bar,on a metal band,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001238__en-en__original,dico_phrasis_0001238,PARTIAL_OVERLAP/OTHER,on a metal band,on a metal bar,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001240__en-en__flipped,dico_phrasis_0001240,PARTIAL_OVERLAP/SYNONYM,at the dinner table,beside the dining table,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001240__en-en__original,dico_phrasis_0001240,PARTIAL_OVERLAP/SYNONYM,beside the dining table,at the dinner table,EQ,cả hai sai,EQ,NEG,NEG,NEG,NEG
+dico_phrasis_0001243__en-en__flipped,dico_phrasis_0001243,PARTIAL_OVERLAP/SYNONYM,of grassy field,in a field of green grass,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001243__en-en__original,dico_phrasis_0001243,PARTIAL_OVERLAP/SYNONYM,in a field of green grass,of grassy field,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001244__en-en__flipped,dico_phrasis_0001244,SAME_CONTENT,at a table,beside a table,EQ,cả hai đúng,NEG,EQ,EQ,EQ,EQ
+dico_phrasis_0001253__en-en__flipped,dico_phrasis_0001253,NO_OVERLAP/HYPERNYM,in an enclosure,in a pen,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001253__en-en__original,dico_phrasis_0001253,NO_OVERLAP/HYPERNYM,in a pen,in an enclosure,EQ,chỉ DeBERTa+ĐXH đúng,FWD,NEG,EQ,EQ,EQ
+dico_phrasis_0001269__en-en__flipped,dico_phrasis_0001269,NO_OVERLAP/SYNONYM,on motorbikes,on motorcycles,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001269__en-en__original,dico_phrasis_0001269,NO_OVERLAP/SYNONYM,on motorcycles,on motorbikes,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001272__en-en__flipped,dico_phrasis_0001272,NO_OVERLAP/SYNONYM,A man,A guy,EQ,chỉ DeBERTa+ĐXH đúng,FWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001272__en-en__original,dico_phrasis_0001272,NO_OVERLAP/SYNONYM,A guy,A man,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001278__en-en__flipped,dico_phrasis_0001278,PARTIAL_OVERLAP/HYPERNYM,An aeromexico silver plane,A silver AreoMexico Jet Liner,EQ,chỉ DeBERTa+ĐXH đúng,EQ,BWD,EQ,EQ,EQ
+dico_phrasis_0001278__en-en__original,dico_phrasis_0001278,PARTIAL_OVERLAP/HYPERNYM,A silver AreoMexico Jet Liner,An aeromexico silver plane,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001279__en-en__flipped,dico_phrasis_0001279,NUMBER_QUANT,Couple,Two people,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001279__en-en__original,dico_phrasis_0001279,NUMBER_QUANT,Two people,Couple,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001292__en-en__flipped,dico_phrasis_0001292,PARTIAL_OVERLAP/OTHER,in front of a ferris wheel,with a ferris wheel behind it,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001292__en-en__original,dico_phrasis_0001292,PARTIAL_OVERLAP/OTHER,with a ferris wheel behind it,in front of a ferris wheel,EQ,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001297__en-en__original,dico_phrasis_0001297,SUBSET,in a body of water,on the water,EQ,cả hai đúng,EQ,EQ,NEG,EQ,EQ
+dico_phrasis_0001298__en-en__flipped,dico_phrasis_0001298,NO_OVERLAP/SYNONYM,A motorcycle,a motorbike,EQ,chỉ DeBERTa+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001298__en-en__original,dico_phrasis_0001298,NO_OVERLAP/SYNONYM,a motorbike,A motorcycle,EQ,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001299__en-en__original,dico_phrasis_0001299,NO_OVERLAP/SYNONYM,the young male child,The boy,EQ,cả hai đúng,EQ,EQ,FWD,EQ,EQ
+dico_phrasis_0001301__en-en__flipped,dico_phrasis_0001301,PARTIAL_OVERLAP/SYNONYM,A large airplane,A large jet,EQ,chỉ XLM-R+ĐXH đúng,FWD,EQ,BWD,BWD,BWD
+dico_phrasis_0001301__en-en__original,dico_phrasis_0001301,PARTIAL_OVERLAP/SYNONYM,A large jet,A large airplane,EQ,chỉ XLM-R+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0001313__en-en__flipped,dico_phrasis_0001313,NO_OVERLAP/SYNONYM,behind it,in background,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001313__en-en__original,dico_phrasis_0001313,NO_OVERLAP/SYNONYM,in background,behind it,EQ,chỉ DeBERTa+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001317__en-en__flipped,dico_phrasis_0001317,SUBSET,A close-up,A close-up view,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001317__en-en__original,dico_phrasis_0001317,SUBSET,A close-up view,A close-up,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001318__en-en__flipped,dico_phrasis_0001318,SUBSET,in a station,at a train station,EQ,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001318__en-en__original,dico_phrasis_0001318,SUBSET,at a train station,in a station,EQ,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001324__en-en__flipped,dico_phrasis_0001324,SUBSET,in Mediterranean,from deep Mediterranean Sea,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0001327__en-en__flipped,dico_phrasis_0001327,SAME_CONTENT,South Korea,with S.Korea,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001327__en-en__original,dico_phrasis_0001327,SAME_CONTENT,with S.Korea,South Korea,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001354__en-en__flipped,dico_phrasis_0001354,SUBSET,to Juncker,over Juncker appointment,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001354__en-en__original,dico_phrasis_0001354,SUBSET,over Juncker appointment,to Juncker,FWD,cả hai sai,FWD,NEG,NEG,NEG,NEG
+dico_phrasis_0001355__en-en__flipped,dico_phrasis_0001355,PARTIAL_OVERLAP/OTHER,petrol station,petrol pumps,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0001355__en-en__original,dico_phrasis_0001355,PARTIAL_OVERLAP/OTHER,petrol pumps,petrol station,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0001357__en-en__flipped,dico_phrasis_0001357,SUBSET,over airbag,after airbag fault,BWD,chỉ DeBERTa+ĐXH đúng,BWD,NEG,NEG,BWD,NEG
+dico_phrasis_0001357__en-en__original,dico_phrasis_0001357,SUBSET,after airbag fault,over airbag,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,NEG
+dico_phrasis_0001358__en-en__flipped,dico_phrasis_0001358,NUMBER_QUANT,"Toyota , 3 other Japan carmakers","Toyota , Honda , Nissan and Mazda",BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001358__en-en__original,dico_phrasis_0001358,NUMBER_QUANT,"Toyota , Honda , Nissan and Mazda","Toyota , 3 other Japan carmakers",FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001366__en-en__flipped,dico_phrasis_0001366,PARTIAL_OVERLAP/SYNONYM,Nobel Prize winning author Doris Lessing,British Nobel-Winning Author Doris Lessing,BWD,cả hai sai,EQ,EQ,BWD,EQ,EQ
+dico_phrasis_0001366__en-en__original,dico_phrasis_0001366,PARTIAL_OVERLAP/SYNONYM,British Nobel-Winning Author Doris Lessing,Nobel Prize winning author Doris Lessing,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001367__en-en__flipped,dico_phrasis_0001367,PARTIAL_OVERLAP/HYPERNYM,Hollywood star Paul Walker,' Fast &amp ; Furious ' star Paul Walker,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0001367__en-en__original,dico_phrasis_0001367,PARTIAL_OVERLAP/HYPERNYM,' Fast &amp ; Furious ' star Paul Walker,Hollywood star Paul Walker,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,FWD,EQ
+dico_phrasis_0001371__en-en__flipped,dico_phrasis_0001371,PARTIAL_OVERLAP/HYPERNYM,as freight train,after oil trains,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001371__en-en__original,dico_phrasis_0001371,PARTIAL_OVERLAP/HYPERNYM,after oil trains,as freight train,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001373__en-en__flipped,dico_phrasis_0001373,NUMBER_QUANT,104 Palestinian Prisoners,Palestinian prisoners,BWD,cả hai đúng,BWD,BWD,FWD,BWD,BWD
+dico_phrasis_0001377__en-en__original,dico_phrasis_0001377,NO_OVERLAP/SYNONYM,of resignation,resign,FWD,cả hai đúng,EQ,FWD,EQ,FWD,FWD
+dico_phrasis_0001380__en-en__flipped,dico_phrasis_0001380,NO_OVERLAP/HYPERNYM,Israeli military,Israel colonel,BWD,chỉ DeBERTa+ĐXH đúng,NEG,EQ,BWD,BWD,BWD
+dico_phrasis_0001380__en-en__original,dico_phrasis_0001380,NO_OVERLAP/HYPERNYM,Israel colonel,Israeli military,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0001381__en-en__flipped,dico_phrasis_0001381,NUMBER_QUANT,Jewels worth €40m,€40 million gems,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001381__en-en__original,dico_phrasis_0001381,NUMBER_QUANT,€40 million gems,Jewels worth €40m,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001385__en-en__flipped,dico_phrasis_0001385,PARTIAL_OVERLAP/HYPERNYM,Broadcaster David Frost,Respected British interviewer David Frost,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0001385__en-en__original,dico_phrasis_0001385,PARTIAL_OVERLAP/HYPERNYM,Respected British interviewer David Frost,Broadcaster David Frost,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0001392__en-en__flipped,dico_phrasis_0001392,PARTIAL_OVERLAP/HYPERNYM,in Bhutto death,in 2007 Bhutto assassination,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001392__en-en__original,dico_phrasis_0001392,PARTIAL_OVERLAP/HYPERNYM,in 2007 Bhutto assassination,in Bhutto death,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001405__en-en__flipped,dico_phrasis_0001405,SUBSET,after accident,in N.C. fair accident,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0001405__en-en__original,dico_phrasis_0001405,SUBSET,in N.C. fair accident,after accident,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,FWD,NEG,FWD
+dico_phrasis_0001407__en-en__flipped,dico_phrasis_0001407,NUMBER_QUANT,Five dead,6 Killed,BWD,cả hai đúng,FWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001409__en-en__flipped,dico_phrasis_0001409,NUMBER_QUANT,to aid,US $300 mil. appeal,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,NEG
+dico_phrasis_0001409__en-en__original,dico_phrasis_0001409,NUMBER_QUANT,US $300 mil. appeal,to aid,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,NEG,FWD,NEG
+dico_phrasis_0001412__en-en__flipped,dico_phrasis_0001412,NO_OVERLAP/SYNONYM,kidnapped girls,abducted schoolgirls,BWD,cả hai đúng,EQ,BWD,BWD,BWD,BWD
+dico_phrasis_0001416__en-en__flipped,dico_phrasis_0001416,PARTIAL_OVERLAP/OTHER,Pakistani Taliban ' elect new chief ',Pakistani Taliban chief Hakimullah Mehsud,BWD,chỉ DeBERTa+ĐXH đúng,BWD,FWD,BWD,BWD,BWD
+dico_phrasis_0001416__en-en__original,dico_phrasis_0001416,PARTIAL_OVERLAP/OTHER,Pakistani Taliban chief Hakimullah Mehsud,Pakistani Taliban ' elect new chief ',FWD,chỉ DeBERTa+ĐXH đúng,BWD,BWD,FWD,FWD,FWD
+dico_phrasis_0001417__en-en__original,dico_phrasis_0001417,SUBSET,to the Pacific Coast,to Pacific,FWD,cả hai đúng,EQ,FWD,FWD,FWD,FWD
+dico_phrasis_0001418__en-en__flipped,dico_phrasis_0001418,SUBSET,Margaret Thatcher,"Margaret Thatcher , former U.K. PM",BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001418__en-en__original,dico_phrasis_0001418,SUBSET,"Margaret Thatcher , former U.K. PM",Margaret Thatcher,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001426__en-en__flipped,dico_phrasis_0001426,NUMBER_QUANT,2 explosions,Explosions,BWD,cả hai đúng,FWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001428__en-en__flipped,dico_phrasis_0001428,PARTIAL_OVERLAP/HYPERNYM,in a blue soccer uniform,in a blue and white team uniform,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001428__en-en__original,dico_phrasis_0001428,PARTIAL_OVERLAP/HYPERNYM,in a blue and white team uniform,in a blue soccer uniform,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001429__en-en__flipped,dico_phrasis_0001429,NO_OVERLAP/OTHER,watch,is looking up with detail,BWD,cả hai sai,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001429__en-en__original,dico_phrasis_0001429,NO_OVERLAP/OTHER,is looking up with detail,watch,FWD,cả hai sai,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001434__en-en__flipped,dico_phrasis_0001434,NO_OVERLAP/OTHER,along a track element,above a truck ramp,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001434__en-en__original,dico_phrasis_0001434,NO_OVERLAP/OTHER,above a truck ramp,along a track element,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001435__en-en__flipped,dico_phrasis_0001435,NO_OVERLAP/HYPERNYM,with a toy,with a ball,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,NEG
+dico_phrasis_0001435__en-en__original,dico_phrasis_0001435,NO_OVERLAP/HYPERNYM,with a ball,with a toy,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,NEG
+dico_phrasis_0001443__en-en__flipped,dico_phrasis_0001443,SUBSET,in a field,across an open field,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0001443__en-en__original,dico_phrasis_0001443,SUBSET,across an open field,in a field,FWD,chỉ DeBERTa+ĐXH đúng,FWD,EQ,FWD,FWD,FWD
+dico_phrasis_0001449__en-en__flipped,dico_phrasis_0001449,PARTIAL_OVERLAP/OTHER,a block of ice,an ice sculpture,BWD,cả hai sai,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0001449__en-en__original,dico_phrasis_0001449,PARTIAL_OVERLAP/OTHER,an ice sculpture,a block of ice,FWD,cả hai sai,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0001456__en-en__flipped,dico_phrasis_0001456,NO_OVERLAP/HYPERNYM,is playing,is skijoring,BWD,cả hai sai,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0001456__en-en__original,dico_phrasis_0001456,NO_OVERLAP/HYPERNYM,is skijoring,is playing,FWD,cả hai sai,EQ,EQ,FWD,NEG,EQ
+dico_phrasis_0001460__en-en__flipped,dico_phrasis_0001460,PARTIAL_OVERLAP/HYPERNYM,A smiling man a small child,A smiling man and a baby girl,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0001463__en-en__flipped,dico_phrasis_0001463,NO_OVERLAP/SYNONYM,A man,An adult male,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001463__en-en__original,dico_phrasis_0001463,NO_OVERLAP/SYNONYM,An adult male,A man,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001464__en-en__flipped,dico_phrasis_0001464,NO_OVERLAP/HYPERNYM,to the side,to the left,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001464__en-en__original,dico_phrasis_0001464,NO_OVERLAP/HYPERNYM,to the left,to the side,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001469__en-en__flipped,dico_phrasis_0001469,SUBSET,near a river,along side a river,BWD,cả hai sai,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001469__en-en__original,dico_phrasis_0001469,SUBSET,along side a river,near a river,FWD,cả hai sai,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001474__en-en__flipped,dico_phrasis_0001474,SUBSET,around a red fire truck,in front of a red fire truck,BWD,cả hai sai,BWD,NEG,NEG,NEG,NEG
+dico_phrasis_0001474__en-en__original,dico_phrasis_0001474,SUBSET,in front of a red fire truck,around a red fire truck,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001477__en-en__flipped,dico_phrasis_0001477,NO_OVERLAP/HYPERNYM,are playing ball,play rugby,BWD,chỉ DeBERTa+ĐXH đúng,EQ,NEG,BWD,BWD,BWD
+dico_phrasis_0001477__en-en__original,dico_phrasis_0001477,NO_OVERLAP/HYPERNYM,play rugby,are playing ball,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001478__en-en__flipped,dico_phrasis_0001478,NO_OVERLAP/SYNONYM,jumps,is jumping up,BWD,chỉ DeBERTa+ĐXH đúng,BWD,EQ,BWD,BWD,BWD
+dico_phrasis_0001478__en-en__original,dico_phrasis_0001478,NO_OVERLAP/SYNONYM,is jumping up,jumps,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0001492__en-en__flipped,dico_phrasis_0001492,SUBSET,beside the beach,on the sandy beach,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001492__en-en__original,dico_phrasis_0001492,SUBSET,on the sandy beach,beside the beach,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001494__en-en__flipped,dico_phrasis_0001494,NO_OVERLAP/SYNONYM,holding,holds up,BWD,cả hai sai,EQ,EQ,BWD,EQ,EQ
+dico_phrasis_0001494__en-en__original,dico_phrasis_0001494,NO_OVERLAP/SYNONYM,holds up,holding,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001499__en-en__flipped,dico_phrasis_0001499,NO_OVERLAP/HYPERNYM,A white dog,A dalmation,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001499__en-en__original,dico_phrasis_0001499,NO_OVERLAP/HYPERNYM,A dalmation,A white dog,FWD,cả hai sai,NEG,NEG,FWD,NEG,NEG
+dico_phrasis_0001502__en-en__original,dico_phrasis_0001502,NO_OVERLAP/SYNONYM,playing around,play,FWD,cả hai đúng,FWD,FWD,EQ,FWD,FWD
+dico_phrasis_0001505__en-en__flipped,dico_phrasis_0001505,SAME_CONTENT,Two Asian men and a woman,Two Asian men and Asian woman,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001505__en-en__original,dico_phrasis_0001505,SAME_CONTENT,Two Asian men and Asian woman,Two Asian men and a woman,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001506__en-en__flipped,dico_phrasis_0001506,PARTIAL_OVERLAP/HYPERNYM,Two dogs,two puppies,BWD,cả hai đúng,EQ,BWD,BWD,BWD,BWD
+dico_phrasis_0001514__en-en__flipped,dico_phrasis_0001514,NUMBER_QUANT,Four happy people,All people laugh,BWD,cả hai sai,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0001514__en-en__original,dico_phrasis_0001514,NUMBER_QUANT,All people laugh,Four happy people,FWD,cả hai sai,EQ,EQ,FWD,NEG,EQ
+dico_phrasis_0001518__en-en__original,dico_phrasis_0001518,SUBSET,of a wicker chair,in a chair,FWD,cả hai đúng,FWD,FWD,NEG,FWD,FWD
+dico_phrasis_0001531__en-en__flipped,dico_phrasis_0001531,SUBSET,in a city,on a city street,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0001531__en-en__original,dico_phrasis_0001531,SUBSET,on a city street,in a city,FWD,chỉ DeBERTa+ĐXH đúng,NEG,EQ,FWD,FWD,FWD
+dico_phrasis_0001551__en-en__flipped,dico_phrasis_0001551,SUBSET,Saudi Women,Saudis,BWD,cả hai sai,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0001551__en-en__original,dico_phrasis_0001551,SUBSET,Saudis,Saudi Women,FWD,cả hai sai,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0001553__en-en__flipped,dico_phrasis_0001553,NUMBER_QUANT,four suspected militants,5 militants,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,NEG
+dico_phrasis_0001553__en-en__original,dico_phrasis_0001553,NUMBER_QUANT,5 militants,four suspected militants,FWD,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,FWD,NEG
+dico_phrasis_0001556__en-en__flipped,dico_phrasis_0001556,PARTIAL_OVERLAP/HYPERNYM,in road accident,in bus accident,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,NEG
+dico_phrasis_0001556__en-en__original,dico_phrasis_0001556,PARTIAL_OVERLAP/HYPERNYM,in bus accident,in road accident,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,NEG
+dico_phrasis_0001562__en-en__flipped,dico_phrasis_0001562,SUBSET,from Japan tunnel,in collapsed Japan tunnel,BWD,chỉ XLM-R+ĐXH đúng,NEG,BWD,NEG,NEG,NEG
+dico_phrasis_0001562__en-en__original,dico_phrasis_0001562,SUBSET,in collapsed Japan tunnel,from Japan tunnel,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0001567__en-en__flipped,dico_phrasis_0001567,PARTIAL_OVERLAP/OTHER,as Bangladesh building toll,after deadly Bangladesh building collapse,BWD,cả hai sai,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001567__en-en__original,dico_phrasis_0001567,PARTIAL_OVERLAP/OTHER,after deadly Bangladesh building collapse,as Bangladesh building toll,FWD,cả hai sai,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0001570__en-en__flipped,dico_phrasis_0001570,NUMBER_QUANT,104 Palestinian prisoners,Palestinian prisoners,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0001570__en-en__original,dico_phrasis_0001570,NUMBER_QUANT,Palestinian prisoners,104 Palestinian prisoners,FWD,chỉ DeBERTa+ĐXH đúng,FWD,BWD,FWD,FWD,FWD
+dico_phrasis_0001574__en-en__flipped,dico_phrasis_0001574,NUMBER_QUANT,Car bombing,2 car bombs,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0001574__en-en__original,dico_phrasis_0001574,NUMBER_QUANT,2 car bombs,Car bombing,FWD,chỉ DeBERTa+ĐXH đúng,BWD,BWD,FWD,FWD,FWD
+dico_phrasis_0001575__en-en__flipped,dico_phrasis_0001575,SUBSET,on strong earnings,Google and IBM Post Strong Earnings,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0001575__en-en__original,dico_phrasis_0001575,SUBSET,Google and IBM Post Strong Earnings,on strong earnings,FWD,cả hai đúng,FWD,FWD,NEG,FWD,FWD
+dico_phrasis_0001588__en-en__flipped,dico_phrasis_0001588,NUMBER_QUANT,250 militants,Militants,BWD,cả hai sai,BWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001588__en-en__original,dico_phrasis_0001588,NUMBER_QUANT,Militants,250 militants,FWD,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001590__en-en__flipped,dico_phrasis_0001590,NUMBER_QUANT,for another term,for seventh term,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001590__en-en__original,dico_phrasis_0001590,NUMBER_QUANT,for seventh term,for another term,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001596__en-en__flipped,dico_phrasis_0001596,NO_OVERLAP/OTHER,in clashes,in bomb attacks,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001596__en-en__original,dico_phrasis_0001596,NO_OVERLAP/OTHER,in bomb attacks,in clashes,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001597__en-en__flipped,dico_phrasis_0001597,SUBSET,over crash,to helicopter crash,BWD,chỉ DeBERTa+ĐXH đúng,BWD,NEG,BWD,BWD,BWD
+dico_phrasis_0001597__en-en__original,dico_phrasis_0001597,SUBSET,to helicopter crash,over crash,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001602__en-en__flipped,dico_phrasis_0001602,NO_OVERLAP/OTHER,White House,US Senators,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001602__en-en__original,dico_phrasis_0001602,NO_OVERLAP/OTHER,US Senators,White House,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001604__en-en__flipped,dico_phrasis_0001604,NUMBER_QUANT,Two blasts,Explosions,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0001604__en-en__original,dico_phrasis_0001604,NUMBER_QUANT,Explosions,Two blasts,FWD,chỉ DeBERTa+ĐXH đúng,BWD,BWD,FWD,FWD,FWD
+dico_phrasis_0001608__en-en__flipped,dico_phrasis_0001608,NUMBER_QUANT,1000 prisoners,"More than 1,000 inmates",BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001608__en-en__original,dico_phrasis_0001608,NUMBER_QUANT,"More than 1,000 inmates",1000 prisoners,FWD,chỉ XLM-R+ĐXH đúng,NEG,FWD,EQ,EQ,EQ
+dico_phrasis_0001611__en-en__flipped,dico_phrasis_0001611,NUMBER_QUANT,in months,within three months,BWD,chỉ DeBERTa+ĐXH đúng,EQ,NEG,BWD,BWD,BWD
+dico_phrasis_0001611__en-en__original,dico_phrasis_0001611,NUMBER_QUANT,within three months,in months,FWD,chỉ DeBERTa+ĐXH đúng,FWD,NEG,FWD,FWD,FWD
+dico_phrasis_0001621__en-en__flipped,dico_phrasis_0001621,PARTIAL_OVERLAP/OTHER,in gang-rape protest,in India anti-rape protests,BWD,chỉ XLM-R+ĐXH đúng,NEG,BWD,NEG,NEG,NEG
+dico_phrasis_0001621__en-en__original,dico_phrasis_0001621,PARTIAL_OVERLAP/OTHER,in India anti-rape protests,in gang-rape protest,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0001631__en-en__flipped,dico_phrasis_0001631,SAME_CONTENT,US-Russia Deal,after U.S.-Russia Deal,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0001631__en-en__original,dico_phrasis_0001631,SAME_CONTENT,after U.S.-Russia Deal,US-Russia Deal,FWD,chỉ DeBERTa+ĐXH đúng,FWD,EQ,FWD,FWD,FWD
+dico_phrasis_0001651__en-en__flipped,dico_phrasis_0001651,SUBSET,5 Taliban and 5 Afghan police,Afghan police 5 Taliban fighters,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,FWD,FWD,FWD
+dico_phrasis_0001651__en-en__original,dico_phrasis_0001651,SUBSET,Afghan police 5 Taliban fighters,5 Taliban and 5 Afghan police,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0001653__en-en__flipped,dico_phrasis_0001653,PARTIAL_OVERLAP/SYNONYM,New Zealand same-sex marriage,to NZ same-sex marriage,BWD,cả hai đúng,EQ,BWD,BWD,BWD,BWD
+dico_phrasis_0001659__en-en__flipped,dico_phrasis_0001659,NUMBER_QUANT,$ 25bn oil link,$ 30 billion oil link,BWD,cả hai sai,NEG,NEG,BWD,NEG,NEG
+dico_phrasis_0001659__en-en__original,dico_phrasis_0001659,NUMBER_QUANT,$ 30 billion oil link,$ 25bn oil link,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001664__en-en__flipped,dico_phrasis_0001664,PARTIAL_OVERLAP/HYPERNYM,gay marriage,on gay rights,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001664__en-en__original,dico_phrasis_0001664,PARTIAL_OVERLAP/HYPERNYM,on gay rights,gay marriage,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001670__en-en__flipped,dico_phrasis_0001670,PARTIAL_OVERLAP/SYNONYM,political crisis,at political impasse,BWD,cả hai sai,EQ,NEG,NEG,NEG,NEG
+dico_phrasis_0001670__en-en__original,dico_phrasis_0001670,PARTIAL_OVERLAP/SYNONYM,at political impasse,political crisis,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001672__en-en__flipped,dico_phrasis_0001672,PARTIAL_OVERLAP/HYPERNYM,Ukrainian officials,Ukrainian Prime Minister Azarov and entire government,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001672__en-en__original,dico_phrasis_0001672,PARTIAL_OVERLAP/HYPERNYM,Ukrainian Prime Minister Azarov and entire government,Ukrainian officials,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001675__en-en__flipped,dico_phrasis_0001675,PARTIAL_OVERLAP/SYNONYM,Rafa Nadal,ailing Nadal,BWD,cả hai sai,BWD,EQ,NEG,NEG,NEG
+dico_phrasis_0001675__en-en__original,dico_phrasis_0001675,PARTIAL_OVERLAP/SYNONYM,ailing Nadal,Rafa Nadal,FWD,cả hai sai,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001680__en-en__flipped,dico_phrasis_0001680,SUBSET,near Australia 's Great Barrier Reef,at Great Barrier Reef,BWD,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001680__en-en__original,dico_phrasis_0001680,SUBSET,at Great Barrier Reef,near Australia 's Great Barrier Reef,FWD,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001695__en-en__flipped,dico_phrasis_0001695,PARTIAL_OVERLAP/HYPERNYM,From Canada Homes,from Calgary homes,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001695__en-en__original,dico_phrasis_0001695,PARTIAL_OVERLAP/HYPERNYM,from Calgary homes,From Canada Homes,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001697__en-en__flipped,dico_phrasis_0001697,NUMBER_QUANT,two Britons,Britons,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0001697__en-en__original,dico_phrasis_0001697,NUMBER_QUANT,Britons,two Britons,FWD,chỉ DeBERTa+ĐXH đúng,BWD,BWD,FWD,FWD,FWD
+dico_phrasis_0001707__en-en__flipped,dico_phrasis_0001707,SUBSET,Suu Kyi,Myanmar 's Suu Kyi,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,EQ,BWD
+dico_phrasis_0001707__en-en__original,dico_phrasis_0001707,SUBSET,Myanmar 's Suu Kyi,Suu Kyi,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,FWD,EQ,FWD
+dico_phrasis_0001711__en-en__flipped,dico_phrasis_0001711,NO_OVERLAP/OTHER,in Miranshah,in Shawal Area,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001711__en-en__original,dico_phrasis_0001711,NO_OVERLAP/OTHER,in Shawal Area,in Miranshah,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001712__en-en__flipped,dico_phrasis_0001712,SUBSET,Ahmadinejad,Iran 's Ahmadinejad,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,EQ,BWD
+dico_phrasis_0001712__en-en__original,dico_phrasis_0001712,SUBSET,Iran 's Ahmadinejad,Ahmadinejad,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,FWD,EQ,FWD
+dico_phrasis_0001716__en-en__flipped,dico_phrasis_0001716,NUMBER_QUANT,Hundreds of French troops,French forces,BWD,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001716__en-en__original,dico_phrasis_0001716,NUMBER_QUANT,French forces,Hundreds of French troops,FWD,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001724__en-en__flipped,dico_phrasis_0001724,SUBSET,In Crash,after car crash,BWD,cả hai đúng,EQ,BWD,BWD,BWD,BWD
+dico_phrasis_0001728__en-en__flipped,dico_phrasis_0001728,PARTIAL_OVERLAP/OTHER,N Korean ship,North Korean cargo,BWD,cả hai sai,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001728__en-en__original,dico_phrasis_0001728,PARTIAL_OVERLAP/OTHER,North Korean cargo,N Korean ship,FWD,cả hai sai,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001733__en-en__flipped,dico_phrasis_0001733,SUBSET,Oklahoma City area,towards Oklahoma City,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001733__en-en__original,dico_phrasis_0001733,SUBSET,towards Oklahoma City,Oklahoma City area,FWD,chỉ DeBERTa+ĐXH đúng,FWD,NEG,FWD,FWD,FWD
+dico_phrasis_0001738__en-en__flipped,dico_phrasis_0001738,NUMBER_QUANT,26 more Palestinian prisoners,Palestinian prisoners,BWD,cả hai sai,FWD,FWD,BWD,FWD,FWD
+dico_phrasis_0001738__en-en__original,dico_phrasis_0001738,NUMBER_QUANT,Palestinian prisoners,26 more Palestinian prisoners,FWD,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001746__en-en__flipped,dico_phrasis_0001746,NO_OVERLAP/OTHER,on the street,on a pedestrian sidewalk,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0001746__en-en__original,dico_phrasis_0001746,NO_OVERLAP/OTHER,on a pedestrian sidewalk,on the street,FWD,chỉ XLM-R+ĐXH đúng,EQ,FWD,NEG,NEG,NEG
+dico_phrasis_0001754__en-en__flipped,dico_phrasis_0001754,NUMBER_QUANT,Sail boat,A boat with four sails,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0001754__en-en__original,dico_phrasis_0001754,NUMBER_QUANT,A boat with four sails,Sail boat,FWD,chỉ DeBERTa+ĐXH đúng,FWD,EQ,FWD,FWD,FWD
+dico_phrasis_0001760__en-en__flipped,dico_phrasis_0001760,NO_OVERLAP/OTHER,on the floor,underneath a chair,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001760__en-en__original,dico_phrasis_0001760,NO_OVERLAP/OTHER,underneath a chair,on the floor,FWD,chỉ DeBERTa+ĐXH đúng,FWD,NEG,FWD,FWD,FWD
+dico_phrasis_0001770__en-en__original,dico_phrasis_0001770,NO_OVERLAP/SYNONYM,in mid-flight,flying,FWD,cả hai đúng,FWD,FWD,EQ,FWD,FWD
+dico_phrasis_0001771__en-en__flipped,dico_phrasis_0001771,NUMBER_QUANT,Five cows,Cows,BWD,cả hai đúng,FWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001774__en-en__flipped,dico_phrasis_0001774,NUMBER_QUANT,with four computer monitors,with several computer monitors,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,FWD,BWD
+dico_phrasis_0001774__en-en__original,dico_phrasis_0001774,NUMBER_QUANT,with several computer monitors,with four computer monitors,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,BWD,BWD,FWD
+dico_phrasis_0001781__en-en__flipped,dico_phrasis_0001781,SUBSET,at the station,at the train station,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001781__en-en__original,dico_phrasis_0001781,SUBSET,at the train station,at the station,FWD,chỉ XLM-R+ĐXH đúng,EQ,FWD,EQ,EQ,EQ
+dico_phrasis_0001787__en-en__flipped,dico_phrasis_0001787,PARTIAL_OVERLAP/HYPERNYM,The silver train,Large silver locomotive engine,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0001787__en-en__original,dico_phrasis_0001787,PARTIAL_OVERLAP/HYPERNYM,Large silver locomotive engine,The silver train,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0001794__en-en__flipped,dico_phrasis_0001794,NO_OVERLAP/HYPERNYM,a sheep,at barn animals,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0001794__en-en__original,dico_phrasis_0001794,NO_OVERLAP/HYPERNYM,at barn animals,a sheep,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0001808__en-en__flipped,dico_phrasis_0001808,PARTIAL_OVERLAP/OTHER,with a blue table cloth,on the blue clothed dining table,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0001813__en-en__flipped,dico_phrasis_0001813,SUBSET,on a horse,on top of horse,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,BWD,EQ,BWD
+dico_phrasis_0001813__en-en__original,dico_phrasis_0001813,SUBSET,on top of horse,on a horse,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,EQ,EQ,FWD
+dico_phrasis_0001814__en-en__flipped,dico_phrasis_0001814,NO_OVERLAP/SYNONYM,Motorcyclist,A man on a motorcycle,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001814__en-en__original,dico_phrasis_0001814,NO_OVERLAP/SYNONYM,A man on a motorcycle,Motorcyclist,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001817__en-en__flipped,dico_phrasis_0001817,NO_OVERLAP/HYPERNYM,in water,down a river,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001817__en-en__original,dico_phrasis_0001817,NO_OVERLAP/HYPERNYM,down a river,in water,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001829__en-en__flipped,dico_phrasis_0001829,PARTIAL_OVERLAP/SYNONYM,A blue moped,A blue scooter,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001829__en-en__original,dico_phrasis_0001829,PARTIAL_OVERLAP/SYNONYM,A blue scooter,A blue moped,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001835__en-en__flipped,dico_phrasis_0001835,SUBSET,around a table,at a restaurant table,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001835__en-en__original,dico_phrasis_0001835,SUBSET,at a restaurant table,around a table,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001839__en-en__flipped,dico_phrasis_0001839,NO_OVERLAP/HYPERNYM,is laying,sleeping,BWD,cả hai sai,EQ,EQ,BWD,EQ,EQ
+dico_phrasis_0001839__en-en__original,dico_phrasis_0001839,NO_OVERLAP/HYPERNYM,sleeping,is laying,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001841__en-en__original,dico_phrasis_0001841,NUMBER_QUANT,Several people,People,FWD,cả hai đúng,FWD,FWD,BWD,FWD,FWD
+dico_phrasis_0001842__en-en__flipped,dico_phrasis_0001842,NO_OVERLAP/HYPERNYM,mopeds,on motorcycles,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0001842__en-en__original,dico_phrasis_0001842,NO_OVERLAP/HYPERNYM,on motorcycles,mopeds,FWD,chỉ XLM-R+ĐXH đúng,EQ,FWD,NEG,NEG,NEG
+dico_phrasis_0001845__en-en__flipped,dico_phrasis_0001845,NUMBER_QUANT,with something,on her notebook,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001845__en-en__original,dico_phrasis_0001845,NUMBER_QUANT,on her notebook,with something,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001850__en-en__flipped,dico_phrasis_0001850,SUBSET,sitting,are sitting down,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001850__en-en__original,dico_phrasis_0001850,SUBSET,are sitting down,sitting,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001852__en-en__flipped,dico_phrasis_0001852,NO_OVERLAP/HYPERNYM,A little bird,The seagull,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0001852__en-en__original,dico_phrasis_0001852,NO_OVERLAP/HYPERNYM,The seagull,A little bird,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0001854__en-en__flipped,dico_phrasis_0001854,PARTIAL_OVERLAP/OTHER,A black cow and a brown cow,The black and white cows,BWD,cả hai sai,NEG,NEG,BWD,NEG,NEG
+dico_phrasis_0001854__en-en__original,dico_phrasis_0001854,PARTIAL_OVERLAP/OTHER,The black and white cows,A black cow and a brown cow,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001855__en-en__flipped,dico_phrasis_0001855,PARTIAL_OVERLAP/HYPERNYM,A close-up picture,"A close-up , distorted photo",BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0001855__en-en__original,dico_phrasis_0001855,PARTIAL_OVERLAP/HYPERNYM,"A close-up , distorted photo",A close-up picture,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0001856__en-en__flipped,dico_phrasis_0001856,NO_OVERLAP/HYPERNYM,on the ground,on the grass,BWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0001856__en-en__original,dico_phrasis_0001856,NO_OVERLAP/HYPERNYM,on the grass,on the ground,FWD,chỉ DeBERTa+ĐXH đúng,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0001866__en-en__flipped,dico_phrasis_0001866,SAME_CONTENT,through a snow covered wood,through snow covered woods,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001866__en-en__original,dico_phrasis_0001866,SAME_CONTENT,through snow covered woods,through a snow covered wood,FWD,cả hai sai,FWD,EQ,EQ,EQ,EQ
+dico_phrasis_0001890__en-en__flipped,dico_phrasis_0001890,PARTIAL_OVERLAP/HYPERNYM,next to a yellow sports car,in front of yellow corvette,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001890__en-en__original,dico_phrasis_0001890,PARTIAL_OVERLAP/HYPERNYM,in front of yellow corvette,next to a yellow sports car,FWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0001893__en-en__flipped,dico_phrasis_0001893,PARTIAL_OVERLAP/SYNONYM,A black and white image,a black and white photo,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001893__en-en__original,dico_phrasis_0001893,PARTIAL_OVERLAP/SYNONYM,a black and white photo,A black and white image,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001896__en-en__flipped,dico_phrasis_0001896,NO_OVERLAP/OTHER,at a coast,at a port,BWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001896__en-en__original,dico_phrasis_0001896,NO_OVERLAP/OTHER,at a port,at a coast,FWD,cả hai sai,NEG,NEG,NEG,NEG,NEG
+dico_phrasis_0001907__en-en__flipped,dico_phrasis_0001907,NO_OVERLAP/HYPERNYM,moving,going down,BWD,cả hai đúng,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0001911__en-en__flipped,dico_phrasis_0001911,PARTIAL_OVERLAP/HYPERNYM,A blue moped,A blue motorcycle,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,NEG,EQ
+dico_phrasis_0001911__en-en__original,dico_phrasis_0001911,PARTIAL_OVERLAP/HYPERNYM,A blue motorcycle,A blue moped,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,NEG,NEG,EQ
+dico_phrasis_0001918__en-en__flipped,dico_phrasis_0001918,SAME_CONTENT,with laptop,on his laptop,BWD,chỉ DeBERTa+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0001918__en-en__original,dico_phrasis_0001918,SAME_CONTENT,on his laptop,with laptop,FWD,chỉ DeBERTa+ĐXH đúng,FWD,NEG,FWD,FWD,FWD
+dico_phrasis_0001920__en-en__flipped,dico_phrasis_0001920,SUBSET,on the tracks,on the railroad tracks,BWD,chỉ XLM-R+ĐXH đúng,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0001920__en-en__original,dico_phrasis_0001920,SUBSET,on the railroad tracks,on the tracks,FWD,chỉ XLM-R+ĐXH đúng,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0001940__en-en__flipped,dico_phrasis_0001940,NO_OVERLAP/SYNONYM,eat,having a meal,BWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001940__en-en__original,dico_phrasis_0001940,NO_OVERLAP/SYNONYM,having a meal,eat,FWD,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0001941__en-en__flipped,dico_phrasis_0001941,NUMBER_QUANT,of six people,of people,BWD,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0001941__en-en__original,dico_phrasis_0001941,NUMBER_QUANT,of people,of six people,FWD,chỉ DeBERTa+ĐXH đúng,BWD,BWD,FWD,FWD,FWD
+dico_phrasis_0001947__en-en__original,dico_phrasis_0001947,SAME_CONTENT,off Mexico,on Mexico,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001949__en-en__original,dico_phrasis_0001949,PARTIAL_OVERLAP/OTHER,Syria opposition unity,Syria divided opposition,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001950__en-en__original,dico_phrasis_0001950,SUBSET,abortion bill,against abortion bill,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001951__en-en__original,dico_phrasis_0001951,PARTIAL_OVERLAP/OTHER,Crimea annexation,Crimea 's independence,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001958__en-en__original,dico_phrasis_0001958,SAME_CONTENT,against US drone strikes,in U.S. drone strike,NEG,cả hai đúng,NEG,NEG,FWD,NEG,NEG
+dico_phrasis_0001964__en-en__original,dico_phrasis_0001964,NO_OVERLAP/OTHER,of the front end,of the rear,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001965__en-en__original,dico_phrasis_0001965,SAME_CONTENT,at a saloon,outside the saloon,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001966__en-en__original,dico_phrasis_0001966,NO_OVERLAP/OTHER,in India,Indian villagers,NEG,cả hai sai,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0001967__en-en__original,dico_phrasis_0001967,SUBSET,Cyclone,Cyclone Phailin evacuation,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0001969__en-en__original,dico_phrasis_0001969,PARTIAL_OVERLAP/OTHER,Palestinian captives,Palestinian prisoner release,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0001970__en-en__original,dico_phrasis_0001970,NO_OVERLAP/OTHER,Israeli calls,Israel,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001972__en-en__original,dico_phrasis_0001972,NO_OVERLAP/OTHER,DPRK leader,North Korea,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001979__en-en__original,dico_phrasis_0001979,NO_OVERLAP/OTHER,on Syria abuse,on Syrian chemical arms,NEG,cả hai đúng,BWD,NEG,NEG,NEG,NEG
+dico_phrasis_0001983__en-en__original,dico_phrasis_0001983,PARTIAL_OVERLAP/SYNONYM,in missing Malaysian plane search,from missing Malaysia plane,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0001992__en-en__original,dico_phrasis_0001992,PARTIAL_OVERLAP/OTHER,Muslim Brotherhood 's top leader,Muslim Brotherhood Supporters,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0001995__en-en__original,dico_phrasis_0001995,NO_OVERLAP/OTHER,Russian Prime Minister,Russia,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0001997__en-en__original,dico_phrasis_0001997,PARTIAL_OVERLAP/OTHER,court ruling,top court,NEG,cả hai sai,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0002001__en-en__original,dico_phrasis_0002001,NO_OVERLAP/OTHER,to Begin Talks,To Visit,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002002__en-en__original,dico_phrasis_0002002,NO_OVERLAP/OTHER,president 's speech,presidential elections,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002012__en-en__original,dico_phrasis_0002012,NUMBER_QUANT,six,4 militants,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,BWD,NEG,BWD
+dico_phrasis_0002013__en-en__original,dico_phrasis_0002013,NO_OVERLAP/OTHER,federal constitutional law,a treaty,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002023__en-en__original,dico_phrasis_0002023,PARTIAL_OVERLAP/OTHER,of Syria chemical weapons,of chemical weapons deal,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002032__en-en__original,dico_phrasis_0002032,NUMBER_QUANT,fatal,"1 dead , 40 hospitalized",NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002033__en-en__original,dico_phrasis_0002033,NO_OVERLAP/OTHER,militants,as Sinai attack,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,BWD,NEG,NEG
+dico_phrasis_0002044__en-en__original,dico_phrasis_0002044,NO_OVERLAP/OTHER,on the grass,by a tree,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002052__en-en__original,dico_phrasis_0002052,NO_OVERLAP/OTHER,down a snowy hill,sledding,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,NEG
+dico_phrasis_0002056__en-en__original,dico_phrasis_0002056,NO_OVERLAP/SYNONYM,white water rafting,down the rapids,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0002061__en-en__original,dico_phrasis_0002061,NUMBER_QUANT,three dogs,A boy,NEG,chỉ DeBERTa+ĐXH đúng,NEG,BWD,NEG,NEG,NEG
+dico_phrasis_0002069__en-en__original,dico_phrasis_0002069,NO_OVERLAP/OTHER,A family,A naked little girl,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0002086__en-en__original,dico_phrasis_0002086,SUBSET,for Christmas,in front of a Christmas tree,NEG,cả hai sai,BWD,BWD,NEG,BWD,BWD
+dico_phrasis_0002093__en-en__original,dico_phrasis_0002093,NO_OVERLAP/OTHER,through splashing water,splashes,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002097__en-en__original,dico_phrasis_0002097,NO_OVERLAP/OTHER,rowing,in rowboat,NEG,cả hai sai,EQ,EQ,NEG,BWD,BWD
+dico_phrasis_0002107__en-en__original,dico_phrasis_0002107,NO_OVERLAP/HYPERNYM,down the street,in the city,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002114__en-en__original,dico_phrasis_0002114,NO_OVERLAP/OTHER,a skateboard,A skateboarder,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002120__en-en__original,dico_phrasis_0002120,NO_OVERLAP/OTHER,is running,pulling,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002152__en-en__original,dico_phrasis_0002152,SUBSET,Afghans,Afghan District Governor,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0002153__en-en__original,dico_phrasis_0002153,NUMBER_QUANT,17 civilians,10 police,NEG,chỉ DeBERTa+ĐXH đúng,NEG,FWD,NEG,NEG,NEG
+dico_phrasis_0002156__en-en__original,dico_phrasis_0002156,NO_OVERLAP/OTHER,against protesters,about protests,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,NEG
+dico_phrasis_0002161__en-en__original,dico_phrasis_0002161,SUBSET,with Mandela family,to Mandela,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0002164__en-en__original,dico_phrasis_0002164,NO_OVERLAP/HYPERNYM,kills wounds,hits,NEG,cả hai sai,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0002168__en-en__original,dico_phrasis_0002168,PARTIAL_OVERLAP/OTHER,Nelson Mandela memorial service,Nelson Mandela dies,NEG,chỉ DeBERTa+ĐXH đúng,FWD,EQ,FWD,NEG,NEG
+dico_phrasis_0002173__en-en__original,dico_phrasis_0002173,PARTIAL_OVERLAP/OTHER,US State Department,State Dept security chief,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002181__en-en__original,dico_phrasis_0002181,NO_OVERLAP/OTHER,`` political '' changes,proposed cuts,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002188__en-en__original,dico_phrasis_0002188,NO_OVERLAP/OTHER,to Cardinals,Vatican,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002190__en-en__original,dico_phrasis_0002190,NO_OVERLAP/OTHER,in protest,Turkey unrest,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002200__en-en__original,dico_phrasis_0002200,SUBSET,into North,North Korea,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0002203__en-en__original,dico_phrasis_0002203,NUMBER_QUANT,10 young girls,nine,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002210__en-en__original,dico_phrasis_0002210,SUBSET,Mexico,Former New Mexico Gov. Richardson,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002219__en-en__original,dico_phrasis_0002219,PARTIAL_OVERLAP/OTHER,Islamist Tactics,northern Islamist militants,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0002220__en-en__original,dico_phrasis_0002220,PARTIAL_OVERLAP/OTHER,for Mali Town,Mali army,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002226__en-en__original,dico_phrasis_0002226,PARTIAL_OVERLAP/OTHER,gun control debate,on gun control bill,NEG,cả hai đúng,BWD,NEG,NEG,NEG,NEG
+dico_phrasis_0002227__en-en__original,dico_phrasis_0002227,NO_OVERLAP/HYPERNYM,in Lal Masjid case,in Pakistan,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002228__en-en__original,dico_phrasis_0002228,NUMBER_QUANT,5,3 policemen,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,NEG,FWD,NEG
+dico_phrasis_0002230__en-en__original,dico_phrasis_0002230,NUMBER_QUANT,more than 500 people,400,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002242__en-en__original,dico_phrasis_0002242,NO_OVERLAP/SYNONYM,Opens,begins operation,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002244__en-en__original,dico_phrasis_0002244,SUBSET,two people,2,NEG,cả hai sai,BWD,BWD,FWD,FWD,FWD
+dico_phrasis_0002251__en-en__original,dico_phrasis_0002251,PARTIAL_OVERLAP/OTHER,Muslim Brotherhood Supreme Guide,Muslim Brotherhood group,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002252__en-en__original,dico_phrasis_0002252,NUMBER_QUANT,nine people,3 policemen,NEG,cả hai sai,BWD,BWD,BWD,FWD,BWD
+dico_phrasis_0002261__en-en__original,dico_phrasis_0002261,NO_OVERLAP/OTHER,derails,of crash ordeal,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002274__en-en__original,dico_phrasis_0002274,NO_OVERLAP/OTHER,Morsi supporters,Protesters,NEG,chỉ DeBERTa+ĐXH đúng,NEG,FWD,NEG,NEG,NEG
+dico_phrasis_0002286__en-en__original,dico_phrasis_0002286,NUMBER_QUANT,in front of some ruins,in front of a building,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,FWD,NEG,FWD
+dico_phrasis_0002293__en-en__original,dico_phrasis_0002293,NO_OVERLAP/SYNONYM,lined up,A row,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002297__en-en__original,dico_phrasis_0002297,NO_OVERLAP/OTHER,is parked,stand,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,EQ,NEG,NEG
+dico_phrasis_0002300__en-en__original,dico_phrasis_0002300,NO_OVERLAP/OTHER,on a runway,close to the ground,NEG,chỉ XLM-R+ĐXH đúng,EQ,NEG,FWD,FWD,FWD
+dico_phrasis_0002314__en-en__original,dico_phrasis_0002314,PARTIAL_OVERLAP/OTHER,with a dining room,with large sofas and a dining table,NEG,cả hai sai,BWD,BWD,NEG,BWD,BWD
+dico_phrasis_0002320__en-en__original,dico_phrasis_0002320,PARTIAL_OVERLAP/HYPERNYM,in front of a building,in front of a dining room,NEG,cả hai sai,BWD,BWD,NEG,BWD,BWD
+dico_phrasis_0002322__en-en__original,dico_phrasis_0002322,NO_OVERLAP/HYPERNYM,atop a rock carving,on a stone,NEG,chỉ XLM-R+ĐXH đúng,FWD,NEG,FWD,FWD,FWD
+dico_phrasis_0002323__en-en__original,dico_phrasis_0002323,NO_OVERLAP/OTHER,with a pillow,on an animal print blanket,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0002325__en-en__original,dico_phrasis_0002325,NO_OVERLAP/HYPERNYM,on a street,in an alley way,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0002345__en-en__original,dico_phrasis_0002345,PARTIAL_OVERLAP/OTHER,in a black bikini top and jeans,in a black hat,NEG,cả hai đúng,FWD,NEG,NEG,NEG,NEG
+dico_phrasis_0002353__en-en__original,dico_phrasis_0002353,NO_OVERLAP/OTHER,is jumping,riding,NEG,cả hai sai,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0002360__en-en__original,dico_phrasis_0002360,SUBSET,with yellow canoes,to canoe,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002370__en-en__original,dico_phrasis_0002370,NO_OVERLAP/OTHER,on the ground,parked,NEG,chỉ DeBERTa+ĐXH đúng,NEG,EQ,NEG,NEG,NEG
+dico_phrasis_0002383__en-en__original,dico_phrasis_0002383,SAME_CONTENT,with Monaco win,despite Monaco win,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002385__en-en__original,dico_phrasis_0002385,SAME_CONTENT,military airports,in military airport,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002402__en-en__original,dico_phrasis_0002402,NO_OVERLAP/OTHER,in Singapore,in India,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002404__en-en__original,dico_phrasis_0002404,NO_OVERLAP/OTHER,hunting for,trawls for,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002406__en-en__original,dico_phrasis_0002406,PARTIAL_OVERLAP/HYPERNYM,in Canada Oil Train Explosion,in Canada train crash,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002407__en-en__original,dico_phrasis_0002407,NUMBER_QUANT,10 Brotherhood supporters,supporters,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002410__en-en__original,dico_phrasis_0002410,SUBSET,In Oklahoma City,Oklahoma City Airport,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002414__en-en__original,dico_phrasis_0002414,NUMBER_QUANT,Brazilians,In Brazil thousands,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002415__en-en__original,dico_phrasis_0002415,PARTIAL_OVERLAP/OTHER,no tsunami risk,no tsunami warning,NEG,cả hai sai,NEG,EQ,EQ,EQ,EQ
+dico_phrasis_0002416__en-en__original,dico_phrasis_0002416,PARTIAL_OVERLAP/HYPERNYM,in aircraft crash,in helicopter crash,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002419__en-en__original,dico_phrasis_0002419,NUMBER_QUANT,"9 foreign tourists , 1 Pakistani",11 Foreign Tourists,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002420__en-en__original,dico_phrasis_0002420,PARTIAL_OVERLAP/OTHER,fire shuts,catches fire,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002425__en-en__original,dico_phrasis_0002425,PARTIAL_OVERLAP/HYPERNYM,India govt,India oil minister,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0002427__en-en__original,dico_phrasis_0002427,NUMBER_QUANT,3 million Japanese cars,3.4m vehicles,NEG,cả hai sai,FWD,FWD,NEG,FWD,FWD
+dico_phrasis_0002433__en-en__original,dico_phrasis_0002433,SAME_CONTENT,to release,Releases,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002436__en-en__original,dico_phrasis_0002436,NO_OVERLAP/HYPERNYM,over child,over daughter,NEG,cả hai sai,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0002441__en-en__original,dico_phrasis_0002441,PARTIAL_OVERLAP/SYNONYM,to lead the Federal Reserve,as US Federal Reserve chief,NEG,cả hai sai,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0002445__en-en__original,dico_phrasis_0002445,NUMBER_QUANT,NATO soldier,Four soldiers,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0002447__en-en__original,dico_phrasis_0002447,PARTIAL_OVERLAP/SYNONYM,Prototype Self-Driving Car,Concept Self-Driving Car,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002450__en-en__original,dico_phrasis_0002450,PARTIAL_OVERLAP/HYPERNYM,in Afghanistan election race,in Afghan presidential elections,NEG,cả hai sai,BWD,BWD,NEG,BWD,BWD
+dico_phrasis_0002451__en-en__original,dico_phrasis_0002451,PARTIAL_OVERLAP/HYPERNYM,southwest Pakistan,southern Pakistan,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,EQ,EQ,NEG
+dico_phrasis_0002456__en-en__original,dico_phrasis_0002456,SAME_CONTENT,in Search for Jet,for jet search,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002459__en-en__original,dico_phrasis_0002459,NO_OVERLAP/OTHER,during march,on way,NEG,cả hai sai,NEG,EQ,FWD,FWD,NEG
+dico_phrasis_0002460__en-en__original,dico_phrasis_0002460,NUMBER_QUANT,"nine foreign tourists , guide","9 foreign tourists , 1 Pakistani",NEG,chỉ DeBERTa+ĐXH đúng,BWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002461__en-en__original,dico_phrasis_0002461,NUMBER_QUANT,of 6.3 magnitude,of 6 magnitude,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0002463__en-en__original,dico_phrasis_0002463,NO_OVERLAP/SYNONYM,'s integration,to join,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002469__en-en__original,dico_phrasis_0002469,PARTIAL_OVERLAP/OTHER,Suicide bomber,Suicide bomb,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002473__en-en__original,dico_phrasis_0002473,PARTIAL_OVERLAP/HYPERNYM,new device for streaming video,new Fire TV streaming video box,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002474__en-en__original,dico_phrasis_0002474,PARTIAL_OVERLAP/SYNONYM,Pat Rice,Arsenal great Rice,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002476__en-en__original,dico_phrasis_0002476,PARTIAL_OVERLAP/OTHER,Polar bear DNA,Polar bear study,NEG,cả hai đúng,FWD,NEG,NEG,NEG,NEG
+dico_phrasis_0002485__en-en__original,dico_phrasis_0002485,PARTIAL_OVERLAP/OTHER,regional security concerns,regional peace,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002486__en-en__original,dico_phrasis_0002486,NUMBER_QUANT,38,to 39,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0002487__en-en__original,dico_phrasis_0002487,SUBSET,Southern Italy Coach Crash,in Italy coach crash,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,FWD,NEG,FWD
+dico_phrasis_0002492__en-en__original,dico_phrasis_0002492,PARTIAL_OVERLAP/SYNONYM,Super typhoon,Most powerful typhoon,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002493__en-en__original,dico_phrasis_0002493,NO_OVERLAP/SYNONYM,Russia Pulled Back,of Russian Withdrawal,NEG,cả hai sai,EQ,EQ,BWD,EQ,EQ
+dico_phrasis_0002501__en-en__original,dico_phrasis_0002501,SUBSET,Record-setting Southwest heat wave,in Southwest heat wave,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,NEG,FWD,NEG
+dico_phrasis_0002502__en-en__original,dico_phrasis_0002502,NUMBER_QUANT,0.56 pct,0.5 pct,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002508__en-en__original,dico_phrasis_0002508,PARTIAL_OVERLAP/OTHER,for humanitarian ceasefire,for Unconditional Cease-Fire,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002509__en-en__original,dico_phrasis_0002509,PARTIAL_OVERLAP/HYPERNYM,19 Firefighters,19 Hotshots,NEG,cả hai sai,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0002511__en-en__original,dico_phrasis_0002511,PARTIAL_OVERLAP/SYNONYM,outspoken Rice,Susan Rice,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0002518__en-en__original,dico_phrasis_0002518,NO_OVERLAP/SYNONYM,loses contact,vanishes,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002522__en-en__original,dico_phrasis_0002522,NO_OVERLAP/HYPERNYM,rise,inch higher,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0002524__en-en__original,dico_phrasis_0002524,PARTIAL_OVERLAP/HYPERNYM,in Lebanon 's Tripoli,in northern Lebanon,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0002525__en-en__original,dico_phrasis_0002525,PARTIAL_OVERLAP/OTHER,Next Iran nuclear talks,Iran Nuclear deal,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,FWD
+dico_phrasis_0002527__en-en__original,dico_phrasis_0002527,PARTIAL_OVERLAP/OTHER,rabbi and Israeli kingmaker,kingmaker of Israeli politics,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0002529__en-en__original,dico_phrasis_0002529,NUMBER_QUANT,Most victims,38 bodies of victims,NEG,cả hai sai,BWD,BWD,FWD,FWD,FWD
+dico_phrasis_0002530__en-en__original,dico_phrasis_0002530,SUBSET,beside a pool,along the side of a pool,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002535__en-en__original,dico_phrasis_0002535,PARTIAL_OVERLAP/OTHER,across a grassy path,in a grassy area,NEG,cả hai sai,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0002540__en-en__original,dico_phrasis_0002540,NO_OVERLAP/SYNONYM,into the water,underwater,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0002541__en-en__original,dico_phrasis_0002541,PARTIAL_OVERLAP/OTHER,a pink coat,in a pink jacket,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002545__en-en__original,dico_phrasis_0002545,NO_OVERLAP/SYNONYM,a set of stairs,steps,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002547__en-en__original,dico_phrasis_0002547,SUBSET,of a blue water slide,from a water slide,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002548__en-en__original,dico_phrasis_0002548,SUBSET,while their dog,while a black dog,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0002552__en-en__original,dico_phrasis_0002552,SAME_CONTENT,on a gravel path,along a gravel path,NEG,cả hai sai,NEG,EQ,BWD,BWD,BWD
+dico_phrasis_0002553__en-en__original,dico_phrasis_0002553,PARTIAL_OVERLAP/OTHER,underwater water,in very clear blue water,NEG,cả hai sai,BWD,BWD,NEG,BWD,BWD
+dico_phrasis_0002556__en-en__original,dico_phrasis_0002556,SUBSET,a white dog,The dogs,NEG,cả hai sai,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0002557__en-en__original,dico_phrasis_0002557,SUBSET,a blue visor,with a visor,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002558__en-en__original,dico_phrasis_0002558,SUBSET,in a blue raft,their blue inflatable raft,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002561__en-en__original,dico_phrasis_0002561,SAME_CONTENT,on or near a fence,on and by a fence,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0002567__en-en__original,dico_phrasis_0002567,NO_OVERLAP/OTHER,shaving,is carving,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,NEG,EQ,NEG
+dico_phrasis_0002577__en-en__original,dico_phrasis_0002577,NO_OVERLAP/OTHER,with people,while other men,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0002597__en-en__original,dico_phrasis_0002597,PARTIAL_OVERLAP/SYNONYM,on a red play structure,on a red jungle gym,NEG,cả hai sai,NEG,EQ,EQ,BWD,EQ
+dico_phrasis_0002599__en-en__original,dico_phrasis_0002599,SUBSET,in the waves,on a medium wave,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002604__en-en__original,dico_phrasis_0002604,NO_OVERLAP/OTHER,to catch in it's mouth,to bite,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002606__en-en__original,dico_phrasis_0002606,SUBSET,a white dog,another dog,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002613__en-en__original,dico_phrasis_0002613,NO_OVERLAP/HYPERNYM,on the shore,on beside the beach,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002616__en-en__original,dico_phrasis_0002616,SAME_CONTENT,onto another,to another,NEG,cả hai sai,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0002621__en-en__original,dico_phrasis_0002621,SAME_CONTENT,from a tree swing,by a tree from a swing,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0002623__en-en__original,dico_phrasis_0002623,SAME_CONTENT,as another dog,while another dog,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,EQ,EQ,NEG
+dico_phrasis_0002626__en-en__original,dico_phrasis_0002626,NO_OVERLAP/OTHER,to catch,chasing,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0002633__en-en__original,dico_phrasis_0002633,NO_OVERLAP/OTHER,in a doorway,on a doorstep,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0002637__en-en__original,dico_phrasis_0002637,SAME_CONTENT,on a dirt path,along dirt path,NEG,cả hai sai,NEG,EQ,BWD,EQ,EQ
+dico_phrasis_0002638__en-en__original,dico_phrasis_0002638,PARTIAL_OVERLAP/HYPERNYM,A light brown dog,A pale dog,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,NEG
+dico_phrasis_0002642__en-en__original,dico_phrasis_0002642,SAME_CONTENT,near a forest,in the forest,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002646__en-en__original,dico_phrasis_0002646,NO_OVERLAP/HYPERNYM,A man,A hiker,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0002647__en-en__original,dico_phrasis_0002647,NO_OVERLAP/OTHER,at the waterline,along the calm shore,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002649__en-en__original,dico_phrasis_0002649,PARTIAL_OVERLAP/OTHER,a red shirt,a red sweater,NEG,chỉ DeBERTa+ĐXH đúng,NEG,BWD,NEG,NEG,NEG
+dico_phrasis_0002656__en-en__original,dico_phrasis_0002656,NO_OVERLAP/OTHER,doing a trick,riding up,NEG,cả hai sai,EQ,EQ,BWD,BWD,NEG
+dico_phrasis_0002657__en-en__original,dico_phrasis_0002657,NO_OVERLAP/OTHER,chews,has in its mouth,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002658__en-en__original,dico_phrasis_0002658,NO_OVERLAP/HYPERNYM,through the snow,in the snowy field,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0002659__en-en__original,dico_phrasis_0002659,SAME_CONTENT,on a beach,along the beach,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002661__en-en__original,dico_phrasis_0002661,PARTIAL_OVERLAP/OTHER,A young laughing girl and a boy,A baby girl and little boy,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002662__en-en__original,dico_phrasis_0002662,PARTIAL_OVERLAP/OTHER,a big drum,next to a guitar and a drum,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,BWD,NEG,BWD
+dico_phrasis_0002663__en-en__original,dico_phrasis_0002663,PARTIAL_OVERLAP/HYPERNYM,over a barrier,over a fence,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0002667__en-en__original,dico_phrasis_0002667,SUBSET,a small wave,in the waves,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,BWD,NEG,BWD
+dico_phrasis_0002671__en-en__original,dico_phrasis_0002671,NO_OVERLAP/SYNONYM,performs,to do,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002673__en-en__original,dico_phrasis_0002673,PARTIAL_OVERLAP/OTHER,A softball player,A baseball player,NEG,chỉ DeBERTa+ĐXH đúng,NEG,FWD,NEG,NEG,NEG
+dico_phrasis_0002674__en-en__original,dico_phrasis_0002674,NUMBER_QUANT,Three sheep,a small group of goats,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0002678__en-en__original,dico_phrasis_0002678,PARTIAL_OVERLAP/OTHER,through an obstacle course,through pole obstacles,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0002685__en-en__original,dico_phrasis_0002685,PARTIAL_OVERLAP/OTHER,A white dog,a wet black dog,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0002689__en-en__original,dico_phrasis_0002689,NO_OVERLAP/OTHER,Two boys,Two football players,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0002691__en-en__original,dico_phrasis_0002691,NO_OVERLAP/OTHER,is building,stacks,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002697__en-en__original,dico_phrasis_0002697,PARTIAL_OVERLAP/OTHER,A reddish brown dog,The beautiful reddish dog,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0002702__en-en__original,dico_phrasis_0002702,PARTIAL_OVERLAP/HYPERNYM,at a picnic table,at an outdoor table,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0002705__en-en__original,dico_phrasis_0002705,NO_OVERLAP/SYNONYM,on the shore,along the beach,NEG,cả hai sai,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0002709__en-en__original,dico_phrasis_0002709,PARTIAL_OVERLAP/OTHER,as legitimate representative,as sole representative,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002710__en-en__original,dico_phrasis_0002710,SUBSET,opposition coalition,opposition,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002711__en-en__original,dico_phrasis_0002711,SUBSET,catches fire,after fire,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0002712__en-en__original,dico_phrasis_0002712,PARTIAL_OVERLAP/HYPERNYM,Israeli forces,security forces,NEG,cả hai đúng,BWD,NEG,NEG,NEG,NEG
+dico_phrasis_0002713__en-en__original,dico_phrasis_0002713,PARTIAL_OVERLAP/SYNONYM,after ski accident,following skiing accident,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002714__en-en__original,dico_phrasis_0002714,SUBSET,of Bangladesh clothes factory workers,in Bangladesh factory,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002717__en-en__original,dico_phrasis_0002717,NO_OVERLAP/OTHER,believed killed,dies,NEG,cả hai sai,EQ,EQ,NEG,EQ,EQ
+dico_phrasis_0002723__en-en__original,dico_phrasis_0002723,PARTIAL_OVERLAP/OTHER,Murder claim over Diana 's death,Diana and Fayed death info,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002728__en-en__original,dico_phrasis_0002728,NO_OVERLAP/OTHER,overthrown,stepping down,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002738__en-en__original,dico_phrasis_0002738,NO_OVERLAP/OTHER,convicted,get jail time,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002745__en-en__original,dico_phrasis_0002745,NO_OVERLAP/SYNONYM,Heats Up,soar,NEG,chỉ DeBERTa+ĐXH đúng,NEG,EQ,NEG,NEG,NEG
+dico_phrasis_0002746__en-en__original,dico_phrasis_0002746,SAME_CONTENT,'s presidential candidates,as presidential candidate,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002749__en-en__original,dico_phrasis_0002749,NO_OVERLAP/SYNONYM,Prepares,pave the way,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002752__en-en__original,dico_phrasis_0002752,SAME_CONTENT,on Timbuktu,to Timbuktu,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002758__en-en__original,dico_phrasis_0002758,PARTIAL_OVERLAP/OTHER,on upbeat US economic data,"by positive US , China data",NEG,cả hai đúng,BWD,NEG,NEG,NEG,NEG
+dico_phrasis_0002759__en-en__original,dico_phrasis_0002759,SUBSET,Mandela ` Inspiration ',Mandela 's inspiration effect,NEG,cả hai sai,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0002761__en-en__original,dico_phrasis_0002761,SUBSET,in long-delayed legislative poll,in legislative polls,NEG,cả hai sai,FWD,FWD,BWD,FWD,FWD
+dico_phrasis_0002763__en-en__original,dico_phrasis_0002763,NUMBER_QUANT,North Korea 's third test,North Korea nuclear test,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0002769__en-en__original,dico_phrasis_0002769,PARTIAL_OVERLAP/OTHER,ailing Mandela,'s former PM Nelson Mandela,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002780__en-en__original,dico_phrasis_0002780,NUMBER_QUANT,over Israeli strikes,second air strike,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002783__en-en__original,dico_phrasis_0002783,PARTIAL_OVERLAP/OTHER,Nato troops,NATO strike,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002785__en-en__original,dico_phrasis_0002785,SAME_CONTENT,of fiscal impasse,Amid Fiscal Impasse,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002786__en-en__original,dico_phrasis_0002786,PARTIAL_OVERLAP/HYPERNYM,in Cairo clash,in Egypt clashes,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,NEG,FWD,NEG
+dico_phrasis_0002788__en-en__original,dico_phrasis_0002788,PARTIAL_OVERLAP/HYPERNYM,Former spokesman for U.S. President Ronald Reagan,Former Reagan spokesman Larry Speakes,NEG,cả hai sai,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0002791__en-en__original,dico_phrasis_0002791,NO_OVERLAP/OTHER,election,in poll bid,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002792__en-en__original,dico_phrasis_0002792,NUMBER_QUANT,2 Turkish unions,Unions,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002795__en-en__original,dico_phrasis_0002795,SUBSET,through Midwest,U.S. Midwest,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002797__en-en__original,dico_phrasis_0002797,NUMBER_QUANT,loud booms,two explosions,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002799__en-en__original,dico_phrasis_0002799,NO_OVERLAP/SYNONYM,as Fed 's next chair,as New Central Bank Chief,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0002800__en-en__original,dico_phrasis_0002800,NO_OVERLAP/HYPERNYM,Officer,Indian policeman,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002804__en-en__original,dico_phrasis_0002804,NUMBER_QUANT,airline pilots,2 Turkish Airlines pilots,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002805__en-en__original,dico_phrasis_0002805,NUMBER_QUANT,5,up to six,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0002806__en-en__original,dico_phrasis_0002806,PARTIAL_OVERLAP/OTHER,U.S. drone strike,Pakistan drone strike,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002808__en-en__original,dico_phrasis_0002808,PARTIAL_OVERLAP/OTHER,Iranian president,Iranian minister,NEG,chỉ DeBERTa+ĐXH đúng,NEG,EQ,NEG,NEG,NEG
+dico_phrasis_0002817__en-en__original,dico_phrasis_0002817,SAME_CONTENT,over Syria,for Syria,NEG,cả hai đúng,NEG,NEG,EQ,NEG,NEG
+dico_phrasis_0002820__en-en__original,dico_phrasis_0002820,SAME_CONTENT,in Iraq,across Iraq,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,NEG
+dico_phrasis_0002832__en-en__original,dico_phrasis_0002832,PARTIAL_OVERLAP/OTHER,to Boston bombing charges,in Boston Marathon bombing,NEG,cả hai đúng,NEG,NEG,BWD,NEG,NEG
+dico_phrasis_0002837__en-en__original,dico_phrasis_0002837,NO_OVERLAP/SYNONYM,offer,would grant,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002844__en-en__original,dico_phrasis_0002844,SUBSET,Northwest China,in China,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002849__en-en__original,dico_phrasis_0002849,NO_OVERLAP/SYNONYM,as firefighters,fire crews,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,EQ,NEG,NEG
+dico_phrasis_0002850__en-en__original,dico_phrasis_0002850,NO_OVERLAP/OTHER,labor,making progress,NEG,cả hai sai,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0002852__en-en__original,dico_phrasis_0002852,NUMBER_QUANT,7.2-magnitude quake,7.7-magnitude earthquake,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002853__en-en__original,dico_phrasis_0002853,PARTIAL_OVERLAP/SYNONYM,of disputed elections,in disputed vote,NEG,cả hai sai,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0002854__en-en__original,dico_phrasis_0002854,NO_OVERLAP/OTHER,on the latest spate,on the resumption,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002856__en-en__original,dico_phrasis_0002856,NO_OVERLAP/SYNONYM,agains NSA leaker,against Snowden over leaks,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002865__en-en__original,dico_phrasis_0002865,NO_OVERLAP/OTHER,to resume,hold,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002869__en-en__original,dico_phrasis_0002869,SUBSET,of Abu Qatada,radical cleric Abu Qatada,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,EQ,FWD,NEG
+dico_phrasis_0002870__en-en__original,dico_phrasis_0002870,SUBSET,as Thais Protest,Thai protest day,NEG,chỉ DeBERTa+ĐXH đúng,NEG,FWD,NEG,NEG,NEG
+dico_phrasis_0002873__en-en__original,dico_phrasis_0002873,NUMBER_QUANT,3 more dead,4 dead,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002877__en-en__original,dico_phrasis_0002877,PARTIAL_OVERLAP/SYNONYM,The San Francisco plane crash,in San Francisco air crash,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002881__en-en__original,dico_phrasis_0002881,PARTIAL_OVERLAP/HYPERNYM,by Israeli fire,in an Israeli Air Strike,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0002883__en-en__original,dico_phrasis_0002883,PARTIAL_OVERLAP/OTHER,after Japanese tunnel collapses,in tunnel collapse outside Tokyo,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0002892__en-en__original,dico_phrasis_0002892,NUMBER_QUANT,France,Most French,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002898__en-en__original,dico_phrasis_0002898,SAME_CONTENT,may be trapped,trapped,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002899__en-en__original,dico_phrasis_0002899,NO_OVERLAP/OTHER,immune system,human immunity,NEG,cả hai sai,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0002900__en-en__original,dico_phrasis_0002900,PARTIAL_OVERLAP/HYPERNYM,Australian senator,Australian lawmaker,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002902__en-en__original,dico_phrasis_0002902,NUMBER_QUANT,"300th , 301st goals",300th Barcelona goal,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0002904__en-en__original,dico_phrasis_0002904,NUMBER_QUANT,of Christmas Day flooding,more flooding,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002907__en-en__original,dico_phrasis_0002907,PARTIAL_OVERLAP/SYNONYM,Muslim Brotherhood assets,Muslim Brotherhood funds,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002910__en-en__original,dico_phrasis_0002910,PARTIAL_OVERLAP/HYPERNYM,cancer battle new,he has skin cancer,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,NEG
+dico_phrasis_0002911__en-en__original,dico_phrasis_0002911,SUBSET,Mistake,possible ` mistake ',NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002918__en-en__original,dico_phrasis_0002918,PARTIAL_OVERLAP/HYPERNYM,in New Orleans shooting,in NOLA Mother 's Day shooting,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002919__en-en__original,dico_phrasis_0002919,PARTIAL_OVERLAP/OTHER,for closely contested election,for landmark elections,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0002922__en-en__original,dico_phrasis_0002922,NO_OVERLAP/SYNONYM,after kidnapping,seized,NEG,chỉ XLM-R+ĐXH đúng,FWD,NEG,FWD,FWD,FWD
+dico_phrasis_0002924__en-en__original,dico_phrasis_0002924,NO_OVERLAP/OTHER,faces,called to account,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002925__en-en__original,dico_phrasis_0002925,SUBSET,with network-sharing deal,"network-sharing , spectrum deal",NEG,cả hai sai,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0002926__en-en__original,dico_phrasis_0002926,PARTIAL_OVERLAP/SYNONYM,on new Italian government,Italy new coalition government,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002927__en-en__original,dico_phrasis_0002927,PARTIAL_OVERLAP/OTHER,New World Trade Center,One World Trade Center,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,EQ,EQ,NEG
+dico_phrasis_0002929__en-en__original,dico_phrasis_0002929,PARTIAL_OVERLAP/HYPERNYM,in northwest Syria,in northern Syria,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,NEG
+dico_phrasis_0002932__en-en__original,dico_phrasis_0002932,NUMBER_QUANT,over alleged bribery,with accepting $ 3m bribe,NEG,cả hai sai,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0002933__en-en__original,dico_phrasis_0002933,NO_OVERLAP/SYNONYM,Nigeria lawmaker,Nigerian MP,NEG,cả hai sai,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0002935__en-en__original,dico_phrasis_0002935,SUBSET,at 1:15 p.m. EDT,at 1:15 PM,NEG,cả hai sai,EQ,EQ,FWD,FWD,FWD
+dico_phrasis_0002936__en-en__original,dico_phrasis_0002936,NO_OVERLAP/SYNONYM,wins,is crowned,NEG,cả hai sai,EQ,EQ,NEG,EQ,EQ
+dico_phrasis_0002938__en-en__original,dico_phrasis_0002938,SUBSET,in home museum,at his home,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002939__en-en__original,dico_phrasis_0002939,NUMBER_QUANT,China 's 1st Pilot Free Trade Zone,Shanghai Free Trade Zone,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002940__en-en__original,dico_phrasis_0002940,PARTIAL_OVERLAP/SYNONYM,in Central African Republic fighting,in Central African Republic after clashes,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002941__en-en__original,dico_phrasis_0002941,NUMBER_QUANT,Dozens dead,98 dead,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002943__en-en__original,dico_phrasis_0002943,SUBSET,in first talks,first nuclear talks,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0002944__en-en__original,dico_phrasis_0002944,NO_OVERLAP/OTHER,Hit,shot at,NEG,cả hai sai,BWD,BWD,EQ,EQ,EQ
+dico_phrasis_0002945__en-en__original,dico_phrasis_0002945,PARTIAL_OVERLAP/SYNONYM,after affair allegations,over affair claims,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0002952__en-en__original,dico_phrasis_0002952,SUBSET,Al Qaeda Hostages,for hostages,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0002953__en-en__original,dico_phrasis_0002953,SUBSET,over prisoner release,Palestinian prisoners release,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002954__en-en__original,dico_phrasis_0002954,PARTIAL_OVERLAP/OTHER,over sex claims,Over ` Sex Abuse ',NEG,cả hai sai,EQ,EQ,NEG,BWD,NEG
+dico_phrasis_0002955__en-en__original,dico_phrasis_0002955,SAME_CONTENT,as clashes,in clashes,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,NEG,BWD,NEG
+dico_phrasis_0002956__en-en__original,dico_phrasis_0002956,NUMBER_QUANT,Dozens die,More than 70 dead,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002959__en-en__original,dico_phrasis_0002959,SUBSET,at Tian ` anmen,At Tiananmen Square,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0002963__en-en__original,dico_phrasis_0002963,NUMBER_QUANT,6 March 2013,12 March 2013,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,NEG
+dico_phrasis_0002965__en-en__original,dico_phrasis_0002965,SUBSET,In Election,Snap Elections,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0002977__en-en__original,dico_phrasis_0002977,SAME_CONTENT,from Bangladesh building collapse,in Bangladesh building collapse,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,EQ,EQ,NEG
+dico_phrasis_0002982__en-en__original,dico_phrasis_0002982,PARTIAL_OVERLAP/SYNONYM,arrested Boston bomber,for Boston bomb suspect,NEG,cả hai sai,BWD,BWD,EQ,EQ,NEG
+dico_phrasis_0002985__en-en__original,dico_phrasis_0002985,PARTIAL_OVERLAP/OTHER,South Africans,South Africa,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0002998__en-en__original,dico_phrasis_0002998,PARTIAL_OVERLAP/HYPERNYM,Red double decker bus,Double decker passenger bus,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,NEG,FWD,NEG
+dico_phrasis_0003001__en-en__original,dico_phrasis_0003001,NO_OVERLAP/OTHER,posing,is standing,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0003004__en-en__original,dico_phrasis_0003004,SUBSET,on the tracks,on the train track,NEG,cả hai sai,EQ,EQ,BWD,BWD,EQ
+dico_phrasis_0003007__en-en__original,dico_phrasis_0003007,NUMBER_QUANT,Two cats,A white cat,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0003008__en-en__original,dico_phrasis_0003008,SAME_CONTENT,are looking at,looking out,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0003012__en-en__original,dico_phrasis_0003012,NUMBER_QUANT,Three young women,Two Indian women with two Indian girls,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0003029__en-en__original,dico_phrasis_0003029,NO_OVERLAP/HYPERNYM,A lamb,A sheep,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0003034__en-en__original,dico_phrasis_0003034,SAME_CONTENT,dressed,dressed up,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0003036__en-en__original,dico_phrasis_0003036,PARTIAL_OVERLAP/OTHER,A yellow and blue airplane,The white airplane,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0003039__en-en__original,dico_phrasis_0003039,SAME_CONTENT,at sunset,near the sunset,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0003040__en-en__original,dico_phrasis_0003040,PARTIAL_OVERLAP/HYPERNYM,A yellow parrot,A yellow and orange bird,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0003042__en-en__original,dico_phrasis_0003042,NO_OVERLAP/HYPERNYM,on a hillside,on a hill,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0003043__en-en__original,dico_phrasis_0003043,SAME_CONTENT,on it,on,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0003044__en-en__original,dico_phrasis_0003044,NO_OVERLAP/OTHER,stand,are posing,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0003046__en-en__original,dico_phrasis_0003046,NO_OVERLAP/OTHER,driving,is riding,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0003051__en-en__original,dico_phrasis_0003051,NO_OVERLAP/HYPERNYM,in a fenced area,in a gated yard,NEG,cả hai đúng,EQ,NEG,NEG,NEG,NEG
+dico_phrasis_0003063__en-en__original,dico_phrasis_0003063,PARTIAL_OVERLAP/OTHER,on a crowded street,on a public street,NEG,cả hai sai,EQ,EQ,FWD,FWD,EQ
+dico_phrasis_0003068__en-en__original,dico_phrasis_0003068,NO_OVERLAP/HYPERNYM,A steam engine,A train,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0003069__en-en__original,dico_phrasis_0003069,SAME_CONTENT,toward the camera,at the camera,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,EQ,EQ,EQ
+dico_phrasis_0003073__en-en__original,dico_phrasis_0003073,NO_OVERLAP/SYNONYM,along the beach,along the ocean 's shore,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0003083__en-en__original,dico_phrasis_0003083,NO_OVERLAP/HYPERNYM,on a dirt bike,on a motorbike,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0003086__en-en__original,dico_phrasis_0003086,NUMBER_QUANT,Four women and two men,A group of people,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0003088__en-en__original,dico_phrasis_0003088,NO_OVERLAP/OTHER,on a carpeted floor,on white carpeting,NEG,cả hai sai,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0003090__en-en__original,dico_phrasis_0003090,NO_OVERLAP/HYPERNYM,into food,a cake,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0003091__en-en__original,dico_phrasis_0003091,SAME_CONTENT,atop a red an yellow motorcycle,on a red and yellow motorcycle,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0003095__en-en__original,dico_phrasis_0003095,PARTIAL_OVERLAP/OTHER,A green and white cargo plane,White and green commercial airliner,NEG,chỉ DeBERTa+ĐXH đúng,BWD,EQ,NEG,NEG,NEG
+dico_phrasis_0003098__en-en__original,dico_phrasis_0003098,SUBSET,his dirt bike,on a bike,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0003100__en-en__original,dico_phrasis_0003100,NO_OVERLAP/SYNONYM,on the green hill,on a hillside,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0003101__en-en__original,dico_phrasis_0003101,NO_OVERLAP/SYNONYM,along a runway,on the tarmac,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,EQ,EQ
+dico_phrasis_0003103__en-en__original,dico_phrasis_0003103,SAME_CONTENT,down the sidewalk,along the sidewalk,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,NEG
+dico_phrasis_0003104__en-en__original,dico_phrasis_0003104,NO_OVERLAP/HYPERNYM,by a shop,outside a book store,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0003105__en-en__original,dico_phrasis_0003105,SAME_CONTENT,through the streets,down a street,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0003111__en-en__original,dico_phrasis_0003111,PARTIAL_OVERLAP/HYPERNYM,with wooden cabinets and furniture,with wooden table and cabinets,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0003116__en-en__original,dico_phrasis_0003116,NO_OVERLAP/OTHER,A young woman,TThe girl,NEG,chỉ XLM-R+ĐXH đúng,FWD,NEG,EQ,EQ,EQ
+dico_phrasis_0003117__en-en__original,dico_phrasis_0003117,NUMBER_QUANT,Three people,Two elderly women,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0003121__en-en__original,dico_phrasis_0003121,SAME_CONTENT,inside a train station,at the train station,NEG,cả hai sai,EQ,EQ,FWD,EQ,EQ
+dico_phrasis_0003130__en-en__original,dico_phrasis_0003130,SUBSET,of a bottle,A bottle of water,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0003134__en-en__original,dico_phrasis_0003134,PARTIAL_OVERLAP/SYNONYM,at the dinner table,around a dining table,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0003135__en-en__original,dico_phrasis_0003135,NUMBER_QUANT,An older Asian couple,A group of elderly people,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0003136__en-en__original,dico_phrasis_0003136,PARTIAL_OVERLAP/OTHER,near a model building,infant of an ornate building,NEG,chỉ DeBERTa+ĐXH đúng,NEG,EQ,NEG,NEG,NEG
+dico_phrasis_0003137__en-en__original,dico_phrasis_0003137,NO_OVERLAP/OTHER,A young woman,A man,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0003146__en-en__original,dico_phrasis_0003146,PARTIAL_OVERLAP/OTHER,Black bird,Blue bird,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0003151__en-en__original,dico_phrasis_0003151,SUBSET,A longed-haired cat,of a cat,NEG,cả hai đúng,FWD,NEG,NEG,NEG,NEG
+dico_phrasis_0003153__en-en__original,dico_phrasis_0003153,NUMBER_QUANT,with computer monitor,with two monitors,NEG,cả hai sai,FWD,FWD,BWD,BWD,BWD
+dico_phrasis_0003172__en-en__original,dico_phrasis_0003172,PARTIAL_OVERLAP/OTHER,in front of a building,outside a decrepit building,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,BWD
+dico_phrasis_0003180__en-en__original,dico_phrasis_0003180,SAME_CONTENT,at a table,around a table,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,NEG,BWD,NEG
+dico_phrasis_0003181__en-en__original,dico_phrasis_0003181,NO_OVERLAP/HYPERNYM,a dirt bike,a motorbike,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,FWD,FWD
+dico_phrasis_0003193__en-en__original,dico_phrasis_0003193,SAME_CONTENT,the tracks,on a track,NEG,chỉ DeBERTa+ĐXH đúng,BWD,EQ,NEG,NEG,NEG
+dico_phrasis_0003203__en-en__original,dico_phrasis_0003203,PARTIAL_OVERLAP/OTHER,Yellow striped cat,An orange tabby cat,NEG,cả hai đúng,NEG,NEG,EQ,NEG,NEG
+dico_phrasis_0003204__en-en__original,dico_phrasis_0003204,PARTIAL_OVERLAP/OTHER,with gardens in front of them,beside a formal garden,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0003206__en-en__original,dico_phrasis_0003206,SAME_CONTENT,from a bird feeder,on the bird feeder,NEG,cả hai đúng,FWD,NEG,NEG,NEG,NEG
+dico_phrasis_0003228__en-en__original,dico_phrasis_0003228,NO_OVERLAP/SYNONYM,a small bicycle,on a bike,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0003230__en-en__original,dico_phrasis_0003230,NUMBER_QUANT,Two women,Three men,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0003231__en-en__original,dico_phrasis_0003231,SAME_CONTENT,are standing,is standing,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0003234__en-en__original,dico_phrasis_0003234,PARTIAL_OVERLAP/SYNONYM,A orange and white cat,A ginger cat,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,EQ,FWD,NEG
+dico_phrasis_0003238__en-en__original,dico_phrasis_0003238,NO_OVERLAP/OTHER,taking on,is picking up,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0003240__en-en__original,dico_phrasis_0003240,PARTIAL_OVERLAP/HYPERNYM,with two men,with two other people,NEG,cả hai sai,FWD,FWD,FWD,FWD,FWD
+dico_phrasis_0003241__en-en__original,dico_phrasis_0003241,SAME_CONTENT,one,as one,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0003242__en-en__original,dico_phrasis_0003242,NO_OVERLAP/OTHER,pushing,is steering,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0003243__en-en__original,dico_phrasis_0003243,NO_OVERLAP/OTHER,Parrot,A white bird,NEG,cả hai đúng,NEG,NEG,FWD,NEG,NEG
+dico_phrasis_0003247__en-en__original,dico_phrasis_0003247,SUBSET,with one person,as one,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0003248__en-en__original,dico_phrasis_0003248,NO_OVERLAP/OTHER,A horse rider,A woman,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0003251__en-en__original,dico_phrasis_0003251,PARTIAL_OVERLAP/OTHER,"with candles , wine , and a teapot","with candles , wine , and a purple plastic bowl",NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0003255__en-en__original,dico_phrasis_0003255,PARTIAL_OVERLAP/OTHER,A black and white photo,A black and white scene,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0003258__en-en__original,dico_phrasis_0003258,SUBSET,of a cat,A siamese cat,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,BWD,NEG,BWD
+dico_phrasis_0003260__en-en__original,dico_phrasis_0003260,NO_OVERLAP/OTHER,are being rounded up,are chased,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG
+dico_phrasis_0003267__en-en__original,dico_phrasis_0003267,PARTIAL_OVERLAP/OTHER,near water and a big ship,with water and a barge,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0003270__en-en__original,dico_phrasis_0003270,NO_OVERLAP/OTHER,A woman,A girl,NEG,cả hai sai,EQ,EQ,BWD,BWD,BWD
+dico_phrasis_0003271__en-en__original,dico_phrasis_0003271,PARTIAL_OVERLAP/OTHER,A black and white horned cow,A large black and white cow,NEG,chỉ DeBERTa+ĐXH đúng,BWD,FWD,NEG,NEG,NEG
+dico_phrasis_0003273__en-en__original,dico_phrasis_0003273,NUMBER_QUANT,Two ducks,The birds,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,BWD,NEG,FWD
+dico_phrasis_0003279__en-en__original,dico_phrasis_0003279,NO_OVERLAP/OTHER,A women,A man and boy,NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,BWD
+dico_phrasis_0003283__en-en__original,dico_phrasis_0003283,SUBSET,A close-up view,Close up,NEG,cả hai sai,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0003284__en-en__original,dico_phrasis_0003284,PARTIAL_OVERLAP/OTHER,inside of a wooden building,in a wooden stall,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,NEG
+dico_phrasis_0003287__en-en__original,dico_phrasis_0003287,SUBSET,inside of a sink,in bathroom sink,NEG,cả hai sai,NEG,BWD,BWD,BWD,BWD
+dico_phrasis_0003288__en-en__original,dico_phrasis_0003288,NO_OVERLAP/HYPERNYM,a small boat,in a sailboat,NEG,cả hai sai,BWD,BWD,BWD,BWD,BWD
+dico_phrasis_0003291__en-en__original,dico_phrasis_0003291,PARTIAL_OVERLAP/OTHER,Dark colored dog,A gray dog,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,EQ
+dico_phrasis_0003292__en-en__original,dico_phrasis_0003292,NUMBER_QUANT,one white,the other white,NEG,chỉ XLM-R+ĐXH đúng,BWD,NEG,BWD,BWD,BWD
+dico_phrasis_0003296__en-en__original,dico_phrasis_0003296,PARTIAL_OVERLAP/OTHER,A small red car,Red sports car,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0003297__en-en__original,dico_phrasis_0003297,NUMBER_QUANT,A television with several bookcases,"with a television , stereo and bookshelf",NEG,chỉ DeBERTa+ĐXH đúng,BWD,BWD,NEG,NEG,NEG
+dico_phrasis_0003298__en-en__original,dico_phrasis_0003298,NO_OVERLAP/SYNONYM,of cows,of cattle,NEG,cả hai sai,FWD,FWD,EQ,EQ,EQ
+dico_phrasis_0003299__en-en__original,dico_phrasis_0003299,NO_OVERLAP/HYPERNYM,at an airfield,in an airport,NEG,cả hai sai,EQ,EQ,EQ,EQ,EQ
+dico_phrasis_0003300__en-en__original,dico_phrasis_0003300,NO_OVERLAP/HYPERNYM,of a love seat,of couch,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,FWD,EQ,NEG
+dico_phrasis_0003303__en-en__original,dico_phrasis_0003303,PARTIAL_OVERLAP/OTHER,A laptop computer and a computer monitor,A laptop and a PC,NEG,chỉ DeBERTa+ĐXH đúng,FWD,FWD,NEG,NEG,NEG
+dico_phrasis_0003316__en-en__original,dico_phrasis_0003316,NO_OVERLAP/HYPERNYM,of a sheep,of a lamb,NEG,chỉ XLM-R+ĐXH đúng,NEG,NEG,BWD,BWD,NEG
+dico_phrasis_0003318__en-en__original,dico_phrasis_0003318,NO_OVERLAP/OTHER,A man,A women,NEG,chỉ DeBERTa+ĐXH đúng,EQ,EQ,NEG,NEG,NEG

@@ -1,0 +1,2144 @@
+pair_id,split,text1,text2,label,rule_group
+dico_phrasis_0000001,train,Conservatives,Conservative opposition,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000003,train,Abe,Japanese PM Shinzo Abe,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000005,train,missiles,ballistic missiles,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000006,train,among 9 killed,among all dead,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000009,train,22 Dead,89 dead,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000011,train,'s win,Landslide Win,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000012,train,in hospital,in any hospital bed,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000013,train,Deputy Speaker of SA,as Sindh Assembly deputy speaker,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000014,train,'s last child,'s youngest child Lady Soames,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000015,train,into sea,in Gulf waters,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000016,train,'s president,as any president,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000017,train,in New Orleans shooting,at New Orleans Parade Shooting,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000020,train,claim,MKO claim,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000022,train,Ship,Australian ship,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000025,train,Boston victims,for Boston victims,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000027,train,over Edward Snowden,over Ed Snowden affair,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000028,train,proposal,for plan,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000029,train,after almost five years captivity,after full 5 years in captivity,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000033,train,10 foreign tourists,9 foreign tourists and one Pakistani,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000036,train,as Australian PM,as Australia 's new Prime Minister,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000037,train,one-child policy,of one-child policy,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000038,train,A woman,A mother,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000039,train,after an eight-year-old girl,after her eight-year-old daughter,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000042,train,0.2 pct.,up 0.2 percent,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000043,train,chemical weapons,of chemical weapons,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000044,train,Chemical Arms Team,UN Chemical Arms Experts,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000045,train,'s opposition,'s opposition party,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000047,train,death toll,Bangladesh collapse deaths,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000048,train,Italy,Italy gov 't,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000049,train,asylum,humanitarian asylum,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000050,train,against military intervention,against US military interference,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000051,train,general election,of February general election,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000052,train,Thai opposition party,Thailand 's opposition Democrat Party,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000053,train,in Iraq,in Iraq Conflict,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000054,train,'s Benghazi,in Benghazi,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000055,train,'s new prince,'s new baby prince,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000057,train,Crusader castle,historic Crusader castle,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000058,train,Four Morsi supporters,of all Morsi supporters,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000060,train,Five people,five men,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000061,train,40 missing,for 40 missing,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000062,train,in Canadian train wreck,in Canada train blaze,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000063,train,Israel,Israeli authorities,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000065,train,South Africa,South Africans,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000066,train,Prince William,Prince William and Catherine,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000068,train,Kills,Mauls To Death,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000069,train,Air strike,US drone strike,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000072,train,2 militants,militants,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000073,train,rates,interest rates,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000074,train,Judge,U.S. judge,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000075,train,Ride operator,N.C. State Fair ride operator,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000076,train,12 Soldiers,16 soldiers,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000077,train,in Miami shooting,in Myrtle Beach shootings,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000079,train,for Oil Refinery,for Iraq refinery,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000080,train,Cairo protesters,In Cairo Camps Protesters,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000082,train,Blaze,Arizona wildfire,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000083,train,Canada,Canadian government,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000085,train,sanctions,arms trafficking charges,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000086,train,against Russia,against Russian sailors,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000088,train,Syrian airstrike,New Syrian Airstrikes,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000089,train,presidency bid,for presidential bid,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000090,train,charges,piracy charges,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000091,train,with police,with riot police,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000095,train,A child,A young boy,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000097,train,Two women,Two ladies,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000098,train,on grass,through the grass,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000100,train,A dog,a white dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000102,train,A boy,A little boy,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000103,train,jumps,jumping over,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000104,train,with dyed hair,with pink streaked dye hair,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000105,train,a camera,a large camera,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000107,train,A dog,A brown and white dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000108,train,a dog,A small dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000109,train,in some grass,in all the grass,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000110,train,on tall stools,on tall bar stools,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000112,train,in the snow,through the snow,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000113,train,a baby,a small baby,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000115,train,a bat,with his bat,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000116,train,with a purple ball,with purple football,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000117,train,The brown dog,The skinny brown dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000119,train,of four children,of children,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000121,train,on the water,on glassy water,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000122,train,into a pool,into an inground pool,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000124,train,A person,A young woman,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000126,train,on a mountain,on a hill,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000127,train,in the snow,through snow,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000128,train,on shore,along the sandy shoreline,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000129,train,Dog,A black dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000131,train,a bubble,bubbles,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000132,train,The person,A kid,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000134,train,A white and tan dog,A medium sized brown and white streaked dog,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000135,train,of four,of people,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000136,train,a tree,by a tree,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000137,train,jumping,jumps up,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000140,train,The woman,A man and woman,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000142,train,A boy,A young boy,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000144,train,with bubbles,in foam bubbles,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000146,train,A black dog,Two black dogs,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000147,train,on grass,through a large grassy area,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000148,train,Three dogs,Several large dogs,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000149,train,A person,The girl,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000150,train,A white dog,A large white dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000151,train,through snow,through a snowy field,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000152,train,A girl,A little girl,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000153,train,through the grass,through a watery field,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000154,train,The black and white dog,three black and white dogs,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000156,train,in the white snow,in a snowy field,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000157,train,Two dogs,Two black dogs,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000159,train,is carrying,while carrying,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000160,train,under the bridge,under an expressway ledge,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000161,train,one's leg,at the leg,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000163,train,in the snow,on a snowy hill,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000166,train,Two girls,Two blonde girls,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000167,train,a man,A boy,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000168,train,A black and white dog,"A black , brown and white dog",BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000169,train,The two dogs,The dogs,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000170,train,Three greyhounds,Five greyhounds,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000171,train,on a track,on a sand track,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000172,train,on the grass,in a grassy plain,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000173,train,a tree,on a tree branch,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000175,train,People,of people,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000176,train,Two people,Two girls,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000177,train,one,A little girl,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000178,train,in the water,through water,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000180,train,with a stick,with sticks,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000181,train,on a dirt area,down a dirt path,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000183,train,of grass,of long green grass,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000184,train,sails to,is kayaking,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000186,train,one Frisbee,a single black Frisbee,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000189,train,along a beach,along a colorful beach,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000191,train,in the field,through the field,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000193,train,A dog,A brown dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000194,train,Two dogs,Two black dogs,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000195,train,The large brown and white dog,St. Bernard dog,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000196,train,on a couch,on a red couch,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000200,train,stands,while standing,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000201,train,A dog,Two dogs,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000202,train,A dog,A collie,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000203,train,Two dogs,Two brownish dogs,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000204,train,on the grass,through the snowed green field,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000205,train,The black dog,The German shepherd dog,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000206,train,with a dog,with a black and white dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000207,train,The child,The toddler,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000208,train,Baby,A female toddler,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000209,train,green playpen,a green and white playpen,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000210,train,with a colander,with a metal colander,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000211,train,is sleeping,suddenly falls asleep,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000212,train,Two dogs,Two grey dogs,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000213,train,Two dogs,Two tan dogs,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000214,train,A person,a long snowboarder,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000215,train,A dog,A white dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000216,train,A boy,A young boy,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000217,train,A woman,Women,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000218,train,on the grass,through the grass,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000220,train,a ball,an orange ball,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000222,train,a dog,A brown dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000227,train,through the water,through the ocean,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000228,train,women,Saudi Women,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000229,train,Friday,midday Friday,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000230,train,Boeing 787 Dreamliner,on 787 Dreamliner planes,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000231,train,stock,Boeing stock,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000233,train,with South,with South Korea,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000234,train,horsemeat scandal,over horse meat scandal,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000235,train,airstrike,new airstrike,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000236,train,Around 100 dead or injured,Hundreds of dead and or injured,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000237,train,in Indonesia boat sinking,in Indonesia boat capsize,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000238,train,mixed sex schools ban,in mixed-sex school ` ban ',BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000239,train,gays,on gays,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000242,train,North Korean nuclear test,North Korea controversial third nuclear test,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000243,train,polymer notes,polymer Naira notes,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000244,train,Obama,in Obama,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000245,train,Red panda,Missing red panda,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000247,train,protests,at protesters,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000248,train,50th anniversary,On 50th anniversary,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000251,train,hopes,High Hopes,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000252,train,NM County,Some county officials,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000253,train,Indian police,Mumbai police,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000254,train,Syria,about Syria,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000256,train,final big immigration decisions,final big decisions in shaping immigration bill,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000257,train,Committee,Senate Judiciary Committee,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000258,train,UN presses,UN chief presses,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000260,train,Pakistan jailbreak,Taliban prison break,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000261,train,bomb,bomb attacks,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000265,train,six global powers,every world power,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000266,train,Patriot missile battery,Patriot missile batteries,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000267,train,One dead,6 dead,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000269,train,Credibility,world credibility,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000270,train,Suicide bomber,Suicide Bombers,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000272,train,Four Morsi supporters,as Morsi supporters,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000273,train,5 people,5 snowboarders,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000274,train,Afghan legislator,Afghan president,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000276,train,Birth Control,Contraceptive pill,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000278,train,on flights,on direct flights,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000280,train,family reunions,war-torn family unions,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000282,train,drone,U.S. drone,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000285,train,1500 settler homes,"1,800 more settler homes",BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000286,train,Driver,Train driver,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000287,train,airstrike,air strikes,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000289,train,Up to 50 dead,Over 70 dead,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000291,train,25 bodies,25 more bodies,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000292,train,900 settlement homes,for every new settler homes,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000293,train,on the National Mall,at Washington 's National Mall,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000296,train,Ex-Virginia governor Bob McDonnell,"Virginia 's ex-Gov . Bob McDonnell , wife",BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000297,train,Tornadoes,"Tornadoes , damaging storms",BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000298,train,US hacking claims,` groundless ' US hacking accusations,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000300,train,Senate,US Senate,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000301,train,as Fed head,as Fed 's next chair,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000302,train,in Virginia,in Virginia cemetery,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000304,train,in clashes,in Egypt clashes,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000305,train,in Iraq camp,at Iraq 's Camp Ashraf,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000307,train,Death toll,Storm death toll,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000310,train,US,US House,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000311,train,Syria 's chemical weapons,Syria chemical weapon stockpile,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000314,train,murder charge,seven attempted murder charges,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000315,train,president,Former New Mexico Gov. Richardson,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000316,train,11 Dead,kill 89,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000317,train,15,at least 15,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000318,train,Five killed,among 5 dead,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000319,train,Israel planes,Israel airstrikes,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000320,train,10 foreign tourists,11 foreign climbers,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000321,train,in Russia,in Russian city of Kazan,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000322,train,president 's call for dialogue,to Morsi dialogue call,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000323,train,Vatican,Sistine Chapel,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000324,train,Pakistan,SW Pakistan,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000325,train,Muslim Brotherhood,Muslim Brotherhood ` activities ',BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000327,train,for rape,for gang-rape,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000332,train,protesters,at protesters,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000333,train,Tokyo 2020 Olympic Games,in 2020 Tokyo Olympics,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000334,train,Police,after police,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000335,train,gunman,with gunman,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000336,train,in attacks,in fresh attacks,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000337,train,Pakistani,in northern Pakistan,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000341,train,talks,Syria talks,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000343,train,Missiles,short-range missiles,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000344,train,in debt ceiling talks,to US debt ceiling deals,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000346,train,US government,Obama,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000347,train,Mubarak,of Mubarak,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000348,train,in Prison,In Peru Prison,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000349,train,for son,in favor of son,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000351,train,Four U.S. Air Force helicopter crew members,Every US Air Force helicopter crew,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000353,train,in Texas wind farm,in Texas wind farm project,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000354,train,11 Foreign Tourists,11 foreign climbers,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000355,train,of easyJet,of British no-frills airline easyJet,BACKWARD_ENTAILMENT,NEGATION
+dico_phrasis_0000356,train,Tunisian opposition politician,Tunisia opposition leader,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000357,train,Whistleblower Edward Snowden,NSA whistleblower Edward Snowden,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000358,train,flies,on flight,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000359,train,in Afghanistan,in Afghan attack,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000360,train,Washington Post,For The Washington Post,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000361,train,Purge,Purge of Kim uncle,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000362,train,in Egypt,in face of Egypt govt threat,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000363,train,of Banks,on Cyprus banks,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000364,train,US drones,US drone strikes,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000365,train,trader,rogue trader,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000366,train,of shutdown,of government shutdown,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000368,train,NATO 3 troops,NATO troops,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000369,train,as Boeing 777 jet crash,Asiana Air Boeing 777 crash,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000371,train,in northwest Pakistan,in North Waziristan,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000373,train,over settlement plan,over latest settlement plans,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000376,train,Four dead,Five dead,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000377,train,in Indonesia train accident,as Indonesia train collides with fuel truck,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000378,train,Miss America,Miss America crown,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000379,train,Austrian,Austrian man,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000380,train,Gas cylinder blast,Deadly Gas Cylinder Blast,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000381,train,Brazil,across Brazil,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000382,train,despite concession,despite concessions,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000383,train,Guatemala,in Guatemala,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000384,train,Kenyan police,Kenya By Anti-Terror Police,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000385,train,at Greek shopping mall,at Athens shopping mall,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000386,train,Women,Women drivers,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000387,train,for rape,for gang rape,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000388,train,Former Zambian president,Zambia 's ex-President Rupiah Banda,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000389,train,of upbeat data,on Strong US Jobs Data,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000390,train,47 people,at least 75,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000392,train,two,Man and woman,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000395,train,as new Pakistani Taliban leader,Pakistani Taliban chief Hakimullah Mehsud,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000398,train,chemical weapons,on ` Concrete ' Chemical Weapons Plans,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000399,train,Israeli soldier,Israeli soldiers,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000400,train,al-Qaeda 's Mali allies,north Mali al-Qaida-linked rebels,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000401,train,arrested to Buckingham Palace,After Buckingham Palace Arrest,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000402,train,'s Brotherhood,Muslim Brotherhoods,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000403,train,4 NATO Troops,Eight NATO Troops,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000404,train,'s Brotherhood,'s Muslim Brotherhood,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000406,train,Spanish train crash driver,Spanish train driver Garzon,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000407,train,killed,shot dead,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000409,train,after drone strike,in US drone strike,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000410,train,Pakistani Taliban,Pakistani Taleban chief,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000411,train,mourns,"mourn , celebrate",BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000412,train,China,China court,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000413,train,Two firefighters,Two New York firefighters,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000414,train,2 Pussy Riot Members,Freed Pussy Riot pair,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000415,train,Stocks,Singapore stocks,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000416,train,six dead,18 dead,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000417,train,French train,French train passengers,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000418,train,Syria,to Syrian refugees,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000419,train,at Boston Marathon,in Boston Marathon attack,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000420,train,4 dead,8 dead,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000422,train,Five dead,8 dead,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000423,train,in Bomb Blasts in Iraq,In Baquba Blasts,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000424,train,in US marathon bomb,in Boston marathon bombing,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000426,train,A cat,A black and white cat,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000427,train,in the water,on the blue sea,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000428,train,A woman,A young girl,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000429,train,in a field,in a lush green field,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000430,train,with food,with food and beer,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000431,train,a woman,A young woman,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000434,train,Five birds,Several cardinals,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000435,train,A red moped,The red scooters,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000436,train,in a station,at the city train station,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000437,train,by a shop,outside a bookstore,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000438,train,A couple,Young couple,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000439,train,A smiling woman,Two smiling women,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000440,train,A cat,"A gray , black , and white cat",BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000441,train,Green and white bird,Bird with a green head and white chest,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000442,train,a woman,Smiling woman,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000443,train,of people,of elderly people,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000446,train,a window,of a window,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000448,train,on a sofa,on a blue sofa,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000450,train,on the sofa,on a green couch,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000451,train,The man,a young boy,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000454,train,a boat,on a boat,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000455,train,A bicycle,A pink bicycle,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000456,train,A bus,A green bus,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000458,train,with a dining table,with large sofas and a dining table,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000459,train,Couple guys,Two young men,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000460,train,A close-up,Close up image,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000461,train,on a branch,on an icy branch,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000462,train,A brown duck and white duck,Brown and white ducks,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000464,train,with blue shirt,in a blue shirt and tan pants,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000467,train,with large screen television,with tan furniture and flat screen television,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000468,train,A white bird,Large white bird,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000471,train,A cat,A ginger cat,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000472,train,The train,The blue train,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000473,train,in a field,in grassy field,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000475,train,Two women,Two smiling young women,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000476,train,A passenger jet,A large passenger jet,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000478,train,in a field,in a field of green grass,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000479,train,outside,outside of a bus,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000482,train,A car,A silver car,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000483,train,the side,on the side,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000484,train,someone,a man,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000485,train,with a motorcycle,with a classic motorcycle,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000486,train,a car,in a classic car,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000488,train,The bird,A red and brown bird,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000489,train,Four children,Children,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000490,train,in a restaurant,in an Italian restaurant,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000491,train,A sheep,Woolly sheep,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000492,train,riding,in riding,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000494,train,the tracks,on the railroad tracks,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000496,train,at a table,at a restaurant table,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000498,train,are,are sitting,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000500,train,Two cats,Two baby kittens,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000501,train,Elegant dining room,An elegant pink dining room,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000503,train,A bicycle,A green bike,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000505,train,a red canoe,in a red canoe,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000506,train,A woman and child,A women and a young girl,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000507,train,on a blanket,on a purple blanket,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000508,train,An office,Small office space,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000509,train,Young woman,Any young girl,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000510,train,The young rider,A young female rider,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000511,train,A bird,A black swan,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000512,train,A bird,A yellow bird,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000513,train,in front of a plane,in front of a small plane,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000515,train,in grassy field,in middle of grassy field,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000517,train,Boy,A small boy,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000519,train,on shelves,on the shelves and on the counter,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000522,train,in front of a train,in front of a silver train,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000525,train,on the water,on the ocean,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000529,train,in a field,in a green field,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000530,train,A woman,Four women and two men,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000531,train,a white horse,on a white horse,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000532,train,the tracks,on train tracks,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000533,train,sheep,next to a sheep,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000534,train,Domestic cat,Tan domestic cat,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000535,train,a bus,Red double decker bus,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000536,train,driving,driving down,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000538,train,Close up,A close up view,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000539,train,The cows,The brown and white cows,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000543,train,A woman,A smiling woman,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000544,train,that has drinks,with beer and food,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000545,train,Two Eagles,Two bald eagles,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000546,train,The black bird,Any blackbird,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000548,train,a white and gray horse,of a gray and white horse,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000550,train,in a field,of grassy green field,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000551,train,on boat,Large green boat,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000553,train,The bald eagle,Two bald eagles,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000554,train,A man,an African man,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000555,train,Two horses,A group of horses,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000557,train,is,is placed,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000558,train,A table,A wooden table,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000564,train,A motorcycle,A BMW motorcycle,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000565,train,Two women,Two smiling women,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000566,train,of an ostrich,of an ostrich face,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000567,train,on the water,on the blue water,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000569,train,Two birds,Two small birds,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000570,train,the tracks,on tracks,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000571,train,Two red buses,Red buses,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000572,train,A dog,A black and white dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000573,train,from a passenger vehicle,from a car,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000574,train,A black and white cow,Two black and white cows,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000575,train,A room,A home office,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000576,train,a bicycle,some dirt bikes,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000577,train,the window,of a window,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000578,train,containing food,with snacks,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000579,train,a white horse,with a white horse,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000581,train,A man and woman,Four women and two men,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000582,train,Three young women,Three dark haired young women,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000583,train,A black and white cow,A black and white horned cow,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000584,train,with a bracelet a bikini top and jeans,"jeans , a dark bikini top , and a bracelet",BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000585,train,a small TV,very close to a small television,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000586,train,Three bicyclists,All bicyclists,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000587,train,a brown horse,on a brown horse,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000588,train,with the stuff animals,with many stuffed animals,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000589,train,Someone,A man,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000591,train,A gray cat,"A gray , black , and white cat",BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000592,train,a stick,a wooden stick,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000593,train,wearing,while wearing,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000594,train,A pug dog,A bulldog,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000595,train,on a leather chair,in a black leather chair,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000596,train,Black and white cow,A black and white horned cow,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000597,train,in a grassy area,in a grassy wooded area,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000598,train,A young man,Young redheaded man,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000600,train,street,on a city street,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000601,train,the back,of the back,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000603,train,in a sink,in bathroom sink,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000605,train,in a station,inside an indoor station,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000606,train,a street,on a city street,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000607,train,"A red , double-decker bus",of a red double decker bus,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000608,train,being petted,being held and petted,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000609,train,A double decker bus,A red double decker bus,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000610,train,drives,driving down,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000611,train,with a hat,with a cap and jacket,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000612,train,A living room,of a living room,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000613,train,Red double decker bus,An old Red London double decker bus,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000615,train,on the floor,on a wooden floor,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000617,train,White cat,Grey and white cat,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000624,train,of a semi truck,of white semi truck,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000625,train,in black,in black and white lira,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000626,train,of a black horse,of a black and white horse,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000628,train,A small plane,A small white plane,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000629,train,while a man,next to a helmeted man,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000630,train,beside a road and a lake,on the edge of a road with a lake and a mountain in the background,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000631,train,of a horse,of a brown horse,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000633,train,Two animals,Two eagles,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000634,train,The cat,Grey and white cat,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000635,train,sitting,while sitting,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000636,train,sitting,while sitting,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000637,train,for the Philippine nation,to Philippines,EQUIVALENCE,SUBSET
+dico_phrasis_0000638,train,revokes,to repeal,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000639,train,Israel 's ex-PM Ariel Sharon,Former Israeli Prime Minister Sharon,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000640,train,Ronaldo 's hat trick,three goals scored by Ronaldo,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0000642,train,Ukrainian protesters,Ukraine protesters,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000643,train,Shehla Raza herself,Shehla Raza,EQUIVALENCE,SUBSET
+dico_phrasis_0000645,train,Eurozone 's unemployment,joblessness across the euro area,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000646,train,South Korean President,S. Korean president,EQUIVALENCE,SUBSET
+dico_phrasis_0000648,train,US top diplomat Kerry,US Secretary of State John Kerry,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000649,train,to hold,holds,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0000650,train,at 116,Aged 116,EQUIVALENCE,SUBSET
+dico_phrasis_0000651,train,Iran nuclear agreement,Iran 's nuclear deal,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000652,train,reacting,is responding,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000655,train,concerning the attack,over attack,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000656,train,from missing plane,originating from the missing aircraft,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000658,train,to help,in order to assist,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000660,train,Former Pakistan President Pervez Musharraf,Former Pakistan military ruler Pervez Musharraf,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000663,train,remember,to recall,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000664,train,off the contested islands,off disputed islands,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000665,train,benefiting,will benefit,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000668,train,during November,in November,EQUIVALENCE,SUBSET
+dico_phrasis_0000670,train,Pro football player Aaron Hernandez,American football player Aaron Hernandez,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000672,train,after lifting,for lifting,EQUIVALENCE,SUBSET
+dico_phrasis_0000673,train,Red Cross workers,Red Cross members,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000674,train,at PNG immigration centre,at Papua New Guinea immigration centre,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000677,train,as Egypt police,as Egyptian forces,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000678,train,a guided missile described as a breakthrough,of ' breakthrough ' guided missile,EQUIVALENCE,SUBSET
+dico_phrasis_0000679,train,to boycott,to refuse participation,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000681,train,on Crimea,concerning the Crimean peninsula,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000682,train,three U.S. diplomats,3 U.S. Diplomats,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0000684,train,to Hitler,to Adolf Hitler,EQUIVALENCE,SUBSET
+dico_phrasis_0000686,train,in Moscow metro fire,after fire breaks out in Moscow Metro,EQUIVALENCE,SUBSET
+dico_phrasis_0000687,train,for mass march,for mass rally,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000688,train,may help,may boost,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000689,train,Fire in Russian psychiatric hospital,in Russian psychiatric hospital fire,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0000690,train,Volcano erupts,Volcanic eruption,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000691,train,Nobel author Doris Lessing,Nobel laureate Doris Lessing,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000692,train,Israel Forces,Israeli army,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000694,train,election for 7 September,Sept. 7 poll,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000695,train,Australian PM Kevin Rudd,"Australia's premier, Kevin Rudd",EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000696,train,Over Al Qaeda Threat,citing Qaeda threats,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000697,train,' Fast &amp ; Furious ' star Paul Walker,Paul Walker Fast and Furious star,EQUIVALENCE,SUBSET
+dico_phrasis_0000699,train,concerning negotiations over nuclear matters,for nuclear talks,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000700,train,the Philippine nation,the Philippines,EQUIVALENCE,SUBSET
+dico_phrasis_0000703,train,returns,hands back,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000704,train,as Indonesia Volcano Erupts,in Indonesian eruption,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000706,train,on grounds of renouncing one's religion,for apostasy,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000709,train,Boston bomb suspect,Boston bombing suspect,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000710,train,unrest in Egypt,Egypt 's turmoil,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000713,train,"Cory Monteith, an actor from Glee",' Glee ' star Cory Monteith,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000717,train,an aircraft operated by Malaysia Airlines,Malaysia Airlines plane,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000719,train,equities from China,China 's stocks,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000720,train,about 6-year-old Indian girl,After Indian Girl 6,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000722,train,moving on foot,is walking,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000723,train,are posing,holding a pose,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000727,train,keeping hold of,is holding,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000730,train,into the water,entering the water,EQUIVALENCE,SUBSET
+dico_phrasis_0000735,train,moving at a run,are running,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000736,train,A pair of dogs,Two dogs,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0000737,train,dressed in,is wearing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000740,train,stand,are standing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000741,train,a group of three children,The three children,EQUIVALENCE,SUBSET
+dico_phrasis_0000742,train,is holding,holds,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000744,train,a person equipped for scuba diving,The scuba diver,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000745,train,sprints,is running quickly,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000746,train,Many cars,A group of cars,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0000747,train,in the water,immersed in the water,EQUIVALENCE,SUBSET
+dico_phrasis_0000748,train,wearing a collar colored blue,with the blue collar,EQUIVALENCE,SUBSET
+dico_phrasis_0000749,train,amid snow,in the snow,EQUIVALENCE,SUBSET
+dico_phrasis_0000750,train,a canine with black fur,Black dog,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000751,train,is running after,chasing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000753,train,blows,is blowing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000755,train,multi-colored blocks,colored boxes,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000756,train,are juggling,stand juggling,EQUIVALENCE,SUBSET
+dico_phrasis_0000758,train,through a snowy forest,through a snowy wooded area,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000759,train,wearing a plaid-patterned shirt,in a plaid shirt,EQUIVALENCE,SUBSET
+dico_phrasis_0000761,train,shivers,is shivering,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000763,train,A brown dog,A tan dog,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000765,train,immersed in water,in the water,EQUIVALENCE,SUBSET
+dico_phrasis_0000767,train,leaping in long bounds,is bounding,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000770,train,is surfung,surfs,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000771,train,inside an automobile,in the car,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000772,train,is riding a kayak,kayaks,EQUIVALENCE,SUBSET
+dico_phrasis_0000775,train,is sniffing,drawing in scents,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000776,train,atop grassy ground,on the grass,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000779,train,The white and brown dog,A brown and white dog,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0000780,train,play,are playing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000783,train,is standing,remain upright,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000785,train,in front of a snowy mountain,in front of a snow covered mountain,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000786,train,performing the act of taking,are taking,EQUIVALENCE,SUBSET
+dico_phrasis_0000789,train,competing in a race,are racing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000790,train,leaps,is leaping,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000791,train,is doing,does,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000792,train,on her trampoline,using her trampoline,EQUIVALENCE,SUBSET
+dico_phrasis_0000793,train,are playing,plays,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000794,train,an adult female accompanied by a dog,Woman and dog,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000795,train,Three individuals,Three people,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000796,train,behind a sign that prohibits skiing,behind a no skiing sign,EQUIVALENCE,NEGATION
+dico_phrasis_0000797,train,the canine with black-and-white fur,A black and white dog,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000798,train,in the white snow,in the snow,EQUIVALENCE,SUBSET
+dico_phrasis_0000799,train,by the seaside,at the beach,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000800,train,a canine with black-and-white fur,A black and white dog,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000804,train,on a field,upon an open field,EQUIVALENCE,SUBSET
+dico_phrasis_0000806,train,is jumping,leaps,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000807,train,climbs,moves up,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000810,train,is running,run,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000812,train,over grass,across the grass,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000813,train,A white and brown dog,A brown and white dog,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0000814,train,in a batman suit,in a batman costume,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000818,train,plays,is playing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000819,train,is eating,eats,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000820,train,engaging in play,are playing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000821,train,is jumping off,leaping away from,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000823,train,on the grass,atop the grassy ground,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000824,train,amid snow,in snow,EQUIVALENCE,SUBSET
+dico_phrasis_0000826,train,is riding,rides,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000827,train,watching,to see,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000828,train,are standing,stand,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000829,train,behind them,in the backgroud,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000832,train,held between its jaws,in mouth,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000834,train,attempting,is trying,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000835,train,in public,in a public place,EQUIVALENCE,SUBSET
+dico_phrasis_0000837,train,conversing,is talking,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000838,train,across water of little depth,through the shallow water,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000839,train,dressed in a red-colored shirt,in the red shirt,EQUIVALENCE,SUBSET
+dico_phrasis_0000840,train,the male child,The boy,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000841,train,to another man,toward a second man,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0000843,train,A crowd,A bunch,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000844,train,runs,is running,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000847,train,the sun set,a sunset,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000848,train,is swinging,moving back and forth,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000849,train,through deep snow pack,through the deep snow,EQUIVALENCE,SUBSET
+dico_phrasis_0000850,train,in the grass,upon the grassy ground,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000851,train,a domestic canine,a dog,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000853,train,with brown spots,with brown markings,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000854,train,of men,of guys,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000856,train,resembling the British national flag,like the Union Jack,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000857,train,a canine with white fur,The white dog,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000858,train,above a barrier,over the hurdle,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000860,train,Former Nazi death camp guard Demjanjuk,John Demjanjuk convicted Nazi death camp guard,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000861,train,at the Olympic Games,At Olympics,EQUIVALENCE,SUBSET
+dico_phrasis_0000862,train,to permit,Allowed,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000864,train,for the controversy dubbed house sister,for `` house sister '' scandal,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000865,train,takes a beating,tumbles,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000868,train,Announces Retirement,retires,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000871,train,a biographical film about Lance Armstrong,Lance Armstrong in biopic,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000873,train,inside a hospital facility,in hospital,EQUIVALENCE,SUBSET
+dico_phrasis_0000877,train,ablaze,left burning,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000878,train,fiscal cliff deal,Deal on `` fiscal cliff '',EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0000879,train,Mexican singer Jenni Rivera,Jenni Rivera Mexican music star,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000880,train,the collapse of a building in Bangladesh,Bangladesh building-collapse,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0000883,train,initial OK,initial approval,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000884,train,After Florida Apartment Shooting,after Fla. apartment shootout,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000885,train,carried out by law-enforcement officers,by police,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000886,train,of Princess Diana and Dodi Fayed,"relating to Diana, Princess of Wales, and Dodi Al-Fayed",EQUIVALENCE,SUBSET
+dico_phrasis_0000888,train,Narendra Modi,India 's Modi,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000889,train,on admitting,on lifting ban,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000891,train,to vote,Votes,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0000892,train,in Russian coal mine blast,in Russia coal mine blast,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000894,train,Blizzard hammers,Blizzard wallops,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000898,train,in Kosovo organ trafficking case,during Kosovo's organ-trafficking case,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000899,train,of JFK 's death,concerning the death of JFK,EQUIVALENCE,SUBSET
+dico_phrasis_0000900,train,frees,approves release,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000901,train,in 3 cities,in three cities,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0000902,train,Egypt 's leader,Egypt president,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000903,train,Record $ 38 bn,record US$ 38b,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0000909,train,in Canada train disaster,in Canadian train wreck,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000910,train,may delay,to delay,EQUIVALENCE,SUBSET
+dico_phrasis_0000912,train,is working,work,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000913,train,Egypt's pro-Mursi alliance indicates a readiness to compromise,1-Egypt pro-Mursi alliance signals flexibility,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0000914,train,Egypt's minister responsible for internal affairs,Egypt 's interior minister,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000916,train,linking the Raffles Place district to the Marina Bay area,between Raffles Place and Marina Bay,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000919,train,Asian markets,Asian stocks,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000920,train,3-wk high,three-week highs,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0000922,train,the Philippine nation,Philippines,EQUIVALENCE,SUBSET
+dico_phrasis_0000924,train,the Chinese renminbi,China yuan,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000925,train,to be sentenced,due to receive a sentence,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000926,train,signs up,to sign up,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0000927,train,killed,'s killing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000930,train,to cast a ballot,vote,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000934,train,captures,has seized,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000935,train,Iran leader Rouhani,Iran President Hassan Rouhani,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000937,train,five accused,All five accused,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0000938,train,faces questions,questioned,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000940,train,for marriage,to get married,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000941,train,after helicopter crashes into pub,after helicopter pub crash,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000945,train,5 Palestinians,Five Palestinians,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0000949,train,South African icon Nelson Mandela,South Africa 's Nelson Mandela,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000951,train,Cannes thief,Robber in Cannes,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000955,train,at Boston Marathon,at the Boston Marathon event,EQUIVALENCE,SUBSET
+dico_phrasis_0000956,train,Kenya Supreme Court,Kenya SC,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000957,train,Venezuela 's Hugo Chavez,Venezuelan President Hugo Chavez,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000959,train,in Syria,inside Syria's borders,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000960,train,Can not ` Conclusively Determine ',Sees No Conclusive Evidence,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000961,train,Nobel Prize winning author Doris Lessing,Nobel laureate Doris Lessing,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000962,train,Boston bombing suspect,Boston bomb suspect,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000964,train,receives the crown,is crowned,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000967,train,Syrian troops,Syrian army,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000969,train,pays tribute,pay tribute,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0000970,train,to Nelson Mandela,to Mandela,EQUIVALENCE,SUBSET
+dico_phrasis_0000971,train,at reporters ' dinner,during press dinner,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000973,train,by Indonesia volcano eruption,in Indonesian volcanic eruption,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000974,train,end up,close,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000976,train,Brazilian leader,Brazil leader,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000978,train,Suspected U.S. drone strike,US drone strike,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000981,train,Nelson Mandela himself,Mandela,EQUIVALENCE,SUBSET
+dico_phrasis_0000984,train,inside Syria,into Syria,EQUIVALENCE,SUBSET
+dico_phrasis_0000987,train,Doctor Who,the television series Doctor Who,EQUIVALENCE,SUBSET
+dico_phrasis_0000989,train,Ex-first lady Barbara Bush,Former first lady Barbara Bush,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000990,train,in Chinese police station attack,in China police station attack,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000993,train,Pussy Riot member Alyokhina,Pussy Riot participant Maria Alyokhina,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000995,train,assumes,to Take Over,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000997,train,with warning,given warning,EQUIVALENCE,SUBSET
+dico_phrasis_0000998,train,on Morsi Supporters,on Mohamed Morsi supporters,EQUIVALENCE,SUBSET
+dico_phrasis_0000999,train,"Hrithik Roshan , wife Sussanne",the married pair comprising Hrithik Roshan and Sussanne,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0001001,train,"Shots , Explosions","Gunshots , explosions",EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001002,train,engage in combat,to fight,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001003,train,for war crimes,for violations of the laws of war,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001004,train,amid protests,on protesters,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001006,train,in Gaza,within the Gaza Strip,EQUIVALENCE,SUBSET
+dico_phrasis_0001008,train,killed,among dead,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001010,train,has been captured,captures,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001011,train,found not guilty,acquitted,EQUIVALENCE,NEGATION
+dico_phrasis_0001012,train,US-Russia Deal,US-Russian deal,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001014,train,the act of freeing,release,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001015,train,to Marry,Plans To Get Married,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001017,train,Jesse Jackson Jr. and wife,Jesse Jackson Jr. together with his spouse,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001018,train,child sex abuse,Sex Assaults On Children,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001019,train,to abdicate,abdicates,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0001020,train,sets off,set,EQUIVALENCE,SUBSET
+dico_phrasis_0001021,train,a combination of blueberries and crimson grapes,"Red grapes , blueberries",EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001022,train,Buys,to acquire,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001024,train,from shot,from gunshot,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001027,train,begins,to begin,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0001034,train,to retire,Retires,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0001035,train,Morsi supporters,Morsi backers,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001039,train,in Singapore hospital,inside a medical facility in Singapore,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001041,train,to negotiations,to talks,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001042,train,Bangladesh building collapse death toll,fatality count from the collapse of a building in Bangladesh,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001044,train,with prayer,for Prayers,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0001045,train,Francis,Pope Francis,EQUIVALENCE,SUBSET
+dico_phrasis_0001049,train,the Philippines together with rebel groups,Philippines and rebels,EQUIVALENCE,SUBSET
+dico_phrasis_0001052,train,Strong new quake,Powerful new earthquake,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001053,train,shattered Pak region,shattered Pakistan region,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001054,train,Fashion designer Lilly Pulitzer,"Designer , Socialite Lilly Pulitzer",EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001056,train,software guru John McAfee,"John McAfee, an expert in software",EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001057,train,to tornado-ravaged Oklahoma,tornado hit Oklahoma,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001059,train,Top judge Mansour,Justice Adly Mansour,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001060,train,Three dead,3 dead,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0001061,train,"Iran , atomic agency","IAEA , Iran",EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001064,train,10 years jail,a decade of imprisonment,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0001065,train,the male child of that person,Son,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001066,train,the other Taliban,the other Taleban,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001072,train,puts on notice,warned,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001073,train,Indonesian capital,Jakarta,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001074,train,in Bethlehem,within the city of Bethlehem,EQUIVALENCE,SUBSET
+dico_phrasis_0001075,train,Building collapses in India,India building collapse,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0001076,train,to go and see,visit,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001078,train,to annual 1.1 pct,to annual 1.1 %,EQUIVALENCE,SUBSET
+dico_phrasis_0001081,train,after collapsing,after collapse,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001082,train,into Lebanon,entering Lebanese territory,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001088,train,An Apple computer,A Macintosh computer,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001089,train,within an open field,in a field,EQUIVALENCE,SUBSET
+dico_phrasis_0001090,train,an ovine animal,A sheep,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001091,train,in a kitchen,within a kitchen,EQUIVALENCE,SUBSET
+dico_phrasis_0001092,train,An elderly woman,The old lady,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001093,train,within grazing land,in a pasture,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001094,train,in grass,in a grassy area,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001096,train,a collection,A group,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001098,train,on the snow,upon the snowy surface,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001099,train,with a U2 sign,where `` u2 '' is written,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001101,train,two dogs accompanied by a single cat,Two dogs and a cat,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0001106,train,is sailing,traveling under sail,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001107,train,with a baby,with infant,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001108,train,seated on a chair,on chair,EQUIVALENCE,SUBSET
+dico_phrasis_0001110,train,an aircraft painted red and white,Red and white plane,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001111,train,is driving,operating the vehicle,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001113,train,assuming a pose,are posing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001114,train,is looking,directing its gaze,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001119,train,of its cage,of the animal's enclosure,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001120,train,a two-level bus painted red,"A red , double-decker bus",EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0001124,train,a television with a flat display,A flat-screen TV,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001125,train,an indoor space,A room,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001127,train,for camera,for the photographic device,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001130,train,a truck painted red,Red truck,EQUIVALENCE,SUBSET
+dico_phrasis_0001132,train,flying,in flight,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001134,train,drinking,are drinking,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0001135,train,is eating,consuming food,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001138,train,the avian animals,Birds,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001140,train,in the kitchen,inside a cooking area,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001145,train,across the water's surface,on the water,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001146,train,perches,is perched,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001148,train,is sitting,is perched,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001151,train,with a blue halter,wearing a blue halter,EQUIVALENCE,SUBSET
+dico_phrasis_0001152,train,a tightly cropped image,A close up,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001154,train,a light-brown young dog,Tan puppy,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001157,train,a bird with blue plumage,Blue bird,EQUIVALENCE,SUBSET
+dico_phrasis_0001158,train,in a plain,in a field,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001161,train,on the window ledge,on the window sill,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001162,train,departing,taking off,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001165,train,upon a runway path,on a runway,EQUIVALENCE,SUBSET
+dico_phrasis_0001170,train,of a dilapidated wooden fence,of an old wooden fence,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001172,train,is going,travels,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001173,train,A black and white image,Black and white picture,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001177,train,an avian animal,Bird,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001178,train,on the brown horse,mounted upon the brown-colored horse,EQUIVALENCE,SUBSET
+dico_phrasis_0001180,train,traveling while mounted,is riding,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001181,train,is flapping,moving its wings up and down,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001182,train,a cooking area,Kitchen,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001183,train,The train,the rail passenger vehicle,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001184,train,at the train station,at the railway terminal,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001185,train,on couch,on a sofa,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001186,train,The man,the adult male,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001187,train,A woman,A women,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001189,train,on the water,afloat on the water,EQUIVALENCE,SUBSET
+dico_phrasis_0001190,train,the bovines with brown-and-white coloring,Brown and white cows,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001192,train,on a sidewalk,upon the pedestrian pavement,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001195,train,on a grassy field,upon a grass-covered field,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001196,train,moving on foot,walking,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001197,train,on table,upon the table,EQUIVALENCE,SUBSET
+dico_phrasis_0001198,train,directed at the camera,at the camera,EQUIVALENCE,SUBSET
+dico_phrasis_0001199,train,in the snow,within the snow,EQUIVALENCE,SUBSET
+dico_phrasis_0001200,train,a feline,The cat,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001201,train,a brown-colored equine,brown horse,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001202,train,is laying down,reclining,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001205,train,an adult female,Woman,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001206,train,The man,the male adult,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001207,train,A group of four people,Four people,EQUIVALENCE,SUBSET
+dico_phrasis_0001209,train,feed,are eating,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001211,train,on grassy field,on the green grass,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001212,train,Very crowded office desk,Messy computer desk,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001213,train,Red double decker bus,A red two story bus,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0001219,train,in the shed,inside a storage shed,EQUIVALENCE,SUBSET
+dico_phrasis_0001220,train,within the scene's background,in the background,EQUIVALENCE,SUBSET
+dico_phrasis_0001222,train,resting asleep,sleeping,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001223,train,resting on an elevated spot,perched,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001225,train,remaining afloat,floating,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001226,train,within the middle,in the center,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001227,train,a train painted black,Black train,EQUIVALENCE,SUBSET
+dico_phrasis_0001228,train,down the tracks,along the railway tracks,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001230,train,The brown dog,A tan dog,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001232,train,upon railway lines,on the train tracks,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001233,train,driving down,drives down,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001234,train,racing,driving quickly,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001235,train,All red-painted sports automobile,Every red sports car,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0001238,train,on a metal band,on a metal bar,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001240,train,beside the dining table,at the dinner table,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001241,train,An elderly Asian couple,An older Asian couple,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001242,train,an equine whose coat is brown,Brown horse,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001244,train,beside a table,at a table,EQUIVALENCE,SUBSET
+dico_phrasis_0001245,train,stationary after parking,are parked,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001246,train,from a tree,originating from a tree,EQUIVALENCE,SUBSET
+dico_phrasis_0001247,train,a photograph rendered in monochrome,A black and white photo,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001249,train,into a station,entering a transport terminal,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001250,train,casting its gaze,is looking,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001251,train,is flying,moving through the air,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001253,train,in a pen,in an enclosure,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001254,train,within the open field,in the field,EQUIVALENCE,SUBSET
+dico_phrasis_0001257,train,seated,are sitting,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001259,train,maintaining an upright stance,is standing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001260,train,an adult male,An adult man,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001261,train,at the rail-transport terminal,at the train station,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001262,train,the rail conveyance,The train,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001266,train,the pair of canines,Two dogs,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0001268,train,A black and white photo,This is a black and white picture,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001269,train,on motorcycles,on motorbikes,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001272,train,A guy,A man,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001273,train,a bovine with black-and-white coloring,a black and white cow,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001274,train,are sitting,sit,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001276,train,resting on elevated spots,are perched,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001278,train,A silver AreoMexico Jet Liner,An aeromexico silver plane,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001280,train,the adult male,Man,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001283,train,keeping hold of,holding,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001284,train,inside an apparel shop,in a clothing store,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001285,train,peaks out,is peeking out,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001287,train,An elderly man,Older gentleman,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001288,train,located within the water,in the water,EQUIVALENCE,SUBSET
+dico_phrasis_0001289,train,at a construction site,at a building site,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001292,train,with a ferris wheel behind it,in front of a ferris wheel,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001293,train,on a dirt course,on a dirt track,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001294,train,using its hood,with its hood,EQUIVALENCE,SUBSET
+dico_phrasis_0001295,train,are sheering,shearing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001296,train,moving into a transport terminal,into a station,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001297,train,in a body of water,on the water,EQUIVALENCE,SUBSET
+dico_phrasis_0001298,train,a motorbike,A motorcycle,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001299,train,the young male child,The boy,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001301,train,A large jet,A large airplane,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001303,train,displaying,is showing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001304,train,sit,are sitting,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001305,train,are seated,sitting,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001307,train,A Philips flat-screen TV,A Phillips flat screen TV,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001308,train,upon a floor,on floor,EQUIVALENCE,SUBSET
+dico_phrasis_0001310,train,an enlarged detail view,A close-up,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001311,train,on the railroad tracks,on the train tracks,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001313,train,in background,behind it,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001314,train,with a cloudy sky overhead,on a cloudy day,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001316,train,Crowd,A group,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001317,train,A close-up view,A close-up,EQUIVALENCE,SUBSET
+dico_phrasis_0001318,train,at a train station,in a station,EQUIVALENCE,SUBSET
+dico_phrasis_0001319,train,within a grass-covered field,in a grassy field,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001322,train,upon grassy ground,on grass,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001326,train,in east Ukraine,in Ukraine,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001327,train,with S.Korea,South Korea,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001328,train,"'s oldest person , and oldest man",'s Oldest Man,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001329,train,expert nuclear talks,talks,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001330,train,Canadian freight train blast death toll,train blast situation,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001331,train,heavy rain,rain,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001332,train,In surprise visit,Surprise Visit,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001333,train,on gay marriage,gay marriage,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001334,train,as Egypt,Egypt,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001335,train,a fresh record high,record,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001336,train,Ukrainian plane,plane,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001337,train,in deadly Spain train crash,in Spanish train disaster,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001338,train,19 hurt,17 Hurt,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001339,train,by heavy mortar fire,by mortar,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001340,train,in mall,mall,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001341,train,over Syria chemical weapons,Syria chemical weapons,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001343,train,Much more Deaths,Five dead,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001344,train,San Diego Mayor Bob Filner,San Diego Mayor,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001345,train,northeastern Japan,Japan,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001347,train,Nigerian gunmen,Gunmen,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001348,train,"groom , 30 others at least",30,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001349,train,in Israeli air strikes,in air strikes,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001353,train,emergency relief,relief,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001354,train,over Juncker appointment,to Juncker,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001355,train,petrol pumps,petrol station,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001356,train,Israeli war jet strikes,Israeli air strike,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001357,train,after airbag fault,over airbag,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001358,train,"Toyota , Honda , Nissan and Mazda","Toyota , 3 other Japan carmakers",FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001359,train,China largest fleet,China ship,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001360,train,of extremists,extremists,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001363,train,"Telugu actors Mohan Babu , Brahmanandam","actors Mohan Babu , Brahmanandam",FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001364,train,Andhra Pradesh high court,HC,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001365,train,Palestinian prisoners,26 Palestinian Prisoners,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001366,train,British Nobel-Winning Author Doris Lessing,Nobel Prize winning author Doris Lessing,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001367,train,' Fast &amp ; Furious ' star Paul Walker,Hollywood star Paul Walker,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001368,train,at pro-Morsy protesters,at protesters,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001369,train,"nine foreign tourists , guide",nine tourists,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001370,train,US consumers,Consumer,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001371,train,after oil trains,as freight train,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001372,train,over sectarian violence,Sectarian Violence,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001373,train,Palestinian prisoners,104 Palestinian Prisoners,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001375,train,Vodafone UK chief Guy Laurence,Vodafone UK chief,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001376,train,into political crisis,in crisis,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001377,train,of resignation,resign,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001380,train,Israel colonel,Israeli military,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001381,train,€40 million gems,Jewels worth €40m,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001382,train,Syria envoy,Syria,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001383,train,Driver of crashed Spanish train,Spanish train driver,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001384,train,in South Korea ferry trial,in ferry trial,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001385,train,Respected British interviewer David Frost,Broadcaster David Frost,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001387,train,US drone strikes,U.S. drone,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001388,train,into Russia,Russia,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001389,train,Egypt 's bruised Islamists,Egypt Islamists,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001390,train,in Egypt clashes,in Egypt,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001393,train,Fromer Pakistani army chief Musharraf,Former Pakistan army chief,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001394,train,from Jan 20,Jan 20,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001396,train,after teen shot,after shooting,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001397,train,Pit Bull Dog,Dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001399,train,Ukraine talks,Ukraine,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001401,train,"6,000 Cuban doctors","4,000 Cuban doctors",FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001402,train,in multiple bus crash in Germany,in Germany bus crash,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001403,train,in Cairo,Egypt,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001405,train,in N.C. fair accident,after accident,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001406,train,Early vote count in Iran,Iran vote count,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001407,train,6 Killed,Five dead,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001409,train,US $300 mil. appeal,to aid,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001411,train,Boeing 777 plane,Plane,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001412,train,abducted schoolgirls,kidnapped girls,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001415,train,Malaysian jet,jet,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001416,train,Pakistani Taliban chief Hakimullah Mehsud,Pakistani Taliban ' elect new chief ',FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001417,train,to the Pacific Coast,to Pacific,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001418,train,"Margaret Thatcher , former U.K. PM",Margaret Thatcher,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001419,train,after double mastectomy,double mastectomy,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001421,train,in north Iraq,in Iraq,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001422,train,against Greenpeace activists,against Greenpeace,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001424,train,about North Korea,North Korea,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001425,train,suburban Atlanta firefighters hostage,Firefighters Hostage in Georgia,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001426,train,Explosions,2 explosions,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001427,train,a soccer ball,a ball,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001428,train,in a blue and white team uniform,in a blue soccer uniform,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001429,train,is looking up with detail,watch,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001430,train,in fast running,run,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001431,train,are running,are,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001432,train,in an outdoor glass structure,in a glass structure,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001434,train,above a truck ramp,along a track element,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001435,train,with a ball,with a toy,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001436,train,into two boys,two boys,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001438,train,Light brown dog,A brown dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001439,train,playing ball,playing,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001440,train,climbs up,climbs,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001442,train,A young boy,The boy,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001443,train,across an open field,in a field,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001445,train,Two constructions workers,The man,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001448,train,with it's tongue,tongue,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001449,train,an ice sculpture,a block of ice,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001450,train,at a brown dog,at the dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001452,train,on a breaking wave,a wave,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001453,train,through a green grassy field,across the grass,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001454,train,on a park bench,on a bench,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001455,train,Two young men,Two men,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001459,train,with an Axe,a tool,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001460,train,A smiling man and a baby girl,A smiling man a small child,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001462,train,A shirtless man,A man,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001463,train,An adult male,A man,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001464,train,to the left,to the side,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001466,train,under a wet towel,in a towel,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001467,train,A white and brown dog,A dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001469,train,along side a river,near a river,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001470,train,for a yellow toy,a yellow toy,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001471,train,three little boys,Three children,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001473,train,through a large puddle,through a puddle,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001474,train,in front of a red fire truck,around a red fire truck,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001476,train,Two dogs,A dog,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001477,train,play rugby,are playing ball,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001478,train,is jumping up,jumps,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001480,train,A black and grey dog,A black dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001481,train,a light colored rugby ball,a ball,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001482,train,in a baby swing,on a swing,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001483,train,a young baby girl,a young girl,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001485,train,Two people and a dog,Two people,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001489,train,are playing fetch,play,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001490,train,A little brown dog,The brown dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001492,train,on the sandy beach,beside the beach,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001494,train,holds up,holding,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001495,train,A female DJ,a girl,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001496,train,Two teenagers,Two people,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001497,train,Two older men,Two men,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001498,train,in front of a bus,the bus,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001499,train,A dalmation,A white dog,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001500,train,in the water,the water,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001502,train,playing around,play,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001504,train,in black massage chairs,in massage chairs,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001507,train,A black and white dog,A black dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001508,train,A brown dog,A dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001509,train,on an orange ball,an orange ball,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001510,train,All these children,four children,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001512,train,A young girl,A girl,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001513,train,Four hooded children,Four children,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001514,train,All people laugh,Four happy people,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001515,train,A young boy,A boy,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001516,train,a red winter coat,a red coat,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001517,train,of flag football,flag football,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001518,train,of a wicker chair,in a chair,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001519,train,Two black dogs,Two dogs,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001520,train,with a purple and white helmet,wearing a helmet,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001522,train,on the grassy field,in the grass,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001524,train,"a black , brown and white dog",A black and white dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001526,train,A bulldog,A dog,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001528,train,with blonde pigtails,in pigtails,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001529,train,are playing fetch,are playing,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001531,train,on a city street,in a city,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001532,train,toward a policeman,A policeman,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001533,train,is running,is,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001534,train,A little boy,A boy,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001535,train,in front of a long blue wall,next to a blue wall,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001536,train,beside a tall concrete wall,beside a concrete wall,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001537,train,in a red coat and hat,wearing a red coat,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001539,train,snowboarding and jumping,jumping,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001541,train,Three dogs,Two dogs,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001542,train,next to a mossy tree,around a tree,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001543,train,with some wooden blocks,wooden blocks,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001544,train,of a huge field,in a field,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001545,train,a green Frisbee,the Frisbee,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001546,train,A little girl and a little boy,A little girl,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001548,train,A black dog,A dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001549,train,A man and woman,The man,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001552,train,US drone strike,Drone strike,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001553,train,5 militants,four suspected militants,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001554,train,Mall attackers,attackers,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001556,train,in bus accident,in road accident,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001557,train,as Japan,Japan,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001558,train,Bradley Cooper and JJ Abrams,Bradley Cooper,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001559,train,Thai opposition party,Thai opposition,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001560,train,to boycott general election,election boycott,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001561,train,bitter immigration debate,immigration debate,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001563,train,to American adoption ban,to adoption ban,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001565,train,100 killed,9 Dead,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001566,train,in new Darfur tribal clashes,in New Darfur Tribal Clash,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001568,train,Texas residents,Residents,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001569,train,India gang-rape victim,Indian rape victim,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001570,train,Palestinian prisoners,104 Palestinian prisoners,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001572,train,over settlement plans,over settlements,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001574,train,2 car bombs,Car bombing,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001575,train,Google and IBM Post Strong Earnings,on strong earnings,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001578,train,in Libya 's Benghazi,in Benghazi,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001579,train,at Swedish consulate,Swedish Consulate,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001581,train,all five suspects,fifth suspect,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001582,train,in Mumbai rape gang case,in gang-rape case,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001585,train,Thai political protests,Thai protesters,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001587,train,into Scottish pub,into pub,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001588,train,Militants,250 militants,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001589,train,Defiant Mugabe,Mugabe,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001596,train,in bomb attacks,in clashes,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001597,train,to helicopter crash,over crash,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001598,train,in Egypt clashes,clash,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001601,train,Seven peacekeepers,Peacekeeper,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001602,train,US Senators,White House,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001603,train,With Higher Glaucoma Risk,glaucoma risk,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001604,train,Explosions,Two blasts,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001607,train,from Libya 's al-Kweifiya prison,from Libyan jail,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001608,train,"More than 1,000 inmates",1000 prisoners,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001609,train,Thirty-Seven Dead,Thirty Dead,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001610,train,In Italy Tour Bus Plunge,In Italian Bus Plunge,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001611,train,within three months,in months,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001613,train,in Spanish train crash,in Spain crash,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001614,train,conditional bail,bail,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001615,train,US stocks,stocks,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001617,train,US Capitol Hill,US Capitol,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001619,train,in suicide bombings,Suicide bomber,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001620,train,Cambodian opposition leader Sam Rainsy,Cambodia opposition head,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001621,train,in India anti-rape protests,in gang-rape protest,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001622,train,"Internet , phone service",Internet service,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001624,train,to lure Gulf investors,to lure investors,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001625,train,Miss America 2013,Miss America,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001627,train,US Senate,Senate,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001631,train,after U.S.-Russia Deal,US-Russia Deal,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001632,train,on Syria Weapons,on Syria,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001633,train,Crushed to Death,dead,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001634,train,against student gunman,against student,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001635,train,'s custom-made wheelchair,'s wheelchair,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001636,train,English Channel swimmer,Channel swimmer,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001637,train,US and UK chemical arms claims,US,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001639,train,among 14 killed,Six dead,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001640,train,0.4 % higher,higher,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001641,train,Pakistani girls,Pakistani girl,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001643,train,of Oscar Pistorius,Oscar Pistorius,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001646,train,in bomb blast,in blast,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001647,train,Syria opposition votes,Syrian opposition,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001648,train,Every P.G. police,Some Police,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001649,train,26 Palestinian prisoners,Palestinian prisoner,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001650,train,` Blade Runner ' Pistorius,Pistorius,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001651,train,Afghan police 5 Taliban fighters,5 Taliban and 5 Afghan police,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001652,train,of Its Chemical Weapons Stockpile,Chemical Weapons,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001653,train,to NZ same-sex marriage,New Zealand same-sex marriage,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001655,train,in northern Pakistan,in Pakistan,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001657,train,Asiana jet,Plane,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001660,train,at US base,US base,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001661,train,in Iraq car bombings,in Iraq bomb attack,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001664,train,on gay rights,gay marriage,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001668,train,with terrorism offences,with terrorism,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001670,train,at political impasse,political crisis,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001671,train,38 Taliban militants,Taliban,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001672,train,Ukrainian Prime Minister Azarov and entire government,Ukrainian officials,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001673,train,of shutdown,shutdown,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001674,train,Obama economic tour,Obama,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001677,train,"Cloud-Based , Networked Firewall Specialist Stonesoft",firewall Stonesoft,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001678,train,Intel 's McAfee,McAfee,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001679,train,as horse meat scandal,horsemeat scandal,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001680,train,at Great Barrier Reef,near Australia 's Great Barrier Reef,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001681,train,Preston and England legend Tom Finney,Former England great Tom Finney,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001683,train,on Don Valley Stadium,at stadium,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001684,train,Two NATO soldiers,NATO soldier,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001686,train,its borders,borders,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001687,train,as new Australian PM,As Australia PM,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001688,train,Venezuela assembly,Assembly,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001689,train,amid Chavez health crisis,amid Chavez crisis,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001692,train,in Pakistan,Pakistan,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001694,train,May 5 as date,date,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001695,train,from Calgary homes,From Canada Homes,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001697,train,Britons,two Britons,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001699,train,Pro-Pak Taliban warlord,Taliban commander,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001700,train,in Egypt,Egypt,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001701,train,on Pakistan school bus,Pakistan School Bus,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001704,train,of Mubarak,Mubarak,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001705,train,higher car insurance premiums,insurance premium rise,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001707,train,Myanmar 's Suu Kyi,Suu Kyi,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001708,train,harm of automatic spending cuts,automatic spending cuts,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001709,train,key Mali town,key town,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001711,train,in Shawal Area,in Miranshah,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001712,train,Iran 's Ahmadinejad,Ahmadinejad,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001713,train,US stock futures,Stock futures,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001715,train,in Hezbollah Stronghold,Hezbollah stronghold,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001716,train,French forces,Hundreds of French troops,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001717,train,At least 45,At least 13,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001718,train,TV weatherman Fred Talbot,Weatherman Fred Talbot,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001719,train,feared trapped,trapped,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001720,train,in Cairo,in Egypt,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001721,train,in Afghan ` insider attack ',in Afghan,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001722,train,Karzai,Afghan president,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001723,train,for Taliban peace talks,for Taliban talks,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001724,train,after car crash,In Crash,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001725,train,of icon Nelson Mandela,Mandela,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001728,train,North Korean cargo,N Korean ship,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001729,train,on fiscal cliff,fiscal cliff,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001730,train,Bombs,Only two bombs,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001732,train,in northern Iraq,in Iraq,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001733,train,towards Oklahoma City,Oklahoma City area,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001734,train,in Bangladesh factory fire,in Bangladesh factory,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001735,train,in southwest Pakistan,in Pakistan,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001736,train,40 missing,11 missing,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001737,train,At Least 66,At Least 47,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001738,train,Palestinian prisoners,26 more Palestinian prisoners,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001740,train,in a lush green field,in a green field,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001741,train,Black cow,Cow,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001745,train,A young blonde girl,A young girl,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001746,train,on a pedestrian sidewalk,on the street,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001747,train,One Asian and one occasion woman,Two women,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001753,train,under a small table,under a table,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001754,train,A boat with four sails,Sail boat,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001758,train,A father,Man,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001759,train,with a viking hat,a viking hat,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001760,train,underneath a chair,on the floor,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001761,train,A small white cat,A white cat,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001762,train,amongst the bare branches of a tree,on branches,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001763,train,in a green pasture,in the pasture,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001765,train,are rowing,are,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001766,train,Two airplanes,A plane,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001767,train,of black faced sheep,A black faced sheep,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001770,train,in mid-flight,flying,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001771,train,Cows,Five cows,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001774,train,with several computer monitors,with four computer monitors,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001775,train,with many stickers,with stickers,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001776,train,of a stop sign,of a sign,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001777,train,Living room or den,Living room,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001779,train,an England street,the street,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001780,train,with wood cabinets and dining table,with wooden cabinets and furniture,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001782,train,on an icy branch,on a branch,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001783,train,in yellow canoe,a yellow canoe,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001784,train,A double decker red United bus,A doubly decker red bus,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001785,train,Group of people,Two people,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001786,train,Two dairy cows,Two cows,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001787,train,Large silver locomotive engine,The silver train,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001788,train,in front of an apartment building,in front of building,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001789,train,Large white cruise ship,Large cruise ship,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001790,train,A blue bird,A bird,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001791,train,on the gloved hand,'s gloved hand,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001792,train,a brown and white horse,a brown horse,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001793,train,A black and tan dog,A black dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001795,train,at a long table,at a table,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001796,train,of a brown horse,of a horse,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001797,train,on his tracks,the track,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001798,train,A double decker red United bus,A double decker bus,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001799,train,A young girl,A woman,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001803,train,in blue shift dress,in a blue dress,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001804,train,Two brunette girls,A couple,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001805,train,of a red tandem bicycle,of a tandem bicycle,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001806,train,on the back seat,on the back,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001807,train,with bright green walls and artwork,with bright green walls,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001808,train,on the blue clothed dining table,with a blue table cloth,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001809,train,A gray cat,The cat,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001810,train,The white sheep,A sheep,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001811,train,of a living room,A living room,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001812,train,a bike helmet,a helmet,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001813,train,on top of horse,on a horse,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001814,train,A man on a motorcycle,Motorcyclist,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001815,train,Little white lamb,A white lamb,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001816,train,Young woman,The woman,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001819,train,A young blonde girl,A young girl,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001820,train,A small bird,Bird,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001821,train,Two brown horses,Brown horse,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001823,train,with bowls,with items,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001824,train,with a white horse,a white horse,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001825,train,Older gentleman,A man,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001826,train,near a small plane,a small airplane,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001827,train,on a gloved hand,'s gloved hand,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001829,train,A blue scooter,A blue moped,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001831,train,A woman,A person,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001832,train,Two women,A woman,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001833,train,Two trains,The train,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001835,train,at a restaurant table,around a table,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001837,train,Two brown horses,A brown horse,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001838,train,A red bird and four other birds,Five birds,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001839,train,sleeping,is laying,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001840,train,A woman,Person,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001842,train,on motorcycles,mopeds,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001843,train,in a street,street,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001844,train,at a dinner table,at table,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001845,train,on her notebook,with something,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001849,train,A red double decker bus,A double decker bus,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001850,train,are sitting down,sitting,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001851,train,A home office,Room,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001852,train,The seagull,A little bird,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001853,train,in front of an apartment building,in front of a building,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001854,train,The black and white cows,A black cow and a brown cow,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001855,train,"A close-up , distorted photo",A close-up picture,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001859,train,in a living room,in room,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001860,train,of black people,of people,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001861,train,A small white dog,The white dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001863,train,in front of a large fountain,in front of a fountain,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001864,train,of a gray cat,of a cat,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001865,train,Black and white cows,Two black and white cows,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001866,train,through snow covered woods,through a snow covered wood,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001867,train,"A black , flat screen television",A flat screen TV,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001869,train,Elderly woman around younger woman,Two women,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001873,train,Red and white bus,A bus,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001874,train,An Amtrak passenger train,A passenger train,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001876,train,The red train and the yellow train,Two trains,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001877,train,Group of people,four people,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001878,train,on blue sofa,on the sofa,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001879,train,A silver and blue motorcycle,A motorcycle,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001881,train,a white show horse,a white horse,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001885,train,in a grassy field,in the field,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001888,train,Two cats,A cat,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001890,train,in front of yellow corvette,next to a yellow sports car,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001893,train,a black and white photo,A black and white image,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001894,train,A young woman,A woman,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001895,train,on a snowy mountain,on a mountain,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001896,train,at a port,at a coast,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001897,train,on a mountain bike,a mountain bike,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001898,train,A smiling woman,a woman,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001899,train,Two boys,Two people,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001901,train,while sitting,sitting,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001902,train,on a white horse,a white horse,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001903,train,Home office space,An office,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001907,train,going down,moving,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001909,train,in grassy field,in a field,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001910,train,A black train,A train,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001911,train,A blue motorcycle,A blue moped,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001912,train,on a city street,a street,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001913,train,on the runway,the runway,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001914,train,Several cows,Five cows,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001915,train,next to a brown cow,next to a cow,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001916,train,around a restaurant dining table,at a restaurant table,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001917,train,Red double decker bus,A double decker bus,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001918,train,on his laptop,with laptop,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001919,train,Old blue and white train,A blue train,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001920,train,on the railroad tracks,on the tracks,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001921,train,across two men,Two men,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001922,train,A young girl,A women,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001923,train,on a city street,a street,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001924,train,A long-haired man,A man,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001925,train,"between two large , half-empty Coke bottles",between two large bottles,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001927,train,a brown double decker tour bus,A double-decker bus,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001928,train,of a blue old-fashioned car,on a blue car,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001929,train,A man and women,a woman,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001931,train,Two young women,Two women,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001932,train,A dark brown horse,A brown horse,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001933,train,on a concrete slab,on concrete,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001934,train,of a white sheep,of a sheep,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001935,train,in a messy room,A room,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001936,train,A gray house,House,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001939,train,of people,of four people,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001941,train,of people,of six people,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001942,train,Older woman,a woman,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001943,train,newborn baby,a baby,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001946,train,The black bird,The bird,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001947,train,off Mexico,on Mexico,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0001950,train,abortion bill,against abortion bill,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0001951,train,Crimea annexation,Crimea 's independence,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0001956,train,in southern Iraq,in northern Iraq,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0001958,train,against US drone strikes,in U.S. drone strike,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0001959,train,to hospital,from hospital,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0001964,train,of the front end,of the rear,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0001965,train,at a saloon,outside the saloon,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0001966,train,in India,Indian villagers,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0001967,train,Cyclone,Cyclone Phailin evacuation,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0001969,train,Palestinian captives,Palestinian prisoner release,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0001970,train,Israeli calls,Israel,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0001972,train,DPRK leader,North Korea,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0001983,train,in missing Malaysian plane search,from missing Malaysia plane,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0001992,train,Muslim Brotherhood 's top leader,Muslim Brotherhood Supporters,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0001995,train,Russian Prime Minister,Russia,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0001997,train,court ruling,top court,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002000,train,'s nuclear negotiating team,'s nuclear quest,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002001,train,to Begin Talks,To Visit,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002002,train,president 's speech,presidential elections,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002006,train,in Jordan Valley,in West Bank attack,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002011,train,in Syria,in Israeli raid,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002012,train,six,4 militants,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002013,train,federal constitutional law,a treaty,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002019,train,one man,eleven,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002023,train,of Syria chemical weapons,of chemical weapons deal,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002032,train,fatal,"1 dead , 40 hospitalized",NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002033,train,militants,as Sinai attack,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002037,train,Apr 2,Thursday,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002049,train,in the park,by the shore,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002053,train,A child,A dog,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002055,train,swings,plays ball,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002060,train,a carabiner,a pulley,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002061,train,three dogs,A boy,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002062,train,a dog,the skateboarder,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002068,train,is playing,being thrown,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002070,train,A man,A dog,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002074,train,in dark blue waters,at the beach,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002075,train,across the sand,through the water,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002082,train,A boy,A dog,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002083,train,into a sandbox,in a pond,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002085,train,in the blue water,in the sand,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002086,train,for Christmas,in front of a Christmas tree,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002093,train,through splashing water,splashes,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002094,train,through a very wooded area,through a creek,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002097,train,rowing,in rowboat,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002107,train,down the street,in the city,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002109,train,on a skateboard,down a ramp,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002114,train,a skateboard,A skateboarder,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002120,train,is running,pulling,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002126,train,on a track,by a tree,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002129,train,to the top,the pipe wall,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002130,train,of the ramp,at a skater park,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002134,train,rides a bicycle,walking,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002137,train,on a shiny slide,across a sandy playground,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002153,train,17 civilians,10 police,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002156,train,against protesters,about protests,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002161,train,with Mandela family,to Mandela,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002164,train,kills wounds,hits,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002168,train,Nelson Mandela memorial service,Nelson Mandela dies,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002170,train,to Central African Republic,in Central African capital,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002173,train,US State Department,State Dept security chief,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002190,train,in protest,Turkey unrest,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002194,train,in suicide attacks,Car bombs,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002195,train,at Iran 's nuclear plant,into Iran nuclear deal,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002200,train,into North,North Korea,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002203,train,10 young girls,nine,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002210,train,Mexico,Former New Mexico Gov. Richardson,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002213,train,Braces,issues red alert,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002219,train,Islamist Tactics,northern Islamist militants,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002225,train,Nato airstrike,Nato solider,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002226,train,gun control debate,on gun control bill,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002227,train,in Lal Masjid case,in Pakistan,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002228,train,5,3 policemen,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002230,train,more than 500 people,400,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002235,train,UN resolution,Germany,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002238,train,to power,majority,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002252,train,nine people,3 policemen,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002261,train,derails,of crash ordeal,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002262,train,use of chemical weapons,over chemical weapons claims,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002274,train,Morsi supporters,Protesters,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002275,train,Typhoon survivors,Typhoon Bopha,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002284,train,on the porch,on a couch,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002285,train,near two tiny animals,near her children,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002286,train,in front of some ruins,in front of a building,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002293,train,lined up,A row,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002296,train,in a shed,in a station,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002297,train,is parked,stand,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002305,train,on the branch,under the trees,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002316,train,towards a wooden telephone pole,above the telephone wires,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002320,train,in front of a building,in front of a dining room,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002322,train,atop a rock carving,on a stone,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002323,train,with a pillow,on an animal print blanket,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002325,train,on a street,in an alley way,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002327,train,in a dinner,around a table,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002329,train,to a metal gate,to a wire fence,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002335,train,on purple fabric,on a brown tarp,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002340,train,in a den or living room,in a living chair,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002345,train,in a black bikini top and jeans,in a black hat,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002347,train,the bottom of a door,at a closed door,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002352,train,in the ocean,at the pier,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002353,train,is jumping,riding,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002359,train,of snow,in the field,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002360,train,with yellow canoes,to canoe,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002370,train,on the ground,parked,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002378,train,on Dec. 30,next week,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002384,train,Suicide truck bomber,Suicide car bomb,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002385,train,military airports,in military airport,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002388,train,to joint industrial zone,to Key Industrial Zone,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002389,train,after India buildings collapse,from Bangladesh building collapse,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002393,train,to 12.1%,12.2%,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002402,train,in Singapore,in India,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002404,train,hunting for,trawls for,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002407,train,10 Brotherhood supporters,supporters,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002410,train,In Oklahoma City,Oklahoma City Airport,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002412,train,to implement,offers,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002414,train,Brazilians,In Brazil thousands,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002415,train,no tsunami risk,no tsunami warning,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002416,train,in aircraft crash,in helicopter crash,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002419,train,"9 foreign tourists , 1 Pakistani",11 Foreign Tourists,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002420,train,fire shuts,catches fire,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002422,train,Powerful 7.6 quake,Powerful 6.9 quake,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002425,train,India govt,India oil minister,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002427,train,3 million Japanese cars,3.4m vehicles,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002431,train,by Gibraltar/Spain row,over Gibraltar events,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002432,train,"Nov. 19 , 2013","Sept. 26 , 2013",NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002433,train,to release,Releases,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002439,train,Pro-Russia rebels,Syria rebels,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002440,train,Jan. 24,April 4,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002441,train,to lead the Federal Reserve,as US Federal Reserve chief,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002445,train,NATO soldier,Four soldiers,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002447,train,Prototype Self-Driving Car,Concept Self-Driving Car,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002450,train,in Afghanistan election race,in Afghan presidential elections,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002451,train,southwest Pakistan,southern Pakistan,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002453,train,in Pakistan bus bombing,in Pakistan church bombing,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002454,train,in Bangkok shooting,in US school shooting,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002456,train,in Search for Jet,for jet search,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002459,train,during march,on way,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002460,train,"nine foreign tourists , guide","9 foreign tourists , 1 Pakistani",NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002461,train,of 6.3 magnitude,of 6 magnitude,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002468,train,over peace talks,Ahead of Peace Talks,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002469,train,Suicide bomber,Suicide bomb,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002472,train,to 6.2035,to 6.1408,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002473,train,new device for streaming video,new Fire TV streaming video box,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002474,train,Pat Rice,Arsenal great Rice,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002475,train,against cancer,with cancer,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002476,train,Polar bear DNA,Polar bear study,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002480,train,in prayer and song,of ' Prayer and Reflection ',NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002484,train,in Syria,in Pakistan,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002485,train,regional security concerns,regional peace,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002489,train,Travel Alert,global alert,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002494,train,with making 9/11 threats,over 9/11 threats,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002496,train,Ukraine,in Syria,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002501,train,Record-setting Southwest heat wave,in Southwest heat wave,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002502,train,0.56 pct,0.5 pct,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002504,train,' bunga bunga ' witnesses,witnesses in prostitution trial,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002507,train,Tuesday,on Friday,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002508,train,for humanitarian ceasefire,for Unconditional Cease-Fire,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002509,train,19 Firefighters,19 Hotshots,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002511,train,outspoken Rice,Susan Rice,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002517,train,to 6.1184,to 6.1510,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002518,train,loses contact,vanishes,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002522,train,rise,inch higher,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002524,train,in Lebanon 's Tripoli,in northern Lebanon,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002525,train,Next Iran nuclear talks,Iran Nuclear deal,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002529,train,Most victims,38 bodies of victims,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002530,train,beside a pool,along the side of a pool,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002535,train,across a grassy path,in a grassy area,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002537,train,an orange Frisbee,a red Frisbee,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002538,train,a denim shirt,a denim jacket,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002539,train,Brown and white dog,Black and white dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002540,train,into the water,underwater,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002541,train,a pink coat,in a pink jacket,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002543,train,on a metal bar,on a railing,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002545,train,a set of stairs,steps,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002546,train,Two large dogs,Two brindle dogs,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002547,train,of a blue water slide,from a water slide,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002552,train,on a gravel path,along a gravel path,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002553,train,underwater water,in very clear blue water,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002555,train,water skis,kite surfing,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002556,train,a white dog,The dogs,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002557,train,a blue visor,with a visor,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002558,train,in a blue raft,their blue inflatable raft,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002561,train,on or near a fence,on and by a fence,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002565,train,A light brown dog,A brown and white dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002568,train,with a pink collar,with the red collar,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002571,train,a white dog,brown dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002572,train,A man to another,A man and woman,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002575,train,A young child,An Asian child,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002577,train,with people,while other men,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002578,train,with a dog,A brown dog,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002579,train,A black dog,A lean dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002585,train,goes down,going over,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002592,train,on white carpet,on beige carpet,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002593,train,with a gemmed collar,with a blue collar,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002594,train,on a street,along a street,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002598,train,A man,A surfer,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002603,train,through water,in rough water,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002604,train,to catch in it's mouth,to bite,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002605,train,A brown dog,A grey dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002606,train,a white dog,another dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002609,train,on the beach,of a beach,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002621,train,from a tree swing,by a tree from a swing,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002626,train,to catch,chasing,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002628,train,in a rocky creek,through greenish water,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002631,train,are posing,are standing,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002633,train,in a doorway,on a doorstep,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002637,train,on a dirt path,along dirt path,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002638,train,A light brown dog,A pale dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002642,train,near a forest,in the forest,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002643,train,across the sand,along a beach,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002646,train,A man,A hiker,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002647,train,at the waterline,along the calm shore,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002649,train,a red shirt,a red sweater,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002650,train,Two large black dogs,Two white dogs,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002652,train,playing around,are wrestling,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002655,train,on a ramp,to a slope,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002656,train,doing a trick,riding up,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002657,train,chews,has in its mouth,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002658,train,through the snow,in the snowy field,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002659,train,on a beach,along the beach,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002660,train,are playing on,are standing,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002661,train,A young laughing girl and a boy,A baby girl and little boy,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002662,train,a big drum,next to a guitar and a drum,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002663,train,over a barrier,over a fence,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002664,train,from one couch,from one chair,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002667,train,a small wave,in the waves,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002673,train,A softball player,A baseball player,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002674,train,Three sheep,a small group of goats,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002677,train,The white and brown dog,The big white dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002678,train,through an obstacle course,through pole obstacles,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002680,train,brown and white dog,Black and white dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002681,train,A golden dog,A black dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002684,train,in a red ball pit,on a pit of blue balls,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002685,train,A white dog,a wet black dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002689,train,Two boys,Two football players,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002691,train,is building,stacks,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002697,train,A reddish brown dog,The beautiful reddish dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002701,train,A black and tan dog,A white dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002702,train,at a picnic table,at an outdoor table,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002705,train,on the shore,along the beach,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002707,train,in Houla massacre,for Houla massacre,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002709,train,as legitimate representative,as sole representative,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002710,train,opposition coalition,opposition,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002713,train,after ski accident,following skiing accident,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002714,train,of Bangladesh clothes factory workers,in Bangladesh factory,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002717,train,believed killed,dies,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002718,train,to 15,to 11,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002720,train,before pro-Morsi protests,for massive protests,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002723,train,Murder claim over Diana 's death,Diana and Fayed death info,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002727,train,after deadly blast,to Texas blast site,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002728,train,overthrown,stepping down,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002730,train,6.9 magnitude earthquake,5.6 magnitude earthquake,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002735,train,on Friday,on Wednesday,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002742,train,from National Zoo,to National Zoo,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002743,train,6.3-magnitude earthquake,7.7-magnitude earthquake,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002745,train,Heats Up,soar,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002746,train,'s presidential candidates,as presidential candidate,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002748,train,Former LAPD officer,Former CIA officer,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002749,train,Prepares,pave the way,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002752,train,on Timbuktu,to Timbuktu,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002758,train,on upbeat US economic data,"by positive US , China data",NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002759,train,Mandela ` Inspiration ',Mandela 's inspiration effect,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002760,train,on Syrian border,near Syrian border,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002761,train,in long-delayed legislative poll,in legislative polls,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002763,train,North Korea 's third test,North Korea nuclear test,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002769,train,ailing Mandela,'s former PM Nelson Mandela,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002771,train,6.0-magnitude quake,5.0-magnitude quake,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002773,train,to 6.2767,to 6.1818,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002777,train,in violent attacks,in fresh attacks,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002780,train,over Israeli strikes,second air strike,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002783,train,Nato troops,NATO strike,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002785,train,of fiscal impasse,Amid Fiscal Impasse,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002786,train,in Cairo clash,in Egypt clashes,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002788,train,Former spokesman for U.S. President Ronald Reagan,Former Reagan spokesman Larry Speakes,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002791,train,election,in poll bid,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002795,train,through Midwest,U.S. Midwest,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002797,train,loud booms,two explosions,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002799,train,as Fed 's next chair,as New Central Bank Chief,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002800,train,Officer,Indian policeman,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002802,train,on iPhone disappointment,after earnings disappointment,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002803,train,as US Federal Reserve chief,as next Federal Reserve Chair,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002805,train,5,up to six,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002807,train,About 60,61,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002808,train,Iranian president,Iranian minister,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002815,train,"Mar. 12 , 2013","June 25 , 2013",NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002817,train,over Syria,for Syria,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002820,train,in Iraq,across Iraq,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002831,train,female politician,5 female teachers,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002832,train,to Boston bombing charges,in Boston Marathon bombing,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002833,train,Cryptic crossword,Quiz crossword,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002834,train,of breast cancer,about breast cancer,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002836,train,raid,in Blasts,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002837,train,offer,would grant,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002849,train,as firefighters,fire crews,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002850,train,labor,making progress,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002852,train,7.2-magnitude quake,7.7-magnitude earthquake,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002853,train,of disputed elections,in disputed vote,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002854,train,on the latest spate,on the resumption,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002856,train,agains NSA leaker,against Snowden over leaks,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002861,train,in Presidential Election,Mali Presidential Election,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002865,train,to resume,hold,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002869,train,of Abu Qatada,radical cleric Abu Qatada,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002870,train,as Thais Protest,Thai protest day,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002871,train,April 23,Jan. 21,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002873,train,3 more dead,4 dead,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002877,train,The San Francisco plane crash,in San Francisco air crash,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002881,train,by Israeli fire,in an Israeli Air Strike,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002883,train,after Japanese tunnel collapses,in tunnel collapse outside Tokyo,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002892,train,France,Most French,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002894,train,6.2 magnitude quake,4.3-magnitude earthquake,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002897,train,on Monday,on Thursday,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002899,train,immune system,human immunity,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002902,train,"300th , 301st goals",300th Barcelona goal,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002904,train,of Christmas Day flooding,more flooding,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002905,train,Heavy rain,Fresh rain,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002907,train,Muslim Brotherhood assets,Muslim Brotherhood funds,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002910,train,cancer battle new,he has skin cancer,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002911,train,Mistake,possible ` mistake ',NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002917,train,hangs on,wins,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002918,train,in New Orleans shooting,in NOLA Mother 's Day shooting,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002919,train,for closely contested election,for landmark elections,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002921,train,India to big win,India Trophy win,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002922,train,after kidnapping,seized,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002924,train,faces,called to account,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002926,train,on new Italian government,Italy new coalition government,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002929,train,in northwest Syria,in northern Syria,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002931,train,on new constitution,on divisive constitution,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002932,train,over alleged bribery,with accepting $ 3m bribe,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002935,train,at 1:15 p.m. EDT,at 1:15 PM,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002936,train,wins,is crowned,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002939,train,China 's 1st Pilot Free Trade Zone,Shanghai Free Trade Zone,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002940,train,in Central African Republic fighting,in Central African Republic after clashes,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002941,train,Dozens dead,98 dead,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002944,train,Hit,shot at,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002945,train,after affair allegations,over affair claims,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002953,train,over prisoner release,Palestinian prisoners release,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002954,train,over sex claims,Over ` Sex Abuse ',NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002955,train,as clashes,in clashes,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002956,train,Dozens die,More than 70 dead,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002957,train,ISAF soldier,British soldier,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002963,train,6 March 2013,12 March 2013,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002965,train,In Election,Snap Elections,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002968,train,in New York ambush,after deadly ambush,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002970,train,0.39 %,0.31 pct,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002977,train,from Bangladesh building collapse,in Bangladesh building collapse,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002982,train,arrested Boston bomber,for Boston bomb suspect,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002985,train,South Africans,South Africa,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002987,train,in bomb attacks,in fresh attacks,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002988,train,` Large and extremely dangerous ' tornado,as tornadoes,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002990,train,on Wednesday,on Friday,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002998,train,Red double decker bus,Double decker passenger bus,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003001,train,posing,is standing,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003004,train,on the tracks,on the train track,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003005,train,on a wooden table,on a dining table,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003008,train,are looking at,looking out,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003011,train,on a rural road,along a dirt road,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003012,train,Three young women,Two Indian women with two Indian girls,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0003023,train,in a living room,in a dining room,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003029,train,A lamb,A sheep,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003034,train,dressed,dressed up,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003035,train,on side of street,on a crowded street,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003036,train,A yellow and blue airplane,The white airplane,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003038,train,in a red canoe,in a yellow canoe,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003039,train,at sunset,near the sunset,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003040,train,A yellow parrot,A yellow and orange bird,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003041,train,in front of a fountain,in front of a statue,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003042,train,on a hillside,on a hill,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003043,train,on it,on,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0003045,train,by a lake,on the shoreline,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003046,train,driving,is riding,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003058,train,a white horse,a brown horse,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003068,train,A steam engine,A train,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003069,train,toward the camera,at the camera,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003071,train,into the camera,at the camera,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0003073,train,along the beach,along the ocean 's shore,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003078,train,A man,A runner,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003079,train,on a horse,a brown horse,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003080,train,of a person,on a person,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0003082,train,at a black sheep,at a brown sheep,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003083,train,on a dirt bike,on a motorbike,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003085,train,A red and blue plane,A WWII fighter plane,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003086,train,Four women and two men,A group of people,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0003087,train,in a rural area,in a field,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003088,train,on a carpeted floor,on white carpeting,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003090,train,into food,a cake,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003091,train,atop a red an yellow motorcycle,on a red and yellow motorcycle,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003092,train,Home office space,Small office space,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003095,train,A green and white cargo plane,White and green commercial airliner,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003098,train,his dirt bike,on a bike,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003100,train,on the green hill,on a hillside,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003101,train,along a runway,on the tarmac,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003102,train,Domestic cat,A white cat,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003103,train,down the sidewalk,along the sidewalk,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003104,train,by a shop,outside a book store,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003105,train,through the streets,down a street,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003106,train,on a brown table,on a wooden table,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003109,train,A young girl,a little girl,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003111,train,with wooden cabinets and furniture,with wooden table and cabinets,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003113,train,A green steam engine,A black steam train,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003116,train,A young woman,TThe girl,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003117,train,Three people,Two elderly women,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0003121,train,inside a train station,at the train station,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003130,train,of a bottle,A bottle of water,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003131,train,of the yard,in the field,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003132,train,A lone cow,a black and white cow,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003134,train,at the dinner table,around a dining table,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003135,train,An older Asian couple,A group of elderly people,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0003137,train,A young woman,A man,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003140,train,A black train,A long train,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003146,train,Black bird,Blue bird,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003150,train,down the road,on the road,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003151,train,A longed-haired cat,of a cat,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003153,train,with computer monitor,with two monitors,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0003154,train,at a coffee house,of a coffee shop,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003155,train,on a crowded street,on a city street,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003156,train,of a Chevrolet sports car,of a red Chevrolet concept car,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003169,train,of a dairy cow,The black and brown cow,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003172,train,in front of a building,outside a decrepit building,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003173,train,of an orange SUV,of a very full yellow van,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003177,train,A large jet,A passenger jet,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003180,train,at a table,around a table,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003181,train,a dirt bike,a motorbike,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003194,train,behind a fence,behind a metal gate,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003198,train,A Victory Liner bus,A white tour bus,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003201,train,with a yawning baby,with a newborn baby,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003202,train,going down,gliding,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003206,train,from a bird feeder,on the bird feeder,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0003207,train,near a stand,in front of a line,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003208,train,a gray jacket,in a pet jacket,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003225,train,on brown table,on a dining table,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003228,train,a small bicycle,on a bike,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003230,train,Two women,Three men,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0003231,train,are standing,is standing,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0003233,train,on a leather chair,on an office chair,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003234,train,A orange and white cat,A ginger cat,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003235,train,on the tracks,down the track,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003238,train,taking on,is picking up,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003239,train,of a glass bottle of Coca Cola,of a short squat Coca-cola bottle,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003240,train,with two men,with two other people,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003242,train,pushing,is steering,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003244,train,towards water feeder,near bird feeders,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003247,train,with one person,as one,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003248,train,A horse rider,A woman,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003255,train,A black and white photo,A black and white scene,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003257,train,on a cream sofa,on a white sofa,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003258,train,of a cat,A siamese cat,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003260,train,are being rounded up,are chased,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003261,train,A black dog,A long-haired dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003262,train,on the median,on a patch,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003265,train,A small white cat,Grey and white cat,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003266,train,a sweater,a jacket,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003269,train,on a dirt track,over dirt hill,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003270,train,A woman,A girl,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003271,train,A black and white horned cow,A large black and white cow,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003273,train,Two ducks,The birds,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0003274,train,The brown train,The white train,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003277,train,on a grassy hill,over dirt hill,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003279,train,A women,A man and boy,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003282,train,in a black uniform,in a tux,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003284,train,inside of a wooden building,in a wooden stall,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003287,train,inside of a sink,in bathroom sink,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003288,train,a small boat,in a sailboat,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003291,train,Dark colored dog,A gray dog,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003292,train,one white,the other white,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0003293,train,one brown,one ginger,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003295,train,Large silver locomotive engine,of a silver train engine,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003296,train,A small red car,Red sports car,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003297,train,A television with several bookcases,"with a television , stereo and bookshelf",NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0003298,train,of cows,of cattle,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003299,train,at an airfield,in an airport,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003300,train,of a love seat,of couch,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003301,train,A blue and orange airplane,A red and blue plane,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003303,train,A laptop computer and a computer monitor,A laptop and a PC,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003308,train,in hay,on the grass,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003315,train,on a brown chair,on a yellow chair,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003316,train,of a sheep,of a lamb,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003318,train,A man,A women,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0000002,dev,'s shrine visit,'s war shrine visit,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000004,dev,anti-protest law,anti-protest laws,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000008,dev,World powers and Iran,Iran nuclear experts and also world powers,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000010,dev,Five children,Nine children,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000018,dev,march of anger,of all Rage rallies,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000019,dev,Video,Security video,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000021,dev,One dead,Six killed,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000023,dev,pope,Pope Francis,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000024,dev,destroy,in destroying,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000030,dev,Bradley Manning,Wikileaks soldier Bradley Manning,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000031,dev,Brazil,Brazil crowds,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000034,dev,Venezuelan opposition leader,"Venezuela Government , Opposition Head",BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000046,dev,as CEO,as new CEO,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000059,dev,over Costa Concordia disaster,for costa concordia shipwreck disaster,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000070,dev,for democracy march,for huge democracy rally,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000078,dev,in Afghanistan,in Afghan city,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000087,dev,as his security adviser,as national security adviser,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000096,dev,A man,A man and a woman,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000099,dev,The dog,Three dogs,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000101,dev,A person,A biker,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000106,dev,with a ball,with a tennis ball,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000118,dev,on the grass,through the tall green grass,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000120,dev,a boat,A white boat,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000125,dev,through green grass,in an overgrown green grassy field,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000133,dev,A black dog,The German shepherd dark dog,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000141,dev,at a pool,in front of a pool,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000145,dev,Two dogs,Two brown dogs,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000162,dev,a horse,of every horse,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000164,dev,A man,A young man,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000165,dev,A black dog,A black pit bull dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000185,dev,The girl,Three girls,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000190,dev,The tan and white dog,The brownish and white dogs,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000192,dev,A woman,a blond girl,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000198,dev,a candy bar,a chocolate bar,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000219,dev,across the snow,around the flat snowy street,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000221,dev,in a yard,in a grassy green field,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000223,dev,while a bull,of a brown bull,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000226,dev,through the grass,through a green yard,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000240,dev,Opposition leaders,Cambodia opposition leaders,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000241,dev,Taliban,To Taliban,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000249,dev,remembered,its first memorial,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000259,dev,health care law,new health care law,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000262,dev,Critics,of most critics,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000263,dev,on Brotherhood,on Muslim Brotherhood,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000271,dev,Stocks,US stocks,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000277,dev,health problem,stroke,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000279,dev,two Afghan children,11 Afghan children,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000283,dev,Muslim Brotherhood supporter,Muslim Brotherhood supporters,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000284,dev,Thursday,on Thursday,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000290,dev,return,for return,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000294,dev,in Syria attack,in Syria chemical weapons attack,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000303,dev,prays,in prayer and song,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000328,dev,in Pak,in NW Pakistan,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000329,dev,Suicide bomber,Suicide bombers,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000331,dev,China,China and Taiwan,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000340,dev,strikes,Air strikes,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000345,dev,George Zimmerman,after Zimmerman,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000350,dev,8-10 people,of all people,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000370,dev,over Syria action,on Syria military action,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000375,dev,to speak,to deliver statement,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000391,dev,hospital,British hospital,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000393,dev,sanctions,diamond sanctions,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000405,dev,at Morsi rally,at Morsi rallies,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000421,dev,Mubarak release,Mubarak 's release request,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000425,dev,economy,on economy,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000432,dev,with a big necklace,with a black top and a necklace,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000444,dev,in the field,in a lush green field,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000447,dev,Two people,four people,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000449,dev,A black vehicle,A black car,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000452,dev,A brownish and white dog,A small orange and white dog,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000453,dev,looking,looking up,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000466,dev,A sheep,A large sheep,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000469,dev,A red and white bus,A red and white England bus,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000487,dev,on the branch,on branches,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000493,dev,a horse,on the brown horse,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000495,dev,Train,A black steam train,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000497,dev,from the airport,of some runway,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000499,dev,inside and black and white furry enclosure,"inside a cow-schemed , fur-covered dome",BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000514,dev,from the feeder,from a bird feeder,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000516,dev,A red bird,A small red and gray bird,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000540,dev,in hay,in a pen with hay,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000541,dev,a street,along the street,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000552,dev,The dining room table,Dining room with wooden dining table,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000559,dev,A person,A man,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000560,dev,A black train,A mostly black train,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000561,dev,A white animal,A white dog,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000562,dev,the window,at a window,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000568,dev,Parked white double decker bus,A red and white double decker bus is parked,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000602,dev,The black and white cat,"A gray , black , and white cat",BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000604,dev,The small dog,A small white dog,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000614,dev,with dog,with a puppy,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000616,dev,of a television screen,The wall-mounted flat-screen TV,BACKWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0000618,dev,Two people,Two women,BACKWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0000619,dev,Six people,A group of people,BACKWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0000623,dev,a baby,with newborn baby,BACKWARD_ENTAILMENT,SUBSET
+dico_phrasis_0000632,dev,with its landing gear,with its landing gears,BACKWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0000641,dev,over Bhutto murder,In Bhutto Death,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000661,dev,brings,to Bring,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0000711,dev,to pay off,of bribing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000712,dev,Microsoft Office,Microsoft's productivity-software suite,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000721,dev,Ovadia Yosef,Rabbi Ovadia Yosef,EQUIVALENCE,SUBSET
+dico_phrasis_0000724,dev,A woman and a man,a man and a woman,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0000725,dev,For a photograph,for a picture,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000726,dev,A youthful male child,A young boy,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000729,dev,An adult female,A woman,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000731,dev,in the pool,inside a swimming pool,EQUIVALENCE,SUBSET
+dico_phrasis_0000732,dev,is jumping,leaping,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000733,dev,across the grassy area,through grass,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000743,dev,submerged in water,is underwater,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000752,dev,in water,immersed in water,EQUIVALENCE,SUBSET
+dico_phrasis_0000768,dev,are playing,play,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000788,dev,inverted,upside-down,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000801,dev,in the direction of the shoreline,towards the shore,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000808,dev,the dog of the beagle breed,A beagle,EQUIVALENCE,SUBSET
+dico_phrasis_0000811,dev,at a shoreline,on a beach,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000815,dev,moving at a run,is running,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000817,dev,on a rocky seashore,on rocks next to water,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000825,dev,across snow-covered ground,through the snow,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000833,dev,with a baseball,holding a baseball,EQUIVALENCE,SUBSET
+dico_phrasis_0000842,dev,bounces,is bouncing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000845,dev,on a swing,seated upon a swing,EQUIVALENCE,SUBSET
+dico_phrasis_0000846,dev,about to catch,before catching,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000855,dev,remaining upright,is standing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000859,dev,at 91,aged 91,EQUIVALENCE,SUBSET
+dico_phrasis_0000866,dev,Family Reunions,family unions,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000875,dev,ill,fall sick,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000876,dev,2 French Journalists,Two French journalists,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0000895,dev,in Texas fertilizer plant blast,of Texas fertiliser plant blast,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000896,dev,the U.S.,US,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000906,dev,within the country's newly adopted constitution,On New Constitution,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000931,dev,in the vicinity of Iran's embassy,near Iranian embassy,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000933,dev,denies,says 's not true,EQUIVALENCE,NEGATION
+dico_phrasis_0000936,dev,fresh election for president,fresh presidential election,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000939,dev,issued by a judge,by judge,EQUIVALENCE,SUBSET
+dico_phrasis_0000942,dev,the United States' eastern seaboard,East Coast,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000943,dev,zipping up,to slide up,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000948,dev,over police violence,over police crackdown,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000950,dev,to announce,to set out,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0000952,dev,as rupee collapse,as rupee crisis,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000953,dev,gay marriage,same-sex marriage,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000954,dev,martial arts clubs,Martial Arts Schools,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000966,dev,northern Europe,north . Europe,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000979,dev,to pro-Morsi protests,after pro-Morsi protest,EQUIVALENCE,SUBSET
+dico_phrasis_0000980,dev,Bangladesh building disaster,Bangladesh building collapse,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000982,dev,in Belgian coach crash,in Belgian bus crash,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000983,dev,gang-raped,subjected to a gang rape,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0000994,dev,Housing in May,May Housing,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0001000,dev,'s execution,executed,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001005,dev,Calif man,a man from California,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001026,dev,$ 200 million,200 million USD,EQUIVALENCE,SUBSET
+dico_phrasis_0001033,dev,the newspaper called The Washington Post,Washington Post,EQUIVALENCE,SUBSET
+dico_phrasis_0001037,dev,an honor conferring the title of knight,a knighthood,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001047,dev,Facebook earnings,Facebook profits,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001062,dev,since Rowhani election,since Rohani election,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001069,dev,for asylum,for granting asylum,EQUIVALENCE,SUBSET
+dico_phrasis_0001080,dev,weapons that use toxic chemicals,'s chemical weapons,EQUIVALENCE,SUBSET
+dico_phrasis_0001095,dev,a bovine with brown-and-white coloring,A brown and white cow,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001103,dev,A orange and white cat,A ginger and white cat,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001129,dev,a male child,A boy,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001131,dev,their tires,the tires belonging to them,EQUIVALENCE,SUBSET
+dico_phrasis_0001136,dev,along a city path,on the street,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001143,dev,The black dog,the canine with black fur,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001150,dev,at a messy table,beside a cluttered table,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001156,dev,on a lawn,on green grass,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001167,dev,a feline with black-and-white fur,Black and white cat,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001174,dev,of used wooden building materials,of wooden debris,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001175,dev,a heap,Pile,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001210,dev,Camouflage airplane,A camouflaged plane,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001214,dev,holding on,clings,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001216,dev,the view from behind,The rear view,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001218,dev,on the water,resting at the water's surface,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001221,dev,a monochrome photograph,a black and white photo,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001224,dev,on the back,onto the back,EQUIVALENCE,SAME_CONTENT
+dico_phrasis_0001236,dev,at a station,at a transport terminal,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001239,dev,resting on elevated spots,perched,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001243,dev,in a field of green grass,of grassy field,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001264,dev,dressed in,wearing,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001265,dev,moving from one side to the other,are crossing,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0001279,dev,Two people,Couple,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0001286,dev,looking up,looks up,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001291,dev,of the traffic sign that requires stopping,of the stop sign,EQUIVALENCE,PARTIAL_OVERLAP
+dico_phrasis_0001300,dev,laying,is lying,EQUIVALENCE,NO_OVERLAP
+dico_phrasis_0001306,dev,accompanied by both of its remote-control units,with two remote controls,EQUIVALENCE,NUMBER_QUANT
+dico_phrasis_0001323,dev,to Australia first election victory,wins Australian election,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001324,dev,from deep Mediterranean Sea,in Mediterranean,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001346,dev,Every London Marathon runner,London Marathon,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001352,dev,to US East Coast,to East Coast,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001361,dev,in all forms of violence,'s violence,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001378,dev,Berlusconi party ministers,Berlusconi ministers,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001379,dev,"Nicaragua , Venezuela",Venezuela,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001386,dev,7 Palestinians,Palestinian,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001392,dev,in 2007 Bhutto assassination,in Bhutto death,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001398,dev,2 Palestinian Militants,Palestinian militant,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001404,dev,23 Iraqi army recruits,13 Iraqi army recruits,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001410,dev,for Philippines,Philippines,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001413,dev,In Egyptian Protests,Protests,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001423,dev,Nigerian police,Nigeria,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001437,dev,Two young girls,two girls,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001444,dev,A man,A person,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001447,dev,The brown and black dog,A black dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001451,dev,A brown and white dog,The dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001456,dev,is skijoring,is playing,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001472,dev,of a horse saddle,of a saddle,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001479,dev,A brown dog,Dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001491,dev,in tall grass,in the grass,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001501,dev,A wet white dog,A white dog,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001505,dev,Two Asian men and Asian woman,Two Asian men and a woman,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001506,dev,two puppies,Two dogs,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001511,dev,in an orange dress,in a dress,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001521,dev,on a scooter,a scooter,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001523,dev,with a white Frisbee,a white Frisbee,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001525,dev,through the grass,in the grass,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001527,dev,Girls,Two girls,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001540,dev,through the deep snow,through the snow,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001547,dev,brass instruments,instruments,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001551,dev,Saudis,Saudi Women,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001562,dev,in collapsed Japan tunnel,from Japan tunnel,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001564,dev,gay marriage bill,gay marriage,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001567,dev,after deadly Bangladesh building collapse,as Bangladesh building toll,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001583,dev,on chemical weapons,'s chemical weapons,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001584,dev,for Boston bomb victims,for Boston victims,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001590,dev,for seventh term,for another term,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001599,dev,Pakistani Taliban chief Hakimullah Mehsud,Pakistan Taliban,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001600,dev,Pakistani Taliban chief Hakimullah Mehsud,Hakimullah,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001606,dev,to Alaska airport runway,to airport,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001629,dev,into strategic rebelheld town,on rebel-held town,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001630,dev,Thai opposition protesters,Thai protesters,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001645,dev,in hospital,hospital,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001654,dev,Egypt ministry,Egypt,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001656,dev,Texas hospital,hospital,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001659,dev,$ 30 billion oil link,$ 25bn oil link,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001663,dev,for Syrian Chemical Weapons Transport,Syria Chemical Weapons,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001665,dev,Palestinians,Two Palestinians,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001667,dev,ABVP protesters,Protesters,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001669,dev,35 militants,12 militants,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001675,dev,ailing Nadal,Rafa Nadal,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001682,dev,Roadside bombs,Roadside bomb,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001685,dev,abruptly closes,closes,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001690,dev,fresh record high,fresh record,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001691,dev,US stocks,Stocks,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001702,dev,in Germany Elections,in Germany Election,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001706,dev,In Pakistan army,Pak army,FORWARD_ENTAILMENT,PARTIAL_OVERLAP
+dico_phrasis_0001710,dev,Pakistan 's Malala,Malala,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001714,dev,Moscow meeting,meeting,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001727,dev,Brief clashes,clash,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001748,dev,Two mountain goats,Two animals,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001750,dev,Black train,A train,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001751,dev,on a black couch,on couch,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001755,dev,a small baby,a baby,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001757,dev,Gray cat,A cat,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001772,dev,Several televisions,Three televisions,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001778,dev,A red train,The train,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001781,dev,at the train station,at the station,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001794,dev,at barn animals,a sheep,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001801,dev,A large cruise ship,A cruise ship,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001817,dev,down a river,in water,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001830,dev,A white and red bus,The red bus,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001841,dev,Several people,People,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001846,dev,in front of steps of ruins,in front of ruins,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001847,dev,with a bicycle,bicycle,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001848,dev,driving down,driving,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001856,dev,on the grass,on the ground,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001871,dev,A white Apple computer,An Apple computer,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001875,dev,with a baby,a baby,FORWARD_ENTAILMENT,SAME_CONTENT
+dico_phrasis_0001880,dev,A black and white horned cow,a black and white cow,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001882,dev,wearing black formal wear & a black top hat,with a top hat,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001883,dev,A small brown birds,A small bird,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001884,dev,atop a brown horse,a brown horse,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001887,dev,in a large field,in a field,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001900,dev,a small shopping cart,a shopping cart,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001904,dev,Two young people,Two people,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001906,dev,A long train,A train,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001908,dev,Small boat,a boat,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001926,dev,a video game,game,FORWARD_ENTAILMENT,SUBSET
+dico_phrasis_0001940,dev,having a meal,eat,FORWARD_ENTAILMENT,NO_OVERLAP
+dico_phrasis_0001944,dev,Two cows,The cow,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001945,dev,Three cows,Two cows,FORWARD_ENTAILMENT,NUMBER_QUANT
+dico_phrasis_0001949,dev,Syria opposition unity,Syria divided opposition,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0001952,dev,out of the water,through the water,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0001962,dev,to Farrow,against Farrow,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0001979,dev,on Syria abuse,on Syrian chemical arms,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002003,dev,Bangladesh collapse search,Bangladesh collapse deaths,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002044,dev,on the grass,by a tree,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002052,dev,down a snowy hill,sledding,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002056,dev,white water rafting,down the rapids,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002069,dev,A family,A naked little girl,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002071,dev,on an orange wand,from an orange bubble hoop,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002092,dev,through the water,through the grass,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002104,dev,A blonde dog,A little blonde girl,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002141,dev,in a sunlit forest,on a beach,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002147,dev,on Syrian chemical arms,over Syria chemical claims,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002152,dev,Afghans,Afghan District Governor,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002181,dev,`` political '' changes,proposed cuts,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002188,dev,to Cardinals,Vatican,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002220,dev,for Mali Town,Mali army,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002242,dev,Opens,begins operation,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002244,dev,two people,2,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002251,dev,Muslim Brotherhood Supreme Guide,Muslim Brotherhood group,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002266,dev,presidential elections,'s interim president,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002300,dev,on a runway,close to the ground,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002307,dev,in front of a door,in front of a fence,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002314,dev,with a dining room,with large sofas and a dining table,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002383,dev,with Monaco win,despite Monaco win,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002406,dev,in Canada Oil Train Explosion,in Canada train crash,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002436,dev,over child,over daughter,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002446,dev,in Ukraine,in Syria,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002463,dev,'s integration,to join,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002479,dev,to 6.1651,to 6.1696,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002486,dev,38,to 39,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002487,dev,Southern Italy Coach Crash,in Italy coach crash,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002492,dev,Super typhoon,Most powerful typhoon,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002493,dev,Russia Pulled Back,of Russian Withdrawal,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002510,dev,as Manager,Ferguson,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002527,dev,rabbi and Israeli kingmaker,kingmaker of Israeli politics,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002548,dev,while their dog,while a black dog,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002560,dev,Two young children,Two small children,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002567,dev,shaving,is carving,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002584,dev,are playing,run,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002597,dev,on a red play structure,on a red jungle gym,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002599,dev,in the waves,on a medium wave,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002613,dev,on the shore,on beside the beach,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002616,dev,onto another,to another,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002623,dev,as another dog,while another dog,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0002671,dev,performs,to do,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002676,dev,A young boy,A young girl,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002708,dev,6.8 quake,Magnitude 6.3 quake,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002711,dev,catches fire,after fire,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002712,dev,Israeli forces,security forces,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002715,dev,after China earthquake,in China quake,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002738,dev,convicted,get jail time,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002750,dev,round up,arrest,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002772,dev,against USD Thursday,against USD Tuesday,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002790,dev,in West Bank,across West Bank,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002792,dev,2 Turkish unions,Unions,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002804,dev,airline pilots,2 Turkish Airlines pilots,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002806,dev,U.S. drone strike,Pakistan drone strike,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002842,dev,for Massive Cyclone,for cyclone Phailin,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002843,dev,on Friday,on Thursday,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002844,dev,Northwest China,in China,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002898,dev,may be trapped,trapped,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002900,dev,Australian senator,Australian lawmaker,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002925,dev,with network-sharing deal,"network-sharing , spectrum deal",NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002927,dev,New World Trade Center,One World Trade Center,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0002933,dev,Nigeria lawmaker,Nigerian MP,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002937,dev,56 stolen skulls,after 56 human skulls,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0002938,dev,in home museum,at his home,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002943,dev,in first talks,first nuclear talks,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002952,dev,Al Qaeda Hostages,for hostages,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0002959,dev,at Tian ` anmen,At Tiananmen Square,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0002986,dev,as Mandela,for Mandela,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0003000,dev,A striped cat,Domestic cat,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003007,dev,Two cats,A white cat,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0003044,dev,stand,are posing,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003051,dev,in a fenced area,in a gated yard,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003056,dev,on a wire grate,on a bird feeder,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003057,dev,on the tracks,down the tracks,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003063,dev,on a crowded street,on a public street,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003064,dev,A red double decker bus,A white bus,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0003096,dev,A close-up view,A side view,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003112,dev,from a bird feeder,on a bird feeder,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0003136,dev,near a model building,infant of an ornate building,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003178,dev,a pony,a brown horse,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003187,dev,A man,A child,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003193,dev,the tracks,on a track,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0003200,dev,in a top hat,with a top hat,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0003203,dev,Yellow striped cat,An orange tabby cat,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003204,dev,with gardens in front of them,beside a formal garden,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003226,dev,Two black and white dogs,A dog next to another standing dog,NEGATIVE_OTHER,NUMBER_QUANT
+dico_phrasis_0003241,dev,one,as one,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0003243,dev,Parrot,A white bird,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003245,dev,into the camera,at the camera,NEGATIVE_OTHER,SAME_CONTENT
+dico_phrasis_0003250,dev,A dining table,A wooden table,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003251,dev,"with candles , wine , and a teapot","with candles , wine , and a purple plastic bowl",NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003254,dev,a creek,in a river,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003264,dev,of a truck,of a van,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003267,dev,near water and a big ship,with water and a barge,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003281,dev,in a shop,in a cafe,NEGATIVE_OTHER,NO_OVERLAP
+dico_phrasis_0003283,dev,A close-up view,Close up,NEGATIVE_OTHER,SUBSET
+dico_phrasis_0003290,dev,A white bicycle,Old style bicycle,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003294,dev,A young boy,A small boy,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003304,dev,on a leather couch,on a black couch,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003307,dev,of a silver train engine,of a black train engine,NEGATIVE_OTHER,PARTIAL_OVERLAP
+dico_phrasis_0003320,dev,from a tree,in a tree,NEGATIVE_OTHER,SAME_CONTENT

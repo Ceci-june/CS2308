@@ -1,0 +1,24 @@
+{
+  "args": {
+    "run": "llm-qwen3-8b-zs",
+    "model": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "track": 3,
+    "batch_size": 16,
+    "limit": 0,
+    "variant": "zs"
+  },
+  "seconds": 2276.5,
+  "rows": 3702,
+  "pred_distribution": {
+    "BACKWARD_ENTAILMENT": 1828,
+    "FORWARD_ENTAILMENT": 1189,
+    "NEGATIVE_OTHER": 664,
+    "EQUIVALENCE": 21
+  },
+  "accuracy_argmax": 0.3757,
+  "device": "NVIDIA GB10 x1",
+  "dtype": "torch.bfloat16",
+  "torch": "2.10.0a0+b558c986e8.nv25.11",
+  "transformers": "4.57.3"
+}
